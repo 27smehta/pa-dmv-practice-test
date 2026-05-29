@@ -1,0 +1,156 @@
+// ==========================================
+// PA DMV Practice Test - Questions & Signs DB
+// ==========================================
+
+const questions = [
+  {
+    "id_in_chapter": 1,
+    "category": "signs",
+    "question": "WHEN YOU SEE THIS SIGN, YOU MUST:",
+    "options": [
+      "Stop completely, check for pedestrians, and cross traffic",
+      "Slow down without coming to a complete stop",
+      "Stop completely and wait for a green light",
+      "Slow down and check for traffic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Stop completely, check for pedestrians, and cross traffic.",
+    "id": 1,
+    "image": "assets/signs/stop.jpg"
+  },
+  {
+    "id_in_chapter": 2,
+    "category": "signs",
+    "question": "THIS IS THE SHAPE AND COLOR OF A __________ SIGN.",
+    "options": [
+      "Stop",
+      "Wrong Way",
+      "Yield",
+      "Do not enter"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Yield.",
+    "id": 2,
+    "image": "assets/signs/yield.jpg"
+  },
+  {
+    "id_in_chapter": 3,
+    "category": "signs",
+    "question": "THIS SIGN MEANS:",
+    "options": [
+      "Stop",
+      "No U-Turn",
+      "Yield",
+      "Do not enter"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Do not enter.",
+    "id": 3,
+    "image": "assets/signs/do-not-enter.jpg"
+  },
+  {
+    "id_in_chapter": 4,
+    "category": "signs",
+    "question": "THIS SIGN MEANS:",
+    "options": [
+      "No U-Turn",
+      "No Turning",
+      "No left turn",
+      "No right turn"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: No U-Turn.",
+    "id": 4,
+    "image": "assets/signs/no-u-turn.jpg"
+  },
+  {
+    "id_in_chapter": 5,
+    "category": "signs",
+    "question": "THIS SIGN MEANS:",
+    "options": [
+      "No U-Turn",
+      "No left turn",
+      "No right turn",
+      "No turning"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: No right turn.",
+    "id": 5,
+    "image": "assets/signs/no-right-turn.jpg"
+  },
+  {
+    "id_in_chapter": 6,
+    "category": "signs",
+    "question": "THIS SIGN MEANS:",
+    "options": [
+      "You must turn left or right",
+      "You are approaching a T-intersection",
+      "The road that you are on intersects with a divided highway",
+      "Designates an overpass above a divided highway"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: The road that you are on intersects with a divided highway.",
+    "id": 6,
+    "image": "assets/signs/divided-highway.jpg"
+  },
+  {
+    "id_in_chapter": 7,
+    "category": "signs",
+    "question": "YOU NEED TO USE EXTRA CAUTION WHEN DRIVING NEAR A PEDESTRIAN USING A WHITE CANE BECAUSE:",
+    "options": [
+      "He or she is deaf",
+      "He or she has a mental disability",
+      "He or she is blind",
+      "He or she has a walking problem"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: He or she is blind.",
+    "id": 7
+  },
+  {
+    "id_in_chapter": 8,
+    "category": "signs",
+    "question": "WHEN DRIVING NEAR A BLIND PEDESTRIAN WHO IS CARRYING A WHITE CANE OR USING A GUIDE DOG, YOU SHOULD:",
+    "options": [
+      "Slow down and be prepared to stop",
+      "Take the right-of-way",
+      "Proceed normally",
+      "Drive away quickly DIVIDED HIGHWAY --- Page 2 ---"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Slow down and be prepared to stop.",
+    "id": 8
+  },
+  {
+    "id_in_chapter": 9,
+    "category": "signs",
+    "question": "IF THERE ARE NO SIGNALS AT A RAILROAD CROSSING, YOU SHOULD:",
+    "options": [
+      "Slow down and prepare to stop if you see or hear a train approaching",
+      "Proceed as quickly as possible over the tracks",
+      "Proceed through the crossing at a normal rate",
+      "Proceed slowly over the tracks"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A circular yellow sign with a black X warns that a railroad crossing is ahead. Look and listen.",
+    "image": "assets/signs/railroad-crossing-ahead.jpg",
+    "id": 9
+  },
+  {
+    "id_in_chapter": 10,
+    "category": "signs",
+    "question": "YOU MAY DRIVE AROUND THE GATES AT A RAILROAD CROSSING:",
+    "options": [
+      "When the train has passed",
+      "Never",
+      "When the lights have stopped flashing",
+      "When other drivers drive around the gates"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A circular yellow sign with a black X warns that a railroad crossing is ahead. Look and listen.",
+    "image": "assets/signs/railroad-crossing-ahead.jpg",
+    "id": 10
+  }
+];
+
+const studySignsData = [];
