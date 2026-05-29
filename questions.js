@@ -270,6 +270,51 @@ const questions = [
     "explanation": "According to the PA Driver's Manual, the correct answer is: No passing zone.",
     "id": 18,
     "image": "assets/signs/no-passing-zone.jpg"
+  },
+  {
+    "id_in_chapter": 19,
+    "category": "signs",
+    "question": "WHICH OF THESE SIGNS IS USED TO SHOW THE END OF A DIVIDED HIGHWAY?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Indicates that you are on or approaching a divided highway. Keep to the right of the divider.",
+    "image": "assets/signs/divided-highway.jpg",
+    "id": 19
+  },
+  {
+    "id_in_chapter": 20,
+    "category": "signs",
+    "question": "THIS SIGN IS USED TO WARN DRIVERS ABOUT:",
+    "options": [
+      "Lane ends, merge left",
+      "Road curves ahead",
+      "Upcoming intersections",
+      "Road construction"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Lane ends, merge left.",
+    "id": 20,
+    "image": "assets/signs/lane-ends-merge-left.jpg"
+  },
+  {
+    "id_in_chapter": 21,
+    "category": "signs",
+    "question": "THIS SIGN SHOWS ONE TYPE OF:",
+    "options": [
+      "Intersection",
+      "Road curve",
+      "Right turn",
+      "Lane change"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Intersection.",
+    "id": 21,
+    "image": "assets/signs/cross-road.jpg"
   }
 ];
 

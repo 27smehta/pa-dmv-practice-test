@@ -63,3 +63,20 @@ function initLocalStorage() {
       }
     } catch (e) {
       console.error("Failed to parse local stats, resetting.", e);
+      saveStats();
+    }
+  } else {
+    saveStats();
+  }
+  
+  // Clear old cache once to resolve any bad translations cached previously
+  if (!localStorage.getItem('pa_dmv_cache_cleared_v3')) {
+    localStorage.removeItem('pa_dmv_translation_cache');
+    state.translationCache = { hi: {} };
+    localStorage.setItem('pa_dmv_cache_cleared_v3', 'true');
+  } else {
+    // Load saved translation cache
+    const savedCache = localStorage.getItem('pa_dmv_translation_cache');
+    if (savedCache) {
+      try {
+        state.translationCache = JSON.parse(savedCache);
