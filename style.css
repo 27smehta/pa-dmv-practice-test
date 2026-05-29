@@ -99,3 +99,15 @@ h1, h2, h3, h4, h5, h6 {
   filter: blur(80px);
   animation: float-slow 25s infinite alternate;
 }
+
+.gradient-shape-2 {
+  position: absolute;
+  bottom: -15%;
+  left: -10%;
+  width: 60vw;
+  height: 60vw;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(6, 182, 212, 0.12) 0%, rgba(6, 182, 212, 0) 70%);
+  filter: blur(80px);
+  animation: float-slow 30s infinite alternate-reverse;
+}

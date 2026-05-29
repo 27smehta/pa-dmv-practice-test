@@ -180,6 +180,51 @@ const questions = [
     "explanation": "According to the PA Driver's Manual, the correct answer is: Green with white letters.",
     "id": 12,
     "image": "assets/signs/highway-guide-sign.jpg"
+  },
+  {
+    "id_in_chapter": 13,
+    "category": "signs",
+    "question": "THIS SIGN IS USED TO WARN DRIVERS ABOUT:",
+    "options": [
+      "Upcoming intersections",
+      "Road construction",
+      "Road curves ahead",
+      "Changes in traffic lanes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Road curves ahead.",
+    "id": 13,
+    "image": "assets/signs/right-curve.jpg"
+  },
+  {
+    "id_in_chapter": 14,
+    "category": "signs",
+    "question": "THIS SIGN TELLS YOU THAT:",
+    "options": [
+      "No turns are allowed on this road",
+      "The road narrows ahead",
+      "There are a series of curves ahead",
+      "The road may be slippery when wet"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: There are a series of curves ahead.",
+    "id": 14,
+    "image": "assets/signs/winding-road.jpg"
+  },
+  {
+    "id_in_chapter": 15,
+    "category": "signs",
+    "question": "THIS SIGN MEANS:",
+    "options": [
+      "Left curve ahead",
+      "Series of curves",
+      "S curved ahead",
+      "Slippery when wet"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Slippery when wet.",
+    "id": 15,
+    "image": "assets/signs/slippery-when-wet.jpg"
   }
 ];
 

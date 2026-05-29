@@ -36,3 +36,13 @@ const views = {
   results: document.getElementById('view-results'),
   study: document.getElementById('view-study')
 };
+
+const navLinks = document.querySelectorAll('.nav-link');
+const modalOverlay = document.getElementById('modal-stats-overlay');
+
+// ==========================================================================
+// App Initialization
+// ==========================================================================
+document.addEventListener('DOMContentLoaded', () => {
+  initLocalStorage();
+  setupEventListeners();
