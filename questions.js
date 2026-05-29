@@ -150,6 +150,36 @@ const questions = [
     "explanation": "A circular yellow sign with a black X warns that a railroad crossing is ahead. Look and listen.",
     "image": "assets/signs/railroad-crossing-ahead.jpg",
     "id": 10
+  },
+  {
+    "id_in_chapter": 11,
+    "category": "signs",
+    "question": "IF YOU SEE THIS SIGN ABOVE YOUR LANE, YOU:",
+    "options": [
+      "May not exit the freeway in this lane",
+      "May continue through the interchange or exit the freeway in this lane",
+      "May stay in this lane and continue through the interchange",
+      "Must exit the freeway if you stay in this lane"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Must exit the freeway if you stay in this lane.",
+    "id": 11,
+    "image": "assets/signs/exit-only-highway-sign.jpg"
+  },
+  {
+    "id_in_chapter": 12,
+    "category": "signs",
+    "question": "HIGHWAY AND EXPRESSWAY GUIDE SIGNS ARE :",
+    "options": [
+      "Orange with black letters",
+      "Green with white letters",
+      "Yellow with black letters",
+      "Red with white letters"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Green with white letters.",
+    "id": 12,
+    "image": "assets/signs/highway-guide-sign.jpg"
   }
 ];
 

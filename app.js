@@ -24,3 +24,15 @@ let state = {
       exam: 0
     },
     history: [] // Array of { mode, score, total, passed, date }
+  }
+};
+
+// ==========================================================================
+// DOM Elements
+// ==========================================================================
+const views = {
+  dashboard: document.getElementById('view-dashboard'),
+  quiz: document.getElementById('view-quiz'),
+  results: document.getElementById('view-results'),
+  study: document.getElementById('view-study')
+};
