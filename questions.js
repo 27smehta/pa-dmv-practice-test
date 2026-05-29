@@ -225,6 +225,51 @@ const questions = [
     "explanation": "According to the PA Driver's Manual, the correct answer is: Slippery when wet.",
     "id": 15,
     "image": "assets/signs/slippery-when-wet.jpg"
+  },
+  {
+    "id_in_chapter": 16,
+    "category": "signs",
+    "question": "THIS SIGN INDICATES THAT:",
+    "options": [
+      "There is a steep hill ahead",
+      "No trucks are allowed on the hill",
+      "A logging road is ahead",
+      "There are trucks on the hill"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: There is a steep hill ahead.",
+    "id": 16,
+    "image": "assets/signs/hill-downgrade.jpg"
+  },
+  {
+    "id_in_chapter": 17,
+    "category": "signs",
+    "question": "A YELLOW AND BLACK DIAMOND-SHAPED SIGN:",
+    "options": [
+      "Warns you about conditions on or near the road",
+      "Helps direct you to cities and towns ahead",
+      "Tells you about traffic laws and regulations",
+      "Tells you about road construction ahead --- Page 3 ---"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Warns you about conditions on or near the road.",
+    "id": 17,
+    "image": "assets/signs/traffic-signal-ahead.jpg"
+  },
+  {
+    "id_in_chapter": 18,
+    "category": "signs",
+    "question": "THE SIGN WITH THIS SHAPE AND COLOR IS A _____________ SIGN.",
+    "options": [
+      "No passing zone",
+      "Wrong way",
+      "Railroad crossing",
+      "Stop"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: No passing zone.",
+    "id": 18,
+    "image": "assets/signs/no-passing-zone.jpg"
   }
 ];
 

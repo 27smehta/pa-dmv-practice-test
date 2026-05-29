@@ -46,3 +46,20 @@ const modalOverlay = document.getElementById('modal-stats-overlay');
 document.addEventListener('DOMContentLoaded', () => {
   initLocalStorage();
   setupEventListeners();
+  initTTS();
+  showView('dashboard');
+});
+
+// Sync and Load Stats from LocalStorage
+function initLocalStorage() {
+  const savedStats = localStorage.getItem('pa_dmv_practice_stats');
+  if (savedStats) {
+    try {
+      state.stats = JSON.parse(savedStats);
+      // Ensure basic structure exists
+      if (!state.stats.history) state.stats.history = [];
+      if (!state.stats.highScores) {
+        state.stats.highScores = { signs: 0, laws: 0, exam: 0 };
+      }
+    } catch (e) {
+      console.error("Failed to parse local stats, resetting.", e);
