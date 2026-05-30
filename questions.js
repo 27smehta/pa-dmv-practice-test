@@ -488,6 +488,49 @@ const questions = [
     "correctAnswer": 3,
     "explanation": "According to the PA Driver's Manual, the correct answer is: You are within the intersection.",
     "id": 33
+  },
+  {
+    "id_in_chapter": 34,
+    "category": "signs",
+    "question": "YOU MAY TURN LEFT AT A RED LIGHT IF:",
+    "options": [
+      "There is no traffic coming in the opposite direction",
+      "You are turning from a two-way street onto a one-way street",
+      "You are turning from a one-way street onto another one-way street",
+      "The car in front of you turns left"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: You are turning from a one-way street onto another one-way street.",
+    "id": 34
+  },
+  {
+    "id_in_chapter": 35,
+    "category": "signs",
+    "question": "IF A TRAFFIC LIGHT IS BROKEN OR NOT FUNCTIONING YOU SHOULD: A Stop and wait for it to be repaired B Stop and wait for a police officer to arrive",
+    "options": [
+      "Continue as if it were a four-way stop sign",
+      "Continue as you normally would --- Page 5 ---",
+      "Stop first and check for traffic and pedestrians",
+      "Have a right turn red arrow"
+    ],
+    "correctAnswer": 2,
+    "explanation": "An octagonal (eight-sided) red sign is always a STOP sign. You must come to a complete stop before the stop line, crosswalk, or intersection.",
+    "image": "assets/signs/stop.jpg",
+    "id": 35
+  },
+  {
+    "id_in_chapter": 37,
+    "category": "signs",
+    "question": "WHEN MAKING A RIGHT TURN ON A GREEN LIGHT, YOU MUST:",
+    "options": [
+      "Maintain normal driving speed",
+      "Stop and look for oncoming traffic",
+      "Yield to pedestrians",
+      "Increase your normal driving speed"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Yield to pedestrians.",
+    "id": 36
   }
 ];
 

@@ -144,3 +144,18 @@ function showView(viewName) {
   
   // Scroll to top
   window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function setupEventListeners() {
+  // Navigation links
+  navLinks.forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const targetView = link.getAttribute('data-view');
+      showView(targetView);
+    });
+  });
+
+  // Stats Modal
+  document.getElementById('btn-stats-toggle').addEventListener('click', openStatsModal);
+  document.getElementById('btn-close-modal').addEventListener('click', closeStatsModal);

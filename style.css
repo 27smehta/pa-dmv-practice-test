@@ -220,3 +220,32 @@ main {
   margin: 0 auto;
   padding: 2rem 1.5rem;
 }
+
+/* View Sections: Toggle Visibility */
+.view-section {
+  display: none;
+  opacity: 0;
+  transform: translateY(15px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.view-section.active {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* DASHBOARD VIEW */
+
+/* Hero Banner Card */
+.hero-banner {
+  position: relative;
+  background: linear-gradient(to right, rgba(15, 23, 42, 0.95) 40%, rgba(15, 23, 42, 0.4) 100%), 
+              url('assets/hero.png') center/cover no-repeat;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  padding: 3.5rem 3rem;
+  margin-bottom: 2.5rem;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
