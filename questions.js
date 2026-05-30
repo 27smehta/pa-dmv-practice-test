@@ -446,6 +446,48 @@ const questions = [
     "explanation": "An octagonal (eight-sided) red sign is always a STOP sign. You must come to a complete stop before the stop line, crosswalk, or intersection.",
     "image": "assets/signs/stop.jpg",
     "id": 30
+  },
+  {
+    "id_in_chapter": 31,
+    "category": "signs",
+    "question": "A STEADY GREEN LIGHT AT AN INTERSECTION MEANS THAT YOU:",
+    "options": [
+      "Must slow down and prepare to stop",
+      "Must stop and check for oncoming traffic before proceeding",
+      "May drive through the intersection if the road is clear",
+      "May not turn right"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: May drive through the intersection if the road is clear.",
+    "id": 31
+  },
+  {
+    "id_in_chapter": 32,
+    "category": "signs",
+    "question": "A STEADY YELLOW LIGHT MEANS THAT A _______ LIGHT WILL SOON APPEAR.",
+    "options": [
+      "Flashing yellow",
+      "Steady green",
+      "Steady red",
+      "Flashing red"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Steady red.",
+    "id": 32
+  },
+  {
+    "id_in_chapter": 33,
+    "category": "signs",
+    "question": "YOU MAY CONTINUE CAREFULLY THROUGH A YELLOW LIGHT IF:",
+    "options": [
+      "There is an emergency vehicle crossing your lane",
+      "There are no pedestrians crossing",
+      "You are turning right",
+      "You are within the intersection"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: You are within the intersection.",
+    "id": 33
   }
 ];
 

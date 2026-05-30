@@ -128,3 +128,19 @@ function showView(viewName) {
   navLinks.forEach(link => {
     if (link.getAttribute('data-view') === viewName) {
       link.classList.add('active');
+    } else {
+      link.classList.remove('active');
+    }
+  });
+
+  // Specific view entry hooks
+  if (viewName === 'dashboard') {
+    cleanupTimer();
+    updateDashboardStatsUI();
+  } else if (viewName === 'study') {
+    cleanupTimer();
+    renderStudyGuide();
+  }
+  
+  // Scroll to top
+  window.scrollTo({ top: 0, behavior: 'smooth' });
