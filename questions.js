@@ -576,6 +576,51 @@ const questions = [
     "explanation": "According to the PA Driver's Manual, the correct answer is: You may use this lane.",
     "svg": "<svg class=\"sign-svg\" viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"15\" y=\"15\" width=\"90\" height=\"90\" rx=\"12\" fill=\"#1e293b\" stroke=\"#475569\" stroke-width=\"3\" /><rect x=\"22\" y=\"22\" width=\"76\" height=\"76\" rx=\"8\" fill=\"#0f172a\" /><path d=\"M60,35 L60,80 M42,62 L60,80 L78,62\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" filter=\"drop-shadow(0 0 8px rgba(16, 185, 129, 0.8))\" /></svg>",
     "id": 39
+  },
+  {
+    "id_in_chapter": 41,
+    "category": "signs",
+    "question": "THIS SIGN MEANS:",
+    "options": [
+      "Pedestrians ahead",
+      "End of construction zone",
+      "School crossing ahead",
+      "Flagger ahead"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Flagger ahead.",
+    "id": 40,
+    "image": "assets/signs/flagger-ahead.jpg"
+  },
+  {
+    "id_in_chapter": 42,
+    "category": "signs",
+    "question": "THIS SIGN MEANS THAT:",
+    "options": [
+      "A community service group is picking up trash along the highway ahead",
+      "Workers are on or very close to the road in the work zone ahead",
+      "Children are at play ahead",
+      "There is a pedestrian crosswalk ahead"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Workers are on or very close to the road in the work zone ahead.",
+    "id": 41,
+    "image": "assets/signs/workers-ahead.jpg"
+  },
+  {
+    "id_in_chapter": 43,
+    "category": "signs",
+    "question": "WHEN AN ARROW PANEL IN A WORK ZONE SHOWS EITHER OF THE FOL LOWING PATTERNS, IT MEANS:",
+    "options": [
+      "The bulbs on the sign are burned out",
+      "Drive with caution",
+      "Changes lanes immediately",
+      "Tune your radio to a station that gives traffic updates"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Drive with caution.",
+    "id": 42,
+    "svg": "<svg class=\"sign-svg\" viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"25\" width=\"100\" height=\"70\" rx=\"6\" fill=\"#1e293b\" stroke=\"#475569\" stroke-width=\"3\"/><line x1=\"30\" y1=\"95\" x2=\"20\" y2=\"115\" stroke=\"#475569\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"90\" y1=\"95\" x2=\"100\" y2=\"115\" stroke=\"#475569\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"37\" r=\"7\" fill=\"#f59e0b\" filter=\"drop-shadow(0 0 6px #f59e0b)\"/><circle cx=\"100\" cy=\"37\" r=\"7\" fill=\"#f59e0b\" filter=\"drop-shadow(0 0 6px #f59e0b)\"/><circle cx=\"20\" cy=\"83\" r=\"7\" fill=\"#f59e0b\" filter=\"drop-shadow(0 0 6px #f59e0b)\"/><circle cx=\"100\" cy=\"83\" r=\"7\" fill=\"#f59e0b\" filter=\"drop-shadow(0 0 6px #f59e0b)\"/></svg>"
   }
 ];
 

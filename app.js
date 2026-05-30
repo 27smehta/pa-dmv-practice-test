@@ -175,3 +175,22 @@ function setupEventListeners() {
   studyTabs.forEach(tab => {
     tab.addEventListener('click', () => {
       studyTabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      
+      const targetContent = tab.getAttribute('data-tab');
+      document.querySelectorAll('.study-tab-content').forEach(content => {
+        if (content.id === `study-tab-${targetContent}`) {
+          content.classList.add('active');
+        } else {
+          content.classList.remove('active');
+        }
+      });
+    });
+  });
+}
+
+// ==========================================================================
+// Dashboard Stats UI Handler
+// ==========================================================================
+function updateDashboardStatsUI() {
+  const { testsTaken, passedCount, history } = state.stats;
