@@ -650,6 +650,48 @@ const questions = [
     "correctAnswer": 0,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Broken white.",
     "id": 44
+  },
+  {
+    "id_in_chapter": 46,
+    "category": "signs",
+    "question": "LANES OF TRAFFIC MOVING IN THE SAME DIRECTION ARE DIVIDED BY ____ LINES.",
+    "options": [
+      "Yellow",
+      "White",
+      "Red",
+      "Black"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: White.",
+    "id": 45
+  },
+  {
+    "id_in_chapter": 47,
+    "category": "signs",
+    "question": "YOU MAY NOT PASS ANOTHER CAR ON EITHER SIDE OF A _______ CENTERLINE.",
+    "options": [
+      "Combination solid and broken yellow",
+      "Single broken yellow",
+      "Double solid yellow",
+      "Single broken white"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Double solid yellow.",
+    "id": 46
+  },
+  {
+    "id_in_chapter": 48,
+    "category": "signs",
+    "question": "YOU MAY CROSS SOLID YELLOW LINES:",
+    "options": [
+      "To pass traffic moving in the same direction",
+      "During daylight hours only",
+      "At any time",
+      "When making turns"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: When making turns.",
+    "id": 47
   }
 ];
 
