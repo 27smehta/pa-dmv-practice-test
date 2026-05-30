@@ -249,3 +249,9 @@ main {
   overflow: hidden;
   box-shadow: var(--shadow-lg);
 }
+
+.hero-content {
+  max-width: 600px;
+  position: relative;
+  z-index: 2;
+}

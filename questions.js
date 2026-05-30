@@ -531,6 +531,51 @@ const questions = [
     "correctAnswer": 2,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Yield to pedestrians.",
     "id": 36
+  },
+  {
+    "id_in_chapter": 38,
+    "category": "signs",
+    "question": "THE SPEED LIMIT IS _______ MILES PER HOUR WHEN THE YELLOW LIGHTS ARE FLASHING ON THE SCHOOL ZONE SPEED SIGN.",
+    "options": [
+      "25",
+      "15",
+      "20",
+      "35"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A pentagon-shaped yellow-green sign warns that a school zone or school crossing is ahead.",
+    "image": "assets/signs/school-crossing-ahead.jpg",
+    "id": 37
+  },
+  {
+    "id_in_chapter": 39,
+    "category": "signs",
+    "question": "A FLASHING RED LIGHT AT A RAILROAD CROSSING MEANS:",
+    "options": [
+      "Stop, do not proceed until signals are completed",
+      "Slow down and proceed if clear",
+      "Proceed with caution",
+      "You have the right-of-way"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A circular yellow sign with a black X warns that a railroad crossing is ahead. Look and listen.",
+    "image": "assets/signs/railroad-crossing-ahead.jpg",
+    "id": 38
+  },
+  {
+    "id_in_chapter": 40,
+    "category": "signs",
+    "question": "THIS GREEN ARROW ON A LANE USE CONTROL SIGNAL MEANS THAT:",
+    "options": [
+      "You may use this lane",
+      "No traffic is allowed in this lane",
+      "You have the right-of-way",
+      "You must merge into this lane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: You may use this lane.",
+    "svg": "<svg class=\"sign-svg\" viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"15\" y=\"15\" width=\"90\" height=\"90\" rx=\"12\" fill=\"#1e293b\" stroke=\"#475569\" stroke-width=\"3\" /><rect x=\"22\" y=\"22\" width=\"76\" height=\"76\" rx=\"8\" fill=\"#0f172a\" /><path d=\"M60,35 L60,80 M42,62 L60,80 L78,62\" fill=\"none\" stroke=\"#10b981\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" filter=\"drop-shadow(0 0 8px rgba(16, 185, 129, 0.8))\" /></svg>",
+    "id": 39
   }
 ];
 

@@ -159,3 +159,19 @@ function setupEventListeners() {
   // Stats Modal
   document.getElementById('btn-stats-toggle').addEventListener('click', openStatsModal);
   document.getElementById('btn-close-modal').addEventListener('click', closeStatsModal);
+  modalOverlay.addEventListener('click', (e) => {
+    if (e.target === modalOverlay) closeStatsModal();
+  });
+
+  // Reset Stats
+  document.getElementById('btn-reset-stats').addEventListener('click', () => {
+    if (confirm("Are you sure you want to reset all your practice history and statistics? This cannot be undone.")) {
+      resetStats();
+    }
+  });
+
+  // Study Tab Switching
+  const studyTabs = document.querySelectorAll('.study-tab-btn');
+  studyTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      studyTabs.forEach(t => t.classList.remove('active'));
