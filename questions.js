@@ -315,6 +315,51 @@ const questions = [
     "explanation": "According to the PA Driver's Manual, the correct answer is: Intersection.",
     "id": 21,
     "image": "assets/signs/cross-road.jpg"
+  },
+  {
+    "id_in_chapter": 22,
+    "category": "signs",
+    "question": "THIS SIGN SHOWS ONE TYPE OF:",
+    "options": [
+      "Right turn",
+      "Intersection",
+      "Lane change",
+      "Road curve"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Intersection.",
+    "id": 22,
+    "image": "assets/signs/side-road.jpg"
+  },
+  {
+    "id_in_chapter": 23,
+    "category": "signs",
+    "question": "WHAT SHOULD YOU BE MOST CONCERNED ABOUT WHEN YOU SEE THIS SIGN?",
+    "options": [
+      "Driving with your headlights out of alignment because one side of your car is higher than the other",
+      "Damaging a tire, if you drift onto the shoulder",
+      "Hydroplaning, if the shoulder has water on it",
+      "Losing control of your vehicle, if you drift onto the shoulder, because of a drop off"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Losing control of your vehicle, if you drift onto the shoulder, because of a drop off.",
+    "id": 23,
+    "image": "assets/signs/shoulder-drop-off.jpg"
+  },
+  {
+    "id_in_chapter": 24,
+    "category": "signs",
+    "question": "WHAT IS THE MEANING OF THIS SIGN?",
+    "options": [
+      "The traffic signal ahead is red",
+      "The traffic signal ahead is broken",
+      "The traffic signal ahead is green",
+      "There is a traffic signal ahead"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: There is a traffic signal ahead.",
+    "id": 24,
+    "image": "assets/signs/traffic-signal-ahead.jpg"
   }
 ];
 

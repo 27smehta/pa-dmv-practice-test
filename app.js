@@ -80,3 +80,17 @@ function initLocalStorage() {
     if (savedCache) {
       try {
         state.translationCache = JSON.parse(savedCache);
+        if (!state.translationCache.hi) state.translationCache.hi = {};
+      } catch (e) {
+        console.error("Failed to parse translation cache.", e);
+      }
+    }
+  }
+
+  // Load saved language
+  const savedLang = localStorage.getItem('pa_dmv_current_language');
+  if (savedLang) {
+    state.currentLanguage = savedLang;
+  }
+  
+  updateDashboardStatsUI();
