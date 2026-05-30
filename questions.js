@@ -403,6 +403,49 @@ const questions = [
     "correctAnswer": 0,
     "explanation": "According to the PA Driver's Manual, the correct answer is: May still turn but you must yield to oncoming traffic.",
     "id": 27
+  },
+  {
+    "id_in_chapter": 28,
+    "category": "signs",
+    "question": "A STEADY YELLOW LIGHT AT AN INTERSECTION MEANS:",
+    "options": [
+      "Go",
+      "Yield to other cars",
+      "Slow down and prepare to stop",
+      "Stop"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Slow down and prepare to stop.",
+    "id": 28
+  },
+  {
+    "id_in_chapter": 29,
+    "category": "signs",
+    "question": "A FLASHING YELLOW LIGHT MEANS THAT YOU SHOULD:",
+    "options": [
+      "Slow down and proceed with care",
+      "Continue through if the way is clear",
+      "Stop and proceed when a green light appears",
+      "Stop and proceed when the way is clear"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Slow down and proceed with care.",
+    "id": 29
+  },
+  {
+    "id_in_chapter": 30,
+    "category": "signs",
+    "question": "YOU MUST STOP WHEN YOU SEE A:",
+    "options": [
+      "Flashing red light",
+      "Steady yellow light",
+      "Yellow arrow",
+      "Flashing yellow light"
+    ],
+    "correctAnswer": 0,
+    "explanation": "An octagonal (eight-sided) red sign is always a STOP sign. You must come to a complete stop before the stop line, crosswalk, or intersection.",
+    "image": "assets/signs/stop.jpg",
+    "id": 30
   }
 ];
 

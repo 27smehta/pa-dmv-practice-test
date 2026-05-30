@@ -110,3 +110,21 @@ function saveTranslationCache() {
 function showView(viewName) {
   stopSpeech();
   state.currentView = viewName;
+  
+  // Toggle active class on sections
+  Object.keys(views).forEach(key => {
+    if (key === viewName) {
+      views[key].style.display = 'block';
+      // Trigger reflow for transition
+      views[key].offsetHeight;
+      views[key].classList.add('active');
+    } else {
+      views[key].classList.remove('active');
+      views[key].style.display = 'none';
+    }
+  });
+
+  // Toggle active navigation link
+  navLinks.forEach(link => {
+    if (link.getAttribute('data-view') === viewName) {
+      link.classList.add('active');
