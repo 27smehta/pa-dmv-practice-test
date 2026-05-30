@@ -194,3 +194,16 @@ function setupEventListeners() {
 // ==========================================================================
 function updateDashboardStatsUI() {
   const { testsTaken, passedCount, history } = state.stats;
+  
+  // Calculate Pass Rate
+  const passRate = testsTaken > 0 ? Math.round((passedCount / testsTaken) * 100) : 0;
+  
+  // Update dashboard counters
+  document.getElementById('stat-total-tests').innerText = testsTaken;
+  document.getElementById('stat-pass-rate').innerText = `${passRate}%`;
+  document.getElementById('stat-passed-exams').innerText = passedCount;
+  
+  // Find highest score in mock exam
+  const examHigh = state.stats.highScores.exam || 0;
+  document.getElementById('stat-high-score').innerText = `${examHigh}/18`;
+}

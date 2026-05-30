@@ -621,6 +621,35 @@ const questions = [
     "explanation": "According to the PA Driver's Manual, the correct answer is: Drive with caution.",
     "id": 42,
     "svg": "<svg class=\"sign-svg\" viewBox=\"0 0 120 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"10\" y=\"25\" width=\"100\" height=\"70\" rx=\"6\" fill=\"#1e293b\" stroke=\"#475569\" stroke-width=\"3\"/><line x1=\"30\" y1=\"95\" x2=\"20\" y2=\"115\" stroke=\"#475569\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"90\" y1=\"95\" x2=\"100\" y2=\"115\" stroke=\"#475569\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"37\" r=\"7\" fill=\"#f59e0b\" filter=\"drop-shadow(0 0 6px #f59e0b)\"/><circle cx=\"100\" cy=\"37\" r=\"7\" fill=\"#f59e0b\" filter=\"drop-shadow(0 0 6px #f59e0b)\"/><circle cx=\"20\" cy=\"83\" r=\"7\" fill=\"#f59e0b\" filter=\"drop-shadow(0 0 6px #f59e0b)\"/><circle cx=\"100\" cy=\"83\" r=\"7\" fill=\"#f59e0b\" filter=\"drop-shadow(0 0 6px #f59e0b)\"/></svg>"
+  },
+  {
+    "id_in_chapter": 44,
+    "category": "signs",
+    "question": "THE CENTER LANE IN THE ILLUSTRATION IS USED FOR:",
+    "options": [
+      "Regular travel",
+      "Left turns only",
+      "Passing only",
+      "Emergency vehicles only ROAD WORK AHEAD --- Page 6 ---"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Left turns only.",
+    "id": 43,
+    "image": "assets/signs/center-turn-lane.jpg"
+  },
+  {
+    "id_in_chapter": 45,
+    "category": "signs",
+    "question": "YOU MAY PASS IF THE LINE DIVIDING TWO LANES IS A ___________ LINE.",
+    "options": [
+      "Broken white",
+      "Double solid yellow",
+      "Solid yellow",
+      "Solid white"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Broken white.",
+    "id": 44
   }
 ];
 
