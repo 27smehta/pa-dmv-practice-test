@@ -360,6 +360,49 @@ const questions = [
     "explanation": "According to the PA Driver's Manual, the correct answer is: There is a traffic signal ahead.",
     "id": 24,
     "image": "assets/signs/traffic-signal-ahead.jpg"
+  },
+  {
+    "id_in_chapter": 25,
+    "category": "signs",
+    "question": "THIS SIGN MEANS:",
+    "options": [
+      "Divided highway ends",
+      "One-way street begins",
+      "One-way street ends",
+      "Divided highway begins"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Divided highway begins.",
+    "id": 25,
+    "image": "assets/signs/divided-highway-begins.jpg"
+  },
+  {
+    "id_in_chapter": 26,
+    "category": "signs",
+    "question": "FROM TOP TO BOTTOM, THE FOLLOWING IS THE PROPER ORDER FOR TRAFFIC LIGHTS:",
+    "options": [
+      "Red, yellow, green",
+      "Red, green, yellow",
+      "Green, red, yellow",
+      "Green, yellow, red LANE ENDS MERGE LEFT 12 3 4 LANE ENDS MERGE LEFT --- Page 4 ---"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Red, yellow, green.",
+    "id": 26
+  },
+  {
+    "id_in_chapter": 27,
+    "category": "signs",
+    "question": "IF A GREEN ARROW TURNS INTO A GREEN LIGHT, YOU:",
+    "options": [
+      "May still turn but you must yield to oncoming traffic",
+      "May no longer turn and must proceed straight",
+      "Still have the right of way to turn",
+      "No longer have to turn the way the arrow indicates"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: May still turn but you must yield to oncoming traffic.",
+    "id": 27
   }
 ];
 

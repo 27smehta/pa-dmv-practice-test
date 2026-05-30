@@ -94,3 +94,19 @@ function initLocalStorage() {
   }
   
   updateDashboardStatsUI();
+}
+
+function saveStats() {
+  localStorage.setItem('pa_dmv_practice_stats', JSON.stringify(state.stats));
+}
+
+function saveTranslationCache() {
+  localStorage.setItem('pa_dmv_translation_cache', JSON.stringify(state.translationCache));
+}
+
+// ==========================================================================
+// Navigation & View Switching
+// ==========================================================================
+function showView(viewName) {
+  stopSpeech();
+  state.currentView = viewName;
