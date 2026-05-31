@@ -1034,6 +1034,48 @@ const questions = [
     "correctAnswer": 0,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Take longer distances than cars to stop.",
     "id": 71
+  },
+  {
+    "id_in_chapter": 16,
+    "category": "laws",
+    "question": "IF YOU STOP AT A RAILROAD CROSSING WITH MORE THAN ONE TRACK:",
+    "options": [
+      "Wait until you have a clear view of both tracks",
+      "Stop on the railroad track and watch for another train",
+      "Go through as soon as the train passes",
+      "Go through when one of the tracks is free --- Page 3 ---"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Wait until you have a clear view of both tracks.",
+    "id": 72
+  },
+  {
+    "id_in_chapter": 17,
+    "category": "laws",
+    "question": "IF YOU ARE FOLLOWING A TRUCK THAT SWINGS LEFT BEFORE MAKING A RIGHT TURN AT AN INTERSECTION, YOU SHOULD REMEMBER THAT IT IS VERY DANGEROUS TO:",
+    "options": [
+      "Try to squeeze between the truck and curb to make a right turn",
+      "Apply your brakes until the truck has completed the turn",
+      "Violate the \u201c4 \u2013 second\u201d following distance rule",
+      "Honk your horn at the truck driver"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Try to squeeze between the truck and curb to make a right turn.",
+    "id": 73
+  },
+  {
+    "id_in_chapter": 18,
+    "category": "laws",
+    "question": "THE ONLY TIME YOU DO NOT HAVE TO STOP FOR A SCHOOL BUS WHOSE RED LIGHTS ARE FLASHING AND STOP ARM IS EXTENDED IS WHEN YOU:",
+    "options": [
+      "Are driving on the opposite side of a divided highway",
+      "Are behind the bus",
+      "See no children present",
+      "Can safely pass on the left"
+    ],
+    "correctAnswer": 0,
+    "explanation": "In PA, you must stop at least 10 feet away from a stopped school bus with red lights flashing and stop arm extended. The only exception is if you are driving on the opposite side of a divided highway split by a physical barrier.",
+    "id": 74
   }
 ];
 

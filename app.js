@@ -355,3 +355,16 @@ function renderQuestion() {
       // Set status classes if answered in practice mode
       if (hasAnswered) {
         btn.classList.add('disabled');
+        btn.disabled = true;
+        
+        if (isPractice) {
+          if (index === renderedQuestion.correctAnswer) {
+            btn.classList.add('correct');
+          } else if (index === savedAnswer) {
+            btn.classList.add('incorrect');
+          }
+        } else {
+          // In Exam Mode, just show selected state
+          if (index === savedAnswer) {
+            btn.classList.add('selected');
+          }
