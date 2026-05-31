@@ -992,6 +992,48 @@ const questions = [
     "correctAnswer": 2,
     "explanation": "Alcohol impairs concentration, perception, and reaction time. Pennsylvania laws strictly penalize driving under the influence (DUI).",
     "id": 68
+  },
+  {
+    "id_in_chapter": 13,
+    "category": "laws",
+    "question": "AT NIGHT, IT IS HARDEST TO SEE:",
+    "options": [
+      "Road signs",
+      "Pedestrians",
+      "Other motorists",
+      "Street lights"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Pedestrians.",
+    "id": 69
+  },
+  {
+    "id_in_chapter": 14,
+    "category": "laws",
+    "question": "WHEN A TRUCK DRIVER BEHIND YOU WANTS TO PASS YOUR VEHICLE, YOUR SPEED SHOULD:",
+    "options": [
+      "Remain steady or decrease",
+      "Change lanes",
+      "Change",
+      "Increase"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Remain steady or decrease.",
+    "id": 70
+  },
+  {
+    "id_in_chapter": 15,
+    "category": "laws",
+    "question": "WHEN SHARING THE ROAD WITH A TRUCK, IT IS IMPORTANT TO REMEMBER THAT, IN GENERAL, TRUCKS:",
+    "options": [
+      "Take longer distances than cars to stop",
+      "Require less time to pass on a downgrade than cars",
+      "Require less turning radius than cars",
+      "Require less time to pass on an incline than cars"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Take longer distances than cars to stop.",
+    "id": 71
   }
 ];
 

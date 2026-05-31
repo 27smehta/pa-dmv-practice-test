@@ -337,3 +337,21 @@ function renderQuestion() {
       mediaContainer.innerHTML = renderedQuestion.svg;
     } else {
       mediaContainer.style.display = 'none';
+      mediaContainer.innerHTML = '';
+    }
+    
+    // Render options list
+    const optionsList = document.getElementById('quiz-options-list');
+    optionsList.innerHTML = '';
+    
+    const savedAnswer = state.selectedAnswers[state.currentQuestionIndex];
+    const hasAnswered = savedAnswer !== null;
+    
+    renderedQuestion.options.forEach((optionText, index) => {
+      const btn = document.createElement('button');
+      btn.className = 'option-btn';
+      btn.setAttribute('aria-label', `Option ${String.fromCharCode(65 + index)}: ${optionText}`);
+      
+      // Set status classes if answered in practice mode
+      if (hasAnswered) {
+        btn.classList.add('disabled');
