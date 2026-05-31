@@ -476,3 +476,29 @@ main {
 }
 
 .signs-card .mode-card-icon { background: rgba(6, 182, 212, 0.12); color: var(--accent-cyan); }
+.laws-card .mode-card-icon { background: rgba(245, 158, 11, 0.12); color: var(--accent-amber); }
+.exam-card .mode-card-icon { background: rgba(244, 63, 94, 0.12); color: var(--accent-rose); }
+.study-card .mode-card-icon { background: rgba(16, 185, 129, 0.12); color: var(--accent-emerald); }
+
+.mode-card-title {
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.mode-card-desc {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+  flex-grow: 1;
+}
+
+.mode-card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-color);
+  padding-top: 1.25rem;
+  font-weight: 500;
+}

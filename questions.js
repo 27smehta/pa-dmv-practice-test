@@ -1076,6 +1076,48 @@ const questions = [
     "correctAnswer": 0,
     "explanation": "In PA, you must stop at least 10 feet away from a stopped school bus with red lights flashing and stop arm extended. The only exception is if you are driving on the opposite side of a divided highway split by a physical barrier.",
     "id": 74
+  },
+  {
+    "id_in_chapter": 19,
+    "category": "laws",
+    "question": "WHEN A SCHOOL BUS HAS ITS LIGHTS FLASHING AND ITS STOP ARM EXTENDED, YOU MUST:",
+    "options": [
+      "Stop at least 10 feet away from the bus",
+      "Pass if children have exited the bus",
+      "Stop if the bus is on the opposite side of a barrier",
+      "Drive slowly by the bus"
+    ],
+    "correctAnswer": 0,
+    "explanation": "In PA, you must stop at least 10 feet away from a stopped school bus with red lights flashing and stop arm extended. The only exception is if you are driving on the opposite side of a divided highway split by a physical barrier.",
+    "id": 75
+  },
+  {
+    "id_in_chapter": 20,
+    "category": "laws",
+    "question": "AFTER A TRAIN HAS PASSED, YOU SHOULD:",
+    "options": [
+      "Check again for approaching trains and proceed with caution",
+      "Wait for a green light",
+      "Proceed across the tracks",
+      "Blow horn and proceed"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Check again for approaching trains and proceed with caution.",
+    "id": 76
+  },
+  {
+    "id_in_chapter": 21,
+    "category": "laws",
+    "question": "IF YOU NEED TO SLOW DOWN OR STOP WHEN OTHER DRIVERS MAY NOT EXPECT IT, YOU SHOULD:",
+    "options": [
+      "Quickly tap your brake pedal a few times",
+      "Use your emergency brake",
+      "Look over your shoulder for traffic in your blind spot",
+      "Get ready to blow your horn"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Quickly tap your brake pedal a few times.",
+    "id": 77
   }
 ];
 

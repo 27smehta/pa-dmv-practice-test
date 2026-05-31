@@ -368,3 +368,21 @@ function renderQuestion() {
           if (index === savedAnswer) {
             btn.classList.add('selected');
           }
+        }
+      }
+      
+      const badge = document.createElement('div');
+      badge.className = 'option-badge';
+      badge.innerText = String.fromCharCode(65 + index); // A, B, C, D
+      
+      const textSpan = document.createElement('span');
+      textSpan.className = 'option-text';
+      textSpan.innerText = optionText;
+      
+      btn.appendChild(badge);
+      btn.appendChild(textSpan);
+      
+      // Add Click listener
+      btn.addEventListener('click', () => {
+        if (state.selectedAnswers[state.currentQuestionIndex] === null) {
+          selectOption(index);
