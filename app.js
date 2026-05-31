@@ -304,3 +304,19 @@ function renderQuestion() {
   
   // Ensure the language select reflects the current language
   const langSelect = document.getElementById('quiz-language-select');
+  if (langSelect && langSelect.value !== state.currentLanguage) {
+    langSelect.value = state.currentLanguage;
+  }
+  
+  // Hide loader and show content at start
+  const loader = document.getElementById('quiz-translation-loader');
+  const wrapper = document.getElementById('quiz-question-content-wrapper');
+  if (loader && wrapper) {
+    loader.classList.remove('active');
+    wrapper.style.display = 'block';
+  }
+  
+  ensureTranslation(currentQuestion, state.currentLanguage, (renderedQuestion) => {
+    // Update progress bar
+    const total = state.quizQuestions.length;
+    const progressPercent = Math.round(((state.currentQuestionIndex) / total) * 100);

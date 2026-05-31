@@ -908,6 +908,48 @@ const questions = [
     "correctAnswer": 2,
     "explanation": "According to the PA Driver's Manual, the correct answer is: To run out in front of you without looking.",
     "id": 62
+  },
+  {
+    "id_in_chapter": 7,
+    "category": "laws",
+    "question": "IF YOU ARE DRIVING BEHIND A MOTORCYCLE, YOU MUST:",
+    "options": [
+      "Allow the motorcycle to use a complete lane",
+      "Drive on the shoulder beside the motorcycle",
+      "Allow the motorcycle to use only half a lane",
+      "Pass in the same lane where the motorcycle is driving"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Allow the motorcycle to use a complete lane.",
+    "id": 63
+  },
+  {
+    "id_in_chapter": 8,
+    "category": "laws",
+    "question": "WHEN TRAVELING BEHIND A MOTORCYCLE:",
+    "options": [
+      "Allow a following distance of at least 2 car lengths",
+      "Allow at least 2 seconds of following distance",
+      "Allow at least 4 seconds of following distance",
+      "Allow a following distance of at least 4 motorcycle lengths --- Page 2 ---"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Allow at least 4 seconds of following distance.",
+    "id": 64
+  },
+  {
+    "id_in_chapter": 9,
+    "category": "laws",
+    "question": "YOU NEED TO USE EXTRA CAUTION WHEN DRIVING NEAR A PEDESTRIAN USING A WHITE CANE BECAUSE:",
+    "options": [
+      "He or she is deaf",
+      "He or she has a mental disability",
+      "He or she is blind",
+      "He or she has a walking problem"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: He or she is blind.",
+    "id": 65
   }
 ];
 
