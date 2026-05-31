@@ -255,3 +255,20 @@ function startMockExam() {
   cleanupTimer();
   state.activeQuizMode = 'exam';
   state.currentQuestionIndex = 0;
+  state.flaggedQuestions.clear();
+  
+  // In PA DMV, Mock exam is 18 questions: 9 signs and 9 laws
+  const signsPool = questions.filter(q => q.category === 'signs');
+  const lawsPool = questions.filter(q => q.category === 'laws');
+  
+  const selectedSigns = shuffleArray(signsPool).slice(0, 9);
+  const selectedLaws = shuffleArray(lawsPool).slice(0, 9);
+  
+  // Merge and shuffle together
+  state.quizQuestions = shuffleArray([...selectedSigns, ...selectedLaws]);
+  
+  // Reset answers
+  state.selectedAnswers = new Array(state.quizQuestions.length).fill(null);
+  
+  // Configure UI for Exam Mode (Show timer, grid sidebar)
+  document.getElementById('quiz-timer-container').style.display = 'flex';

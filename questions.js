@@ -779,6 +779,51 @@ const questions = [
     "correctAnswer": 2,
     "explanation": "According to the PA Driver's Manual, the correct answer is: The maximum safe speed under ideal road and weather conditions.",
     "id": 53
+  },
+  {
+    "id_in_chapter": 55,
+    "category": "signs",
+    "question": "A HIGHWAY WITH TWO-WAY TRAFFIC IS MARKED BY WHICH OF THESE SIGNS?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: 3.",
+    "id": 54,
+    "image": "assets/signs/two-way-traffic-ahead.jpg"
+  },
+  {
+    "id_in_chapter": 56,
+    "category": "signs",
+    "question": "FROM THE CENTER LANE, WHAT MANEUVERS CAN YOU PERFORM?",
+    "options": [
+      "Make left turns",
+      "Make U-turns",
+      "Pass slower-moving traffic",
+      "All of the above"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Make left turns.",
+    "id": 55,
+    "image": "assets/signs/center-turn-lane.jpg"
+  },
+  {
+    "id_in_chapter": 57,
+    "category": "signs",
+    "question": "WHICH OF THESE SIGNS MEANS THAT DRIVERS SHOULD KEEP TO THE RIGHT?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4 LANE ENDS MERGE LEFT 12 3 4 LANE ENDS MERGE LEFT 12 3 4 --- Page 8 ---"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Directs you to keep your vehicle to the right side of an upcoming traffic island, barrier, or median divider.",
+    "image": "assets/signs/keep-right.jpg",
+    "id": 56
   }
 ];
 
