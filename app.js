@@ -272,3 +272,19 @@ function startMockExam() {
   
   // Configure UI for Exam Mode (Show timer, grid sidebar)
   document.getElementById('quiz-timer-container').style.display = 'flex';
+  document.getElementById('quiz-grid-layout').classList.add('exam-mode');
+  document.getElementById('exam-sidebar').style.display = 'flex';
+  
+  const badge = document.getElementById('quiz-mode-badge');
+  badge.className = 'quiz-badge exam';
+  badge.innerText = 'PA DMV Mock Exam';
+  
+  // Set up timer (20 minutes = 1200 seconds)
+  state.examTimeRemaining = 20 * 60;
+  updateTimerUI();
+  state.timerInterval = setInterval(countdownTimer, 1000);
+  
+  // Render sidebar question dot matrix
+  renderExamSidebarGrid();
+  
+  showView('quiz');

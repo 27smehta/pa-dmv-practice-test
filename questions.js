@@ -824,6 +824,48 @@ const questions = [
     "explanation": "Directs you to keep your vehicle to the right side of an upcoming traffic island, barrier, or median divider.",
     "image": "assets/signs/keep-right.jpg",
     "id": 56
+  },
+  {
+    "id_in_chapter": 1,
+    "category": "laws",
+    "question": "TEENAGE DRIVERS ARE MORE LIKELY TO BE INVOLVED IN A CRASH WHEN:",
+    "options": [
+      "They are driving with their pet as a passenger",
+      "They are driving with adult passengers",
+      "They are driving with teenage passengers",
+      "They are driving without any passengers"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: They are driving with teenage passengers.",
+    "id": 57
+  },
+  {
+    "id_in_chapter": 2,
+    "category": "laws",
+    "question": "DRIVERS WHO EAT AND DRINK WHILE DRIVING:",
+    "options": [
+      "Have no driving errors",
+      "Have trouble driving slow",
+      "Are better drivers because they are not hungry",
+      "Have trouble controlling their vehicles"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Have trouble controlling their vehicles.",
+    "id": 58
+  },
+  {
+    "id_in_chapter": 3,
+    "category": "laws",
+    "question": "PREPARING TO SMOKE AND SMOKING WHILE DRIVING:",
+    "options": [
+      "Do not affect driving abilities",
+      "Help maintain driver alertness",
+      "Are distracting activities",
+      "Are not distracting activities"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Are distracting activities.",
+    "id": 59
   }
 ];
 
