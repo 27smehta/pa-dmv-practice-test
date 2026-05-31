@@ -866,6 +866,48 @@ const questions = [
     "correctAnswer": 2,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Are distracting activities.",
     "id": 59
+  },
+  {
+    "id_in_chapter": 4,
+    "category": "laws",
+    "question": "THE TOP MAJOR CRASH TYPE FOR 16 YEAR OLD DRIVERS IN PENNSYLVANIA IS:",
+    "options": [
+      "Single vehicle/run-off-the-road",
+      "Being sideswiped on an interstate",
+      "Driving in reverse on a side street",
+      "Driving on the shoulder of a highway"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Single vehicle/run-off-the-road.",
+    "id": 60
+  },
+  {
+    "id_in_chapter": 5,
+    "category": "laws",
+    "question": "WHEN PASSING A BICYCLIST, YOU SHOULD:",
+    "options": [
+      "Blast your horn to alert the bicyclist",
+      "Move as far left as possible",
+      "Remain in the center of the lane",
+      "Put on your four-way flashers"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Move as far left as possible.",
+    "id": 61
+  },
+  {
+    "id_in_chapter": 6,
+    "category": "laws",
+    "question": "WHEN YOU DRIVE THROUGH AN AREA WHERE CHILDREN ARE PLAYING, YOU SHOULD EXPECT THEM:",
+    "options": [
+      "To know when it is safe to cross",
+      "To stop at the curb before crossing the street",
+      "To run out in front of you without looking",
+      "Not to cross unless they are with an adult"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: To run out in front of you without looking.",
+    "id": 62
   }
 ];
 

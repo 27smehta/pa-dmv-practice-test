@@ -387,3 +387,23 @@ main {
   color: var(--text-muted);
   font-weight: 500;
 }
+
+/* Test Selector Cards Grid */
+.modes-title {
+  margin-bottom: 1.5rem;
+  font-size: 1.75rem;
+  position: relative;
+  padding-left: 0.75rem;
+}
+
+.modes-title::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 15%;
+  height: 70%;
+  width: 4px;
+  background: var(--accent-cyan);
+  border-radius: 2px;
+  box-shadow: var(--shadow-neon-cyan);
+}

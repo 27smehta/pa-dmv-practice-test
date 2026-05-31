@@ -288,3 +288,19 @@ function startMockExam() {
   renderExamSidebarGrid();
   
   showView('quiz');
+  renderQuestion();
+}
+
+// ==========================================================================
+// Quiz Gameplay & Rendering
+// ==========================================================================
+function renderQuestion() {
+  stopSpeech();
+  
+  const currentQuestion = state.quizQuestions[state.currentQuestionIndex];
+  if (!currentQuestion) return;
+  
+  const isPractice = state.activeQuizMode !== 'exam';
+  
+  // Ensure the language select reflects the current language
+  const langSelect = document.getElementById('quiz-language-select');
