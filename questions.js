@@ -1118,6 +1118,34 @@ const questions = [
     "correctAnswer": 0,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Quickly tap your brake pedal a few times.",
     "id": 77
+  },
+  {
+    "id_in_chapter": 22,
+    "category": "laws",
+    "question": "WHEN YOU ARE PLANNING TO MAKE A TURN, YOU SHOULD ACTIVATE YOUR TURN SIGNALS:",
+    "options": [
+      "Only if there are other drivers following you",
+      "Just as the front of your car reaches the intersection",
+      "3 to 4 seconds before you reach the intersection",
+      "2 car lengths before reaching the intersection"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: 3 to 4 seconds before you reach the intersection.",
+    "id": 78
+  },
+  {
+    "id_in_chapter": 23,
+    "category": "laws",
+    "question": "BEFORE PASSING ANOTHER VEHICLE YOU SHOULD:",
+    "options": [
+      "Flash your headlights to alert the driver",
+      "Turn on your four-way flashers to warn the driver",
+      "Give the proper turn signal to show you are changing lanes",
+      "Sound your horn to get the drivers attention"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Give the proper turn signal to show you are changing lanes.",
+    "id": 79
   }
 ];
 

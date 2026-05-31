@@ -502,3 +502,13 @@ main {
   padding-top: 1.25rem;
   font-weight: 500;
 }
+
+.mode-card-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.mode-card-meta-item i {
+  font-size: 1rem;
+}

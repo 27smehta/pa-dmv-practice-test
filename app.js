@@ -386,3 +386,18 @@ function renderQuestion() {
       btn.addEventListener('click', () => {
         if (state.selectedAnswers[state.currentQuestionIndex] === null) {
           selectOption(index);
+        }
+      });
+      
+      optionsList.appendChild(btn);
+    });
+    
+    // Practice feedback drawer handling
+    const feedbackDrawer = document.getElementById('quiz-feedback-drawer');
+    if (isPractice && hasAnswered) {
+      const isCorrect = savedAnswer === renderedQuestion.correctAnswer;
+      const statusHeader = document.getElementById('feedback-status-header');
+      
+      if (isCorrect) {
+        statusHeader.className = 'feedback-status correct';
+        statusHeader.innerHTML = '<i class="fas fa-check-circle"></i> Correct!';
