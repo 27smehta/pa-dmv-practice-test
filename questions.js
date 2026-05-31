@@ -692,6 +692,49 @@ const questions = [
     "correctAnswer": 3,
     "explanation": "According to the PA Driver's Manual, the correct answer is: When making turns.",
     "id": 47
+  },
+  {
+    "id_in_chapter": 49,
+    "category": "signs",
+    "question": "THE ROAD EDGE ON THE RIGHT SIDE IS MARKED BY A ___________ LINE.",
+    "options": [
+      "Broken white",
+      "Solid yellow",
+      "Solid white",
+      "Broken yellow audio"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Solid white.",
+    "id": 48
+  },
+  {
+    "id_in_chapter": 50,
+    "category": "signs",
+    "question": "LANES OF TRAFFIC MOVING IN THE OPPOSITE DIRECTION ARE DIVIDED BY ____ LINES.",
+    "options": [
+      "White",
+      "Red",
+      "Black",
+      "Yellow"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Yellow.",
+    "id": 49
+  },
+  {
+    "id_in_chapter": 51,
+    "category": "signs",
+    "question": "WHEN YOU SEE THIS BLACK AND YELLOW SIGN, IT MEANS:",
+    "options": [
+      "The road to the right is for one-way traffic only",
+      "Detour to the right because of road construction",
+      "Slow down because the road ahead changes direction at an extreme angle",
+      "There is a cross road ahead on your right"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Slow down because the road ahead changes direction at an extreme angle.",
+    "id": 50,
+    "image": "assets/signs/one-direction-arrow.jpg"
   }
 ];
 

@@ -224,3 +224,18 @@ function shuffleArray(array) {
 
 function startPractice(mode) {
   cleanupTimer();
+  state.activeQuizMode = mode;
+  state.currentQuestionIndex = 0;
+  state.flaggedQuestions.clear();
+  
+  // Filter questions based on mode
+  let filtered = questions.filter(q => q.category === mode);
+  // Shuffle and select exactly 15 random questions
+  let shuffled = shuffleArray(filtered);
+  state.quizQuestions = shuffled.slice(0, Math.min(15, shuffled.length));
+  
+  // Reset user answers
+  state.selectedAnswers = new Array(state.quizQuestions.length).fill(null);
+  
+  // Configure UI for Practice Mode (Hide timer, grid sidebar)
+  document.getElementById('quiz-timer-container').style.display = 'none';
