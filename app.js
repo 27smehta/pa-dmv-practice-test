@@ -401,3 +401,20 @@ function renderQuestion() {
       if (isCorrect) {
         statusHeader.className = 'feedback-status correct';
         statusHeader.innerHTML = '<i class="fas fa-check-circle"></i> Correct!';
+      } else {
+        statusHeader.className = 'feedback-status incorrect';
+        statusHeader.innerHTML = '<i class="fas fa-times-circle"></i> Incorrect';
+      }
+      
+      document.getElementById('feedback-explanation-text').innerText = renderedQuestion.explanation;
+      feedbackDrawer.classList.add('active');
+    } else {
+      feedbackDrawer.classList.remove('active');
+    }
+    
+    // Render bottom actions (Prev, Flag, Next/Submit buttons)
+    renderActionControls();
+    
+    // In exam mode, update current dot highlight
+    if (!isPractice) {
+      updateExamSidebarGridHighlight();

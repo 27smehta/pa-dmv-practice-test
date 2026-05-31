@@ -1146,6 +1146,48 @@ const questions = [
     "correctAnswer": 2,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Give the proper turn signal to show you are changing lanes.",
     "id": 79
+  },
+  {
+    "id_in_chapter": 24,
+    "category": "laws",
+    "question": "YOUR BLIND SPOT IS THE AREA OF THE ROAD:",
+    "options": [
+      "You cannot see without moving your head",
+      "Directly behind your vehicle",
+      "You see in your rearview mirror",
+      "You see in your side mirror --- Page 4 ---"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: You cannot see without moving your head.",
+    "id": 80
+  },
+  {
+    "id_in_chapter": 25,
+    "category": "laws",
+    "question": "BEFORE PASSING ANOTHER VEHICLE, YOU SHOULD SIGNAL:",
+    "options": [
+      "Just before changing lanes",
+      "At any time",
+      "After changing lanes",
+      "Early enough so others know your plans"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Early enough so others know your plans.",
+    "id": 81
+  },
+  {
+    "id_in_chapter": 26,
+    "category": "laws",
+    "question": "BEFORE CHANGING LANES ON A MULTI-LANE HIGHWAY YOU SHOULD:",
+    "options": [
+      "Sound your horn",
+      "Turn on your headlights",
+      "Reduce your speed",
+      "Check your mirrors and blind spots"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Check your mirrors and blind spots.",
+    "id": 82
   }
 ];
 
