@@ -950,6 +950,48 @@ const questions = [
     "correctAnswer": 2,
     "explanation": "According to the PA Driver's Manual, the correct answer is: He or she is blind.",
     "id": 65
+  },
+  {
+    "id_in_chapter": 10,
+    "category": "laws",
+    "question": "WHEN DRIVING NEAR A BLIND PEDESTRIAN WHO IS CARRYING A WHITE CANE OR USING A GUIDE DOG, YOU SHOULD:",
+    "options": [
+      "Slow down and be prepared to stop",
+      "Take the right-of-way",
+      "Proceed normally",
+      "Drive away quickly"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Slow down and be prepared to stop.",
+    "id": 66
+  },
+  {
+    "id_in_chapter": 11,
+    "category": "laws",
+    "question": "WHO MUST YIELD WHEN A DRIVER IS TURNING AND A PEDESTRIAN IS CROSSING WITHOUT A TRAFFIC LIGHT?",
+    "options": [
+      "Whoever started last",
+      "The driver",
+      "Whoever is slower",
+      "The pedestrian"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: The driver.",
+    "id": 67
+  },
+  {
+    "id_in_chapter": 12,
+    "category": "laws",
+    "question": "AN ORANGE TRIANGLE ON THE BACK OF A VEHICLE INDICATES THAT VEHICLE:",
+    "options": [
+      "Carries radioactive materials",
+      "Takes wide turns",
+      "Travels at slower speeds than normal traffic",
+      "Makes frequent stops"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Alcohol impairs concentration, perception, and reaction time. Pennsylvania laws strictly penalize driving under the influence (DUI).",
+    "id": 68
   }
 ];
 

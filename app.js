@@ -320,3 +320,20 @@ function renderQuestion() {
     // Update progress bar
     const total = state.quizQuestions.length;
     const progressPercent = Math.round(((state.currentQuestionIndex) / total) * 100);
+    document.getElementById('quiz-progress-bar').style.width = `${progressPercent}%`;
+    document.getElementById('quiz-progress-info').innerText = `Question ${state.currentQuestionIndex + 1} of ${total}`;
+    
+    // Set question text
+    const questionTextEl = document.getElementById('quiz-question-text');
+    questionTextEl.innerText = renderedQuestion.question;
+    
+    // Handle media/image display
+    const mediaContainer = document.getElementById('quiz-media-container');
+    if (renderedQuestion.image) {
+      mediaContainer.style.display = 'flex';
+      mediaContainer.innerHTML = `<img src="${renderedQuestion.image}" class="sign-img" alt="PA Traffic Sign">`;
+    } else if (renderedQuestion.svg) {
+      mediaContainer.style.display = 'flex';
+      mediaContainer.innerHTML = renderedQuestion.svg;
+    } else {
+      mediaContainer.style.display = 'none';
