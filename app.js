@@ -239,3 +239,19 @@ function startPractice(mode) {
   
   // Configure UI for Practice Mode (Hide timer, grid sidebar)
   document.getElementById('quiz-timer-container').style.display = 'none';
+  document.getElementById('quiz-grid-layout').classList.remove('exam-mode');
+  document.getElementById('exam-sidebar').style.display = 'none';
+  
+  // Set badges
+  const badge = document.getElementById('quiz-mode-badge');
+  badge.className = `quiz-badge ${mode}`;
+  badge.innerText = mode === 'signs' ? 'Road Signs Practice' : 'Traffic Laws Practice';
+  
+  showView('quiz');
+  renderQuestion();
+}
+
+function startMockExam() {
+  cleanupTimer();
+  state.activeQuizMode = 'exam';
+  state.currentQuestionIndex = 0;

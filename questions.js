@@ -735,6 +735,50 @@ const questions = [
     "explanation": "According to the PA Driver's Manual, the correct answer is: Slow down because the road ahead changes direction at an extreme angle.",
     "id": 50,
     "image": "assets/signs/one-direction-arrow.jpg"
+  },
+  {
+    "id_in_chapter": 52,
+    "category": "signs",
+    "question": "WHEN YOU SEE THIS SIGN, IT MEANS:",
+    "options": [
+      "There is an object on the roadway",
+      "Traffic is coming from the right",
+      "The road is curving sharply to the left",
+      "There is a merge point ahead"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: The road is curving sharply to the left.",
+    "id": 51,
+    "image": "assets/signs/sharp-left-turn.jpg"
+  },
+  {
+    "id_in_chapter": 53,
+    "category": "signs",
+    "question": "AT AN INTERSECTION CONTROLLED BY A STOP SIGN, IF YOU CAN\u2019T GET A GOOD VIEW OF CROSS-STREET TRAFFIC WHEN YOU STOP BEHIND THE WHITE TOP BAR PAINTED ON THE PAVEMENT, YOU SHOULD:",
+    "options": [
+      "Wait 5 seconds, then proceed.",
+      "Sound your horn before proceeding",
+      "Put down your windows, listen for traffic, and then proceed",
+      "Pull forward slowly, check for traffic and pedestrians, and proceed when clear --- Page 7 ---"
+    ],
+    "correctAnswer": 3,
+    "explanation": "An octagonal (eight-sided) red sign is always a STOP sign. You must come to a complete stop before the stop line, crosswalk, or intersection.",
+    "image": "assets/signs/stop.jpg",
+    "id": 52
+  },
+  {
+    "id_in_chapter": 54,
+    "category": "signs",
+    "question": "THE POSTED SPEED LIMITS SHOW:",
+    "options": [
+      "The minimum legal speed limit",
+      "The exact speed at which you must travel to avoid a ticket",
+      "The maximum safe speed under ideal road and weather conditions",
+      "The maximum safe speed under all road conditions"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: The maximum safe speed under ideal road and weather conditions.",
+    "id": 53
   }
 ];
 
