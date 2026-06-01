@@ -1188,6 +1188,48 @@ const questions = [
     "correctAnswer": 3,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Check your mirrors and blind spots.",
     "id": 82
+  },
+  {
+    "id_in_chapter": 27,
+    "category": "laws",
+    "question": "WHEN YOU PARK ON THE ROADWAY, YOU SHOULD:",
+    "options": [
+      "Use your four-way flashers",
+      "Park at an angle",
+      "Keep your turn signal on",
+      "Turn your lights on"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Use your four-way flashers.",
+    "id": 83
+  },
+  {
+    "id_in_chapter": 28,
+    "category": "laws",
+    "question": "BEFORE BACKING UP, YOU SHOULD:",
+    "options": [
+      "Rely on your mirrors to see if it is clear to proceed",
+      "Flash your lights",
+      "Open your door to see if it is clear to proceed",
+      "Turn your head and look through the rear window"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Alcohol impairs concentration, perception, and reaction time. Pennsylvania laws strictly penalize driving under the influence (DUI).",
+    "id": 84
+  },
+  {
+    "id_in_chapter": 29,
+    "category": "laws",
+    "question": "TO HELP AVOID CRASHES, YOU SHOULD:",
+    "options": [
+      "Communicate with other drivers on the road",
+      "Ignore other drivers on the road",
+      "Drive on side streets and back roads",
+      "Avoid driving during rush hour"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Communicate with other drivers on the road.",
+    "id": 85
   }
 ];
 

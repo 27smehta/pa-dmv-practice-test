@@ -418,3 +418,18 @@ function renderQuestion() {
     // In exam mode, update current dot highlight
     if (!isPractice) {
       updateExamSidebarGridHighlight();
+    }
+  });
+}
+
+function selectOption(selectedIndex) {
+  const isPractice = state.activeQuizMode !== 'exam';
+  state.selectedAnswers[state.currentQuestionIndex] = selectedIndex;
+  
+  // Redraw the question to show feedback states immediately
+  renderQuestion();
+  
+  // In exam mode, update the sidebar dot
+  if (!isPractice) {
+    renderExamSidebarGrid();
+  }
