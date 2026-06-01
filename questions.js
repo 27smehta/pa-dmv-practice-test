@@ -1315,6 +1315,48 @@ const questions = [
     "correctAnswer": 3,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Flash your high beams.",
     "id": 91
+  },
+  {
+    "id_in_chapter": 36,
+    "category": "laws",
+    "question": "IF A VEHICLE USING HIGH BEAMS COMES TOWARD YOU, YOU SHOULD LOOK TOWARDS _____ OF THE ROAD.",
+    "options": [
+      "Either side",
+      "The center",
+      "The right side",
+      "The left side"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: The right side.",
+    "id": 92
+  },
+  {
+    "id_in_chapter": 37,
+    "category": "laws",
+    "question": "YOU MAY HONK YOUR HORN WHEN YOU:",
+    "options": [
+      "Have to stop quickly",
+      "Are passing another car",
+      "Have lost control of your car",
+      "Are passing a bicyclist"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Have lost control of your car.",
+    "id": 93
+  },
+  {
+    "id_in_chapter": 38,
+    "category": "laws",
+    "question": "YOUR BRAKE LIGHTS TELL OTHER DRIVERS THAT YOU:",
+    "options": [
+      "Are making a turn",
+      "Have your emergency brake on",
+      "Are changing lanes",
+      "Are slowing down or stopping"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Are slowing down or stopping.",
+    "id": 94
   }
 ];
 

@@ -470,3 +470,16 @@ function renderActionControls() {
     // In practice, show "Next" only after answering
     if (hasAnswered) {
       const btnNext = document.createElement('button');
+      btnNext.className = 'btn-primary';
+      if (isLastQuestion) {
+        btnNext.innerHTML = 'Finish Practice <i class="fas fa-flag-checkered"></i>';
+        btnNext.addEventListener('click', submitPracticeResult);
+      } else {
+        btnNext.innerHTML = 'Next Question <i class="fas fa-chevron-right"></i>';
+        btnNext.addEventListener('click', nextQuestion);
+      }
+      actionsContainer.appendChild(btnNext);
+    }
+  } else {
+    // In Exam, always show button
+    const btnNext = document.createElement('button');
