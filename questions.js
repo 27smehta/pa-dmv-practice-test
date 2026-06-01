@@ -1357,6 +1357,50 @@ const questions = [
     "correctAnswer": 3,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Are slowing down or stopping.",
     "id": 94
+  },
+  {
+    "id_in_chapter": 39,
+    "category": "laws",
+    "question": "BEFORE TURNING, YOU SHOULD:",
+    "options": [
+      "Use your signal",
+      "Turn the wheel",
+      "Increase your speed",
+      "Change lanes"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Use your signal.",
+    "id": 95
+  },
+  {
+    "id_in_chapter": 40,
+    "category": "laws",
+    "question": "THE DRIVER IS:",
+    "options": [
+      "Turning left",
+      "Slowing",
+      "Stopping",
+      "Turning right"
+    ],
+    "correctAnswer": 3,
+    "explanation": "An arm extended straight out of the window and bent upward at the elbow indicates a right turn.",
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"sign-svg\">\n          <rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"8\" fill=\"#1e293b\"/>\n          <path d=\"M 30 50 L 55 50 L 55 25\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n          <circle cx=\"55\" cy=\"60\" r=\"6\" fill=\"#f8fafc\"/>\n        </svg>",
+    "id": 96
+  },
+  {
+    "id_in_chapter": 41,
+    "category": "laws",
+    "question": "THE DRIVER IS:",
+    "options": [
+      "Turning left",
+      "Stopping",
+      "Slowing",
+      "Turning right"
+    ],
+    "correctAnswer": 0,
+    "explanation": "An arm extended straight out of the window indicates a left turn.",
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"sign-svg\">\n          <rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"8\" fill=\"#1e293b\"/>\n          <path d=\"M 30 50 L 70 50\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n          <circle cx=\"20\" cy=\"50\" r=\"6\" fill=\"#f8fafc\"/>\n        </svg>",
+    "id": 97
   }
 ];
 

@@ -483,3 +483,17 @@ function renderActionControls() {
   } else {
     // In Exam, always show button
     const btnNext = document.createElement('button');
+    btnNext.className = 'btn-primary';
+    if (isLastQuestion) {
+      btnNext.innerHTML = 'Review & Submit <i class="fas fa-flag-checkered"></i>';
+      btnNext.addEventListener('click', () => {
+        // Scroll user to sidebar submit or trigger confirmation
+        if (confirm("You have reached the end of the exam. Would you like to submit your answers now?")) {
+          submitExam();
+        }
+      });
+    } else {
+      btnNext.innerHTML = 'Next <i class="fas fa-chevron-right"></i>';
+      btnNext.addEventListener('click', nextQuestion);
+    }
+    actionsContainer.appendChild(btnNext);

@@ -604,3 +604,23 @@ main {
   grid-template-columns: 1fr;
   gap: 2rem;
 }
+
+/* In Mock Exam, layout splits into questions side grid + player card */
+@media (min-width: 992px) {
+  .quiz-arena-grid.exam-mode {
+    grid-template-columns: 1fr 280px;
+  }
+}
+
+.quiz-main-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  padding: 2.5rem;
+  box-shadow: var(--shadow-lg);
+}
+
+/* Progress bar inside card */
+.quiz-progress-wrapper {
+  margin-bottom: 2rem;
+}
