@@ -530,3 +530,20 @@ function toggleFlagQuestion() {
 
 function jumpToQuestion(idx) {
   state.currentQuestionIndex = idx;
+  renderQuestion();
+}
+
+// ==========================================================================
+// Exam Sidebar Grid dot-matrix
+// ==========================================================================
+function renderExamSidebarGrid() {
+  const grid = document.getElementById('exam-grid');
+  grid.innerHTML = '';
+  
+  state.quizQuestions.forEach((_, index) => {
+    const dot = document.createElement('div');
+    dot.className = 'exam-nav-dot';
+    dot.innerText = index + 1;
+    
+    // Determine status styling
+    const isCurrent = index === state.currentQuestionIndex;

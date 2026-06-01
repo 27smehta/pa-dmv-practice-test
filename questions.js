@@ -1485,6 +1485,48 @@ const questions = [
     "correctAnswer": 0,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Try to get out of the aggressive driver\u2019s way.",
     "id": 103
+  },
+  {
+    "id_in_chapter": 48,
+    "category": "laws",
+    "question": "FOR AN AVERAGE PERSON, HOW MANY MINUTES DOES THE BODY NEED TO PROCESS THE ALCOHOL IN ONE DRINK?",
+    "options": [
+      "15",
+      "60",
+      "90",
+      "30"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Alcohol impairs concentration, perception, and reaction time. Pennsylvania laws strictly penalize driving under the influence (DUI).",
+    "id": 104
+  },
+  {
+    "id_in_chapter": 49,
+    "category": "laws",
+    "question": "__________ LIMIT(S) YOUR CONCENTRATION, PERCEPTION, JUDGMENT, AND MEMORY.",
+    "options": [
+      "Only a blood alcohol level greater than the legal limit",
+      "Alcohol does not",
+      "Even the smallest amount of alcohol",
+      "Only a blood alcohol level greater than .05"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Even the smallest amount of alcohol.",
+    "id": 105
+  },
+  {
+    "id_in_chapter": 50,
+    "category": "laws",
+    "question": "TAKING DRUGS ALONG WITH ALCOHOL:",
+    "options": [
+      "Increases the risk of causing a crash",
+      "Is no more dangerous than alcohol by itself",
+      "Lessens the effect of alcohol on your ability to drive",
+      "Has no effect on your general driving ability"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Alcohol impairs concentration, perception, and reaction time. Pennsylvania laws strictly penalize driving under the influence (DUI).",
+    "id": 106
   }
 ];
 
