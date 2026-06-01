@@ -513,3 +513,20 @@ function prevQuestion() {
 function nextQuestion() {
   if (state.currentQuestionIndex < state.quizQuestions.length - 1) {
     state.currentQuestionIndex++;
+    renderQuestion();
+  }
+}
+
+function toggleFlagQuestion() {
+  const idx = state.currentQuestionIndex;
+  if (state.flaggedQuestions.has(idx)) {
+    state.flaggedQuestions.delete(idx);
+  } else {
+    state.flaggedQuestions.add(idx);
+  }
+  renderQuestion();
+  renderExamSidebarGrid();
+}
+
+function jumpToQuestion(idx) {
+  state.currentQuestionIndex = idx;

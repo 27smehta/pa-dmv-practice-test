@@ -1443,6 +1443,48 @@ const questions = [
     "correctAnswer": 0,
     "explanation": "According to the PA Driver's Manual, the correct answer is: The effect that alcohol has.",
     "id": 100
+  },
+  {
+    "id_in_chapter": 45,
+    "category": "laws",
+    "question": "TEENAGERS SHOULD TRY TO GET AT LEAST ___ OF SLEEP EACH NIGHT TO AVOID THE RISK OF DROWSY DRIVING CRASHES.",
+    "options": [
+      "7 hours",
+      "6 hours",
+      "8 hours",
+      "9 hours"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: 8 hours.",
+    "id": 101
+  },
+  {
+    "id_in_chapter": 46,
+    "category": "laws",
+    "question": "IF ANOTHER DRIVER CUTS YOU OFF IN TRAFFIC, YOU SHOULD:",
+    "options": [
+      "Pull next to the driver and yell at him or her",
+      "Ignore the other driver",
+      "Flash your high beams at the driver",
+      "Get back at the other driver by cutting him or her off"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Ignore the other driver.",
+    "id": 102
+  },
+  {
+    "id_in_chapter": 47,
+    "category": "laws",
+    "question": "IF SOMEONE IS DRIVING AGGRESSIVELY BEHIND YOU, YOU SHOULD:",
+    "options": [
+      "Try to get out of the aggressive driver\u2019s way",
+      "Stare at the driver as he or she is passing you",
+      "Speed up as he or she is passing you",
+      "Block the passing lane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Try to get out of the aggressive driver\u2019s way.",
+    "id": 103
   }
 ];
 
