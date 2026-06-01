@@ -1230,6 +1230,49 @@ const questions = [
     "correctAnswer": 0,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Communicate with other drivers on the road.",
     "id": 85
+  },
+  {
+    "id_in_chapter": 30,
+    "category": "laws",
+    "question": "THE DRIVER IS:",
+    "options": [
+      "Slowing or stopping",
+      "Turning left",
+      "Turning right",
+      "Opening his/her door"
+    ],
+    "correctAnswer": 0,
+    "explanation": "An arm extended straight out of the window and bent downward at the elbow indicates the driver is slowing down or stopping.",
+    "svg": "<svg viewBox=\"0 0 100 100\" class=\"sign-svg\">\n          <rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"8\" fill=\"#1e293b\"/>\n          <path d=\"M 30 50 L 55 50 L 55 75\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n          <circle cx=\"55\" cy=\"40\" r=\"6\" fill=\"#f8fafc\"/>\n        </svg>",
+    "id": 86
+  },
+  {
+    "id_in_chapter": 31,
+    "category": "laws",
+    "question": "IF YOUR TURN SIGNALS FAIL, YOU SHOULD USE _____ TO INDICATE YOU ARE TURNING.",
+    "options": [
+      "Your horn",
+      "Your headlights",
+      "Hand signals",
+      "Your emergency flashers"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Hand signals.",
+    "id": 87
+  },
+  {
+    "id_in_chapter": 32,
+    "category": "laws",
+    "question": "WHEN TRAVELING BELOW 40 MILES PER HOUR ON A LIMITED ACCESS HIGHWAY, YOU SHOULD:",
+    "options": [
+      "Drive on the shoulder",
+      "Use your high beams",
+      "Sound your horn to warn others",
+      "Use your four-way flashers"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Use your four-way flashers.",
+    "id": 88
   }
 ];
 

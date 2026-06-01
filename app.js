@@ -433,3 +433,19 @@ function selectOption(selectedIndex) {
   if (!isPractice) {
     renderExamSidebarGrid();
   }
+}
+
+function renderActionControls() {
+  const actionsContainer = document.getElementById('quiz-actions-container');
+  actionsContainer.innerHTML = '';
+  
+  const isPractice = state.activeQuizMode !== 'exam';
+  const total = state.quizQuestions.length;
+  const isLastQuestion = state.currentQuestionIndex === total - 1;
+  const hasAnswered = state.selectedAnswers[state.currentQuestionIndex] !== null;
+  
+  // 1. Previous Button
+  const btnPrev = document.createElement('button');
+  btnPrev.className = 'btn-secondary';
+  btnPrev.innerHTML = '<i class="fas fa-chevron-left"></i> Previous';
+  btnPrev.disabled = state.currentQuestionIndex === 0;
