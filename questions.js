@@ -1401,6 +1401,48 @@ const questions = [
     "explanation": "An arm extended straight out of the window indicates a left turn.",
     "svg": "<svg viewBox=\"0 0 100 100\" class=\"sign-svg\">\n          <rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" rx=\"8\" fill=\"#1e293b\"/>\n          <path d=\"M 30 50 L 70 50\" fill=\"none\" stroke=\"#f8fafc\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n          <circle cx=\"20\" cy=\"50\" r=\"6\" fill=\"#f8fafc\"/>\n        </svg>",
     "id": 97
+  },
+  {
+    "id_in_chapter": 42,
+    "category": "laws",
+    "question": "IF ANOTHER CAR IS IN DANGER OF HITTING YOU, YOU SHOULD:",
+    "options": [
+      "Sound your horn",
+      "Wave your arms",
+      "Use your emergency lights",
+      "Flash your headlights --- Page 6 ---"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Sound your horn.",
+    "id": 98
+  },
+  {
+    "id_in_chapter": 43,
+    "category": "laws",
+    "question": "IF YOU BEGIN TO FEEL TIRED WHILE DRIVING, THE BEST THING TO DO IS:",
+    "options": [
+      "Get some coffee",
+      "Open your window",
+      "Stop driving",
+      "Turn on the radio"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Stop driving.",
+    "id": 99
+  },
+  {
+    "id_in_chapter": 44,
+    "category": "laws",
+    "question": "THE EFFECT THAT LACK OF SLEEP HAS ON YOUR SAFE DRIVING ABILITY IS THE SAME AS:",
+    "options": [
+      "The effect that alcohol has",
+      "The effect that amphetamines have",
+      "The effect that anger has",
+      "The effect that driving with teenagers has"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: The effect that alcohol has.",
+    "id": 100
   }
 ];
 

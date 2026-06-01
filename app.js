@@ -497,3 +497,19 @@ function renderActionControls() {
       btnNext.addEventListener('click', nextQuestion);
     }
     actionsContainer.appendChild(btnNext);
+  }
+}
+
+// ==========================================================================
+// Quiz navigation commands
+// ==========================================================================
+function prevQuestion() {
+  if (state.currentQuestionIndex > 0) {
+    state.currentQuestionIndex--;
+    renderQuestion();
+  }
+}
+
+function nextQuestion() {
+  if (state.currentQuestionIndex < state.quizQuestions.length - 1) {
+    state.currentQuestionIndex++;
