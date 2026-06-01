@@ -1273,6 +1273,48 @@ const questions = [
     "correctAnswer": 3,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Use your four-way flashers.",
     "id": 88
+  },
+  {
+    "id_in_chapter": 33,
+    "category": "laws",
+    "question": "YOU SHOULD HONK YOUR HORN WHEN YOU:",
+    "options": [
+      "Are travelling through an intersection",
+      "Are passing a bicyclist",
+      "See a child who is about to run into the street",
+      "Are parallel parking --- Page 5 ---"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: See a child who is about to run into the street.",
+    "id": 89
+  },
+  {
+    "id_in_chapter": 34,
+    "category": "laws",
+    "question": "YOU MUST USE YOUR HEADLIGHTS WHEN OTHER VEHICLES ARE NOT VISIBLE FROM _____ FEET AWAY.",
+    "options": [
+      "1000",
+      "1500",
+      "1800",
+      "1200"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: 1000.",
+    "id": 90
+  },
+  {
+    "id_in_chapter": 35,
+    "category": "laws",
+    "question": "IF A VEHICLE USING HIGH BEAMS COMES TOWARD YOU, YOU SHOULD:",
+    "options": [
+      "Turn on your high beams",
+      "Turn off your headlights",
+      "Sound your horn",
+      "Flash your high beams"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Flash your high beams.",
+    "id": 91
   }
 ];
 

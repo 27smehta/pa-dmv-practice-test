@@ -449,3 +449,24 @@ function renderActionControls() {
   btnPrev.className = 'btn-secondary';
   btnPrev.innerHTML = '<i class="fas fa-chevron-left"></i> Previous';
   btnPrev.disabled = state.currentQuestionIndex === 0;
+  btnPrev.addEventListener('click', prevQuestion);
+  actionsContainer.appendChild(btnPrev);
+  
+  // 2. Flag Question Button (Only in Mock Exam Mode)
+  if (!isPractice) {
+    const btnFlag = document.createElement('button');
+    const isFlagged = state.flaggedQuestions.has(state.currentQuestionIndex);
+    btnFlag.className = `btn-flag-toggle ${isFlagged ? 'flagged' : ''}`;
+    btnFlag.innerHTML = isFlagged 
+      ? '<i class="fas fa-flag"></i> Flagged' 
+      : '<i class="far fa-flag"></i> Flag Question';
+    
+    btnFlag.addEventListener('click', toggleFlagQuestion);
+    actionsContainer.appendChild(btnFlag);
+  }
+  
+  // 3. Next or Submit Button
+  if (isPractice) {
+    // In practice, show "Next" only after answering
+    if (hasAnswered) {
+      const btnNext = document.createElement('button');

@@ -567,3 +567,27 @@ main {
   border-radius: 50px;
   border: 1px solid var(--border-color);
 }
+
+.quiz-timer-box.warning {
+  color: var(--accent-amber);
+  border-color: var(--accent-amber);
+  animation: pulse-border 1.5s infinite;
+}
+
+.quiz-timer-box.danger {
+  color: var(--accent-rose);
+  border-color: var(--accent-rose);
+  animation: pulse-border-red 0.8s infinite;
+}
+
+.btn-quit {
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--border-color);
+  padding: 0.4rem 0.85rem;
+  border-radius: var(--border-radius-sm);
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: var(--transition-smooth);
+}
