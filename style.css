@@ -904,3 +904,15 @@ main {
   gap: 1.5rem;
   align-self: start;
 }
+
+.exam-nav-title {
+  font-size: 1.1rem;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 0.75rem;
+}
+
+.exam-question-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.5rem;
+}

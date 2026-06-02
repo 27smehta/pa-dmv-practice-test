@@ -739,3 +739,20 @@ function showResultsView() {
   
   // Category Progress rows
   renderCategoryProgressRow('signs', results.breakdown.signs);
+  renderCategoryProgressRow('laws', results.breakdown.laws);
+  
+  // Review answers list
+  renderDetailedReviewList();
+  
+  showView('results');
+}
+
+function renderCategoryProgressRow(category, catData) {
+  const row = document.getElementById(`results-breakdown-${category}`);
+  if (catData.total > 0) {
+    row.style.display = 'block';
+    const percent = Math.round((catData.correct / catData.total) * 100);
+    document.getElementById(`results-breakdown-val-${category}`).innerText = `${percent}% (${catData.correct}/${catData.total})`;
+    document.getElementById(`results-breakdown-bar-${category}`).style.width = `${percent}%`;
+  } else {
+    row.style.display = 'none';

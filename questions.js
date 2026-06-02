@@ -2017,6 +2017,48 @@ const questions = [
     "correctAnswer": 0,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Anything makes conditions less than perfect.",
     "id": 141
+  },
+  {
+    "id_in_chapter": 86,
+    "category": "laws",
+    "question": "THE AMOUNT OF SPACE YOU NEED TO CROSS TRAFFIC DEPENDS ON THE:",
+    "options": [
+      "Road and weather conditions and oncoming traffic",
+      "Presence of a stop sign",
+      "Use of your turn signals",
+      "Cars behind you --- Page 11 ---"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Road and weather conditions and oncoming traffic.",
+    "id": 142
+  },
+  {
+    "id_in_chapter": 87,
+    "category": "laws",
+    "question": "YOUR ABILITY TO STOP IS AFFECTED BY:",
+    "options": [
+      "Signal lights",
+      "Other cars on the road",
+      "The time of day",
+      "The condition of the road"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: The condition of the road.",
+    "id": 143
+  },
+  {
+    "id_in_chapter": 88,
+    "category": "laws",
+    "question": "WHICH OF THE FOLLOWING IS TRUE ABOUT THE SPEED AT WHICH YOU TRAVEL?",
+    "options": [
+      "The safe speed to drive depends on many conditions",
+      "Driving slowly is always safer",
+      "The speed limit is always a safe speed",
+      "Accelerating is always dangerous"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: The safe speed to drive depends on many conditions.",
+    "id": 144
   }
 ];
 
@@ -2122,5 +2164,17 @@ const studySignsData = [
     "image": "assets/signs/no-left-turn-on-red.jpg",
     "category": "regulatory",
     "description": "Regulatory sign indicating that you are not allowed to turn left when the traffic signal is red."
+  },
+  {
+    "name": "No Parking",
+    "image": "assets/signs/no-parking.jpg",
+    "category": "regulatory",
+    "description": "Indicates that parking or leaving your vehicle unattended is prohibited in this area."
+  },
+  {
+    "name": "No Pedestrian Crossing",
+    "image": "assets/signs/no-pedestrian-crossing.jpg",
+    "category": "regulatory",
+    "description": "Regulatory sign indicating that pedestrians are not allowed to cross the street at this location."
   }
 ];
