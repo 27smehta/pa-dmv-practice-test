@@ -1723,6 +1723,48 @@ const questions = [
     "correctAnswer": 3,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Use that lane that belongs to oncoming traffic.",
     "id": 120
+  },
+  {
+    "id_in_chapter": 65,
+    "category": "laws",
+    "question": "THESE PAVEMENT MARKINGS TELL YOU THAT AT THE INTERSECTION AHEAD:",
+    "options": [
+      "Center lane traffic may go straight or turn left",
+      "You can only turn right from the center lane",
+      "The center lane mergers into one lane",
+      "Center lane traffic must turn left"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Center lane traffic may go straight or turn left.",
+    "id": 121
+  },
+  {
+    "id_in_chapter": 66,
+    "category": "laws",
+    "question": "THE MOST IMPORTANT THING TO REMEMBER ABOUT SPEED MANAGEMENT AND CURVES IS TO:",
+    "options": [
+      "Drive at the posted speed limit as you enter the curve, then slow down at the sharpest part of the curve",
+      "Slow down before you enter the curve",
+      "Accelerate gently before you enter the curve",
+      "Drive at the posted speed limit of the roadway, before, throughout, and after the curve"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Slow down before you enter the curve.",
+    "id": 122
+  },
+  {
+    "id_in_chapter": 67,
+    "category": "laws",
+    "question": "DRIVERS ENTERING A ROUNDABOUT OR TRAFFIC CIRCLE:",
+    "options": [
+      "Must stop before entering",
+      "Must yield to drivers in the roundabout or traffic circle",
+      "Have the right of way if they arrive first",
+      "Have the right of way if there are two lanes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Must yield to drivers in the roundabout or traffic circle.",
+    "id": 123
   }
 ];
 

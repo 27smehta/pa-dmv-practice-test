@@ -631,3 +631,15 @@ function submitPracticeResult() {
   // Practice results are just reviewed directly or saved
   // Let's grade the practice results and show results screen
   showResultsView();
+}
+
+function submitExam() {
+  cleanupTimer();
+  
+  // Check if there are unanswered questions
+  const unansweredCount = state.selectedAnswers.filter(ans => ans === null).length;
+  if (unansweredCount > 0) {
+    const confirmSubmit = confirm(`You have ${unansweredCount} unanswered questions left. Are you sure you want to submit?`);
+    if (!confirmSubmit) {
+      // Re-trigger timer
+      state.timerInterval = setInterval(countdownTimer, 1000);

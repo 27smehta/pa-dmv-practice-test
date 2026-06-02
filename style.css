@@ -769,3 +769,22 @@ main {
 .option-text {
   flex-grow: 1;
 }
+
+/* Selection and Feedback States */
+.option-btn.selected {
+  background: rgba(59, 130, 246, 0.15);
+  border-color: var(--primary);
+}
+.option-btn.selected .option-badge {
+  background: var(--primary);
+  color: var(--text-light);
+  border-color: var(--primary);
+}
+
+/* Correct feedback */
+.option-btn.correct {
+  background: rgba(16, 185, 129, 0.12) !important;
+  border-color: var(--accent-emerald) !important;
+  box-shadow: var(--accent-emerald-glow);
+  animation: correct-bounce 0.4s ease;
+}
