@@ -1611,6 +1611,34 @@ const questions = [
     "correctAnswer": 2,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Pull to the curb and stop.",
     "id": 112
+  },
+  {
+    "id_in_chapter": 57,
+    "category": "laws",
+    "question": "WHEN DRIVING ON A ONE WAY STREET AND AN EMERGENCY VEHICLE WITH FLASHING LIGHTS IS BEHIND YOUR CAR, YOU:",
+    "options": [
+      "Drive with your flashers on",
+      "Drive toward the nearest road side and stop",
+      "Speed up and take the nearest exit",
+      "Slow down until the vehicle passes you"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Drive toward the nearest road side and stop.",
+    "id": 113
+  },
+  {
+    "id_in_chapter": 58,
+    "category": "laws",
+    "question": "AFTER AN EMERGENCY VEHICLE PASSES YOU WITH ITS SIREN ON, YOU MUST:",
+    "options": [
+      "Drive closely to the police car",
+      "Drive as fast as the police car",
+      "Avoid driving closer than 500 feet behind the emergency vehicle",
+      "Drive near the curb very slowly"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Avoid driving closer than 500 feet behind the emergency vehicle.",
+    "id": 114
   }
 ];
 

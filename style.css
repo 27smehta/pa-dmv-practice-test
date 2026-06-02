@@ -714,3 +714,21 @@ main {
   flex-direction: column;
   gap: 1rem;
 }
+
+.option-btn {
+  background: rgba(15, 23, 42, 0.4);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  padding: 1.15rem 1.5rem;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  cursor: pointer;
+  transition: var(--transition-bounce);
+  color: var(--text-light);
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  position: relative;
+  overflow: hidden;
+  outline: none;
+}

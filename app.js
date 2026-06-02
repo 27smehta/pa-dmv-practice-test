@@ -579,3 +579,21 @@ function countdownTimer() {
     updateTimerUI();
   } else {
     timeUp();
+  }
+}
+
+function updateTimerUI() {
+  const timerBox = document.getElementById('quiz-timer');
+  const minutes = Math.floor(state.examTimeRemaining / 60);
+  const seconds = state.examTimeRemaining % 60;
+  
+  const formattedSec = seconds < 10 ? `0${seconds}` : seconds;
+  timerBox.innerHTML = `<i class="far fa-clock"></i> ${minutes}:${formattedSec}`;
+  
+  // Style shifts
+  timerBox.classList.remove('warning', 'danger');
+  if (state.examTimeRemaining <= 3 * 60) {
+    timerBox.classList.add('danger'); // Under 3 mins
+  } else if (state.examTimeRemaining <= 7 * 60) {
+    timerBox.classList.add('warning'); // Under 7 mins
+  }
