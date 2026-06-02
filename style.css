@@ -916,3 +916,23 @@ main {
   grid-template-columns: repeat(5, 1fr);
   gap: 0.5rem;
 }
+
+.exam-nav-dot {
+  aspect-ratio: 1;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.5);
+  border: 1px solid var(--border-color);
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.exam-nav-dot:hover {
+  border-color: var(--primary);
+  color: var(--text-light);
+}

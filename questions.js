@@ -2059,6 +2059,48 @@ const questions = [
     "correctAnswer": 0,
     "explanation": "According to the PA Driver's Manual, the correct answer is: The safe speed to drive depends on many conditions.",
     "id": 144
+  },
+  {
+    "id_in_chapter": 89,
+    "category": "laws",
+    "question": "TO PREPARE FOR ANYTHING COMING UP IN THE ROAD AHEAD, YOU SHOULD:",
+    "options": [
+      "Continually scan the entire road and roadsides",
+      "Stare straight ahead at all times",
+      "Drive with your left foot resting lightly on the brake pedal",
+      "Maintain focus toward the middle of the road"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Continually scan the entire road and roadsides.",
+    "id": 145
+  },
+  {
+    "id_in_chapter": 90,
+    "category": "laws",
+    "question": "AT HIGHWAY SPEEDS, ON A DRY ROAD, A SAFE FOLLOWING DISTANCE IS AT LEAST:",
+    "options": [
+      "3 seconds of following distance from the car ahead of you",
+      "2 seconds of following distance from the car ahead of you",
+      "4 seconds of following distance from the car ahead of you",
+      "2 car lengths of following distance from the car ahead of you"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: 4 seconds of following distance from the car ahead of you.",
+    "id": 146
+  },
+  {
+    "id_in_chapter": 91,
+    "category": "laws",
+    "question": "WHAT CAN YOU DO TO AVOID THE NEED TO MAKE EMERGENCY (OR \u201cPANIC\u201d) STOPS WHILE DRIVING IN TRAFFIC?",
+    "options": [
+      "Honk your horn to make others aware of your presence",
+      "Look ahead and maintain a safe following distance",
+      "Drive in the right lane only",
+      "Drive slower than the flow of traffic"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Look ahead and maintain a safe following distance.",
+    "id": 147
   }
 ];
 
@@ -2176,5 +2218,11 @@ const studySignsData = [
     "image": "assets/signs/no-pedestrian-crossing.jpg",
     "category": "regulatory",
     "description": "Regulatory sign indicating that pedestrians are not allowed to cross the street at this location."
+  },
+  {
+    "name": "No Right Turn",
+    "image": "assets/signs/no-right-turn.jpg",
+    "category": "regulatory",
+    "description": "Regulatory sign indicating that right turns are prohibited at this intersection."
   }
 ];

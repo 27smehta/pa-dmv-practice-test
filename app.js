@@ -756,3 +756,19 @@ function renderCategoryProgressRow(category, catData) {
     document.getElementById(`results-breakdown-bar-${category}`).style.width = `${percent}%`;
   } else {
     row.style.display = 'none';
+  }
+}
+
+// Detailed Review List at the end of the quiz
+function renderDetailedReviewList() {
+  const list = document.getElementById('results-review-list');
+  list.innerHTML = '';
+  
+  state.quizQuestions.forEach((question, index) => {
+    const selected = state.selectedAnswers[index];
+    const isCorrect = selected === question.correctAnswer;
+    
+    let renderedQuestion = question;
+    const lang = state.currentLanguage || 'en';
+    if (lang !== 'en' && state.translationCache[lang] && state.translationCache[lang][question.id]) {
+      renderedQuestion = state.translationCache[lang][question.id];
