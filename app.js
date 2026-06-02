@@ -772,3 +772,19 @@ function renderDetailedReviewList() {
     const lang = state.currentLanguage || 'en';
     if (lang !== 'en' && state.translationCache[lang] && state.translationCache[lang][question.id]) {
       renderedQuestion = state.translationCache[lang][question.id];
+    }
+    
+    let qLabel = `Question ${index + 1}`;
+    let yourAnsLabel = "Your Answer:";
+    let correctAnsLabel = "Correct Answer:";
+    let refLabel = "Reference / Explanation:";
+    let tagText = question.category === 'signs' ? 'Road Sign' : 'Traffic Law';
+    let skippedText = "Skipped / Unanswered";
+    
+    if (lang === 'hi') {
+      qLabel = `प्रश्न ${index + 1}`;
+      yourAnsLabel = "आपका उत्तर:";
+      correctAnsLabel = "सही उत्तर:";
+      refLabel = "संदर्भ / स्पष्टीकरण:";
+      tagText = question.category === 'signs' ? 'सड़क संकेत' : 'यातायात नियम';
+      skippedText = "छोड़ा गया / अनुत्तरित";

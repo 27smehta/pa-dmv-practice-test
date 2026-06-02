@@ -2101,6 +2101,34 @@ const questions = [
     "correctAnswer": 1,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Look ahead and maintain a safe following distance.",
     "id": 147
+  },
+  {
+    "id_in_chapter": 92,
+    "category": "laws",
+    "question": "WHEN FACED WITH ONE ONCOMING CAR TO THE LEFT AND A BICYCLIST TO THE RIGHT, YOU SHOULD:",
+    "options": [
+      "Pull onto the shoulder",
+      "Split the difference",
+      "Let the car pass and then pass the bike",
+      "Pass the bike quickly"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Let the car pass and then pass the bike.",
+    "id": 148
+  },
+  {
+    "id_in_chapter": 93,
+    "category": "laws",
+    "question": "IF AN ONCOMING DRIVER IS HEADING TOWARD YOU IN YOUR LANE, YOU SHOULD:",
+    "options": [
+      "Steer right, blow your horn, and accelerate",
+      "Steer left, blow your horn, and brake",
+      "Steer right, blow your horn, and brake",
+      "Stay in the center of your lane, blow your horn, and brake"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Steer right, blow your horn, and brake.",
+    "id": 149
   }
 ];
 
@@ -2224,5 +2252,17 @@ const studySignsData = [
     "image": "assets/signs/no-right-turn.jpg",
     "category": "regulatory",
     "description": "Regulatory sign indicating that right turns are prohibited at this intersection."
+  },
+  {
+    "name": "No Trucks",
+    "image": "assets/signs/no-trucks.jpg",
+    "category": "regulatory",
+    "description": "Indicates that heavy trucks or commercial vehicles are prohibited from entering this roadway."
+  },
+  {
+    "name": "No Turn on Red",
+    "image": "assets/signs/no-turn-on-red.jpg",
+    "category": "regulatory",
+    "description": "Instructs drivers that they are not allowed to make any turn (right or left) at this intersection when facing a red light."
   }
 ];

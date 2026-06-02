@@ -936,3 +936,22 @@ main {
   border-color: var(--primary);
   color: var(--text-light);
 }
+
+.exam-nav-dot.current {
+  border-color: var(--accent-cyan);
+  background: rgba(6, 182, 212, 0.15);
+  color: var(--accent-cyan);
+  box-shadow: 0 0 8px rgba(6, 182, 212, 0.3);
+}
+
+.exam-nav-dot.answered {
+  background: rgba(30, 41, 59, 0.8);
+  border-color: var(--text-muted);
+  color: var(--text-light);
+}
+
+.exam-nav-dot.flagged {
+  border-color: var(--accent-amber) !important;
+  background: rgba(245, 158, 11, 0.1) !important;
+  color: var(--accent-amber) !important;
+}
