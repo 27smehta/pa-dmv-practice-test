@@ -643,3 +643,19 @@ function submitExam() {
     if (!confirmSubmit) {
       // Re-trigger timer
       state.timerInterval = setInterval(countdownTimer, 1000);
+      return;
+    }
+  }
+  
+  showResultsView();
+}
+
+function calculateScore() {
+  let correctCount = 0;
+  let incorrectCount = 0;
+  let unansweredCount = 0;
+  
+  let breakdown = {
+    signs: { correct: 0, total: 0 },
+    laws: { correct: 0, total: 0 }
+  };

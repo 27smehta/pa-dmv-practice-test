@@ -788,3 +788,21 @@ main {
   box-shadow: var(--accent-emerald-glow);
   animation: correct-bounce 0.4s ease;
 }
+.option-btn.correct .option-badge {
+  background: var(--accent-emerald) !important;
+  color: var(--text-light) !important;
+  border-color: var(--accent-emerald) !important;
+}
+
+/* Incorrect feedback */
+.option-btn.incorrect {
+  background: rgba(244, 63, 94, 0.1) !important;
+  border-color: var(--accent-rose) !important;
+  box-shadow: var(--accent-rose-glow);
+  animation: shake-element 0.4s ease;
+}
+.option-btn.incorrect .option-badge {
+  background: var(--accent-rose) !important;
+  color: var(--text-light) !important;
+  border-color: var(--accent-rose) !important;
+}

@@ -1765,6 +1765,48 @@ const questions = [
     "correctAnswer": 1,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Must yield to drivers in the roundabout or traffic circle.",
     "id": 123
+  },
+  {
+    "id_in_chapter": 68,
+    "category": "laws",
+    "question": "THE LAW GIVES _______ THE RIGHT OF WAY AT INTERSECTIONS.",
+    "options": [
+      "No one",
+      "Drivers turning left",
+      "Drivers going straight",
+      "Drivers turning right"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: No one.",
+    "id": 124
+  },
+  {
+    "id_in_chapter": 69,
+    "category": "laws",
+    "question": "AT AN INTERSECTION WITH A STOP SIGN, YOU SHOULD STOP AND:",
+    "options": [
+      "Check your rearview mirror for cars tailgating",
+      "Go when the vehicle ahead of you goes",
+      "Look right first, then left, then right again",
+      "Look left first, then right, then left again --- Page 9 ---"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Look left first, then right, then left again --- Page 9 ---.",
+    "id": 125
+  },
+  {
+    "id_in_chapter": 70,
+    "category": "laws",
+    "question": "WHEN ENTERING A HIGHWAY FROM AN ENTRANCE RAMP, YOU SHOULD GENERALLY:",
+    "options": [
+      "Enter above the speed of traffic to get ahead",
+      "Enter slowly to avoid other vehicles",
+      "Stop first, then slowly enter traffic",
+      "Accelerate to the speed of traffic"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Accelerate to the speed of traffic.",
+    "id": 126
   }
 ];
 
