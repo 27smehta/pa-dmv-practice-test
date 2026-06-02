@@ -547,3 +547,20 @@ function renderExamSidebarGrid() {
     
     // Determine status styling
     const isCurrent = index === state.currentQuestionIndex;
+    const isAnswered = state.selectedAnswers[index] !== null;
+    const isFlagged = state.flaggedQuestions.has(index);
+    
+    if (isCurrent) dot.classList.add('current');
+    if (isAnswered) dot.classList.add('answered');
+    if (isFlagged) dot.classList.add('flagged');
+    
+    dot.addEventListener('click', () => jumpToQuestion(index));
+    grid.appendChild(dot);
+  });
+}
+
+function updateExamSidebarGridHighlight() {
+  const dots = document.querySelectorAll('.exam-nav-dot');
+  dots.forEach((dot, index) => {
+    if (index === state.currentQuestionIndex) {
+      dot.classList.add('current');

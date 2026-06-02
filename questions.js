@@ -1527,6 +1527,48 @@ const questions = [
     "correctAnswer": 0,
     "explanation": "Alcohol impairs concentration, perception, and reaction time. Pennsylvania laws strictly penalize driving under the influence (DUI).",
     "id": 106
+  },
+  {
+    "id_in_chapter": 51,
+    "category": "laws",
+    "question": "AS ALCOHOL BUILDS UP IN YOUR BLOOD, IT:",
+    "options": [
+      "Slows down your reactions",
+      "Makes you feel less confident",
+      "Begins to metabolize itself more quickly",
+      "Decreases your driving errors --- Page 7 ---"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Alcohol impairs concentration, perception, and reaction time. Pennsylvania laws strictly penalize driving under the influence (DUI).",
+    "id": 107
+  },
+  {
+    "id_in_chapter": 52,
+    "category": "laws",
+    "question": "IF YOUR BLOOD ALCOHOL LEVEL IS .04, YOU:",
+    "options": [
+      "Are 2 \u2013 7 times more likely to have a crash than a person who has not consumed any",
+      "Are above the legal blood alcohol limit but fine to drive",
+      "Can be very sure that you will drive safely",
+      "Should drink plenty of coffee before getting behind the wheel of your car"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Alcohol impairs concentration, perception, and reaction time. Pennsylvania laws strictly penalize driving under the influence (DUI).",
+    "id": 108
+  },
+  {
+    "id_in_chapter": 53,
+    "category": "laws",
+    "question": "WHEN YOU HEAR A FIRE ENGINE SIREN, YOU MUST:",
+    "options": [
+      "Slow down until it passes you",
+      "Drive with your flashers on",
+      "Pull over to the side of the road and stop",
+      "Speed up and take the nearest exit"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Pull over to the side of the road and stop.",
+    "id": 109
   }
 ];
 
