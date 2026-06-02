@@ -1807,7 +1807,110 @@ const questions = [
     "correctAnswer": 3,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Accelerate to the speed of traffic.",
     "id": 126
+  },
+  {
+    "id_in_chapter": 71,
+    "category": "laws",
+    "question": "WHEN EXITING A HIGHWAY, YOU SHOULD SLOW DOWN:",
+    "options": [
+      "On the main road, just before the exit lane",
+      "Once you see the toll booth",
+      "Once you have moved into the exit lane",
+      "When you first see the exit sign"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Once you have moved into the exit lane.",
+    "id": 127
+  },
+  {
+    "id_in_chapter": 72,
+    "category": "laws",
+    "question": "WHEN DRIVING ON A FREEWAY ENTRANCE RAMP, YOU SHOULD LOOK FOR A GAP IN FREEWAY TRAFFIC BY:",
+    "options": [
+      "Looking in the inside rearview mirror only",
+      "Looking in the sideview mirror only",
+      "Looking in both rearview and sideview mirrors",
+      "Looking in your mirrors and turning your head to look over your shoulder"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Looking in your mirrors and turning your head to look over your shoulder.",
+    "id": 128
+  },
+  {
+    "id_in_chapter": 73,
+    "category": "laws",
+    "question": "IF YOU WANT TO GET OFF OF A FREEWAY, BUT YOU MISSED YOUR EXIT, YOU SHOULD:",
+    "options": [
+      "Go to the next exit, and get off of the freeway there",
+      "Make a U-turn through the median",
+      "Pull onto the shoulder and back your car to the exit",
+      "Flag down a police officer for an escort back to your exit"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Go to the next exit, and get off of the freeway there.",
+    "id": 129
   }
 ];
 
-const studySignsData = [];
+const studySignsData = [
+  {
+    "name": "Stop",
+    "image": "assets/signs/stop.jpg",
+    "category": "regulatory",
+    "description": "An octagonal (eight-sided) red sign that requires you to come to a complete stop behind the stop line, crosswalk, or intersection."
+  },
+  {
+    "name": "Four Way Stop",
+    "image": "assets/signs/four-way-stop.jpg",
+    "category": "warning",
+    "description": "Indicates a four-way stop intersection where all drivers must stop. Vehicles proceed in the order they arrived, or the vehicle on the right goes first if they arrive at the same time."
+  },
+  {
+    "name": "Stop Except Right Turn",
+    "image": "assets/signs/stop-except-right-turn.jpg",
+    "category": "warning",
+    "description": "Indicates that vehicles turning right do not need to come to a complete stop if the intersection is clear, but must yield to other traffic."
+  },
+  {
+    "name": "Stop Here on Red",
+    "image": "assets/signs/stop-here-on-red.jpg",
+    "category": "warning",
+    "description": "Regulatory sign showing where you must stop your vehicle when facing a red light at an intersection or traffic signal."
+  },
+  {
+    "name": "Wrong Way",
+    "image": "assets/signs/wrong-way.jpg",
+    "category": "regulatory",
+    "description": "Regulatory sign warning that you are traveling in the wrong direction and heading against traffic on a one-way street, highway, or exit ramp."
+  },
+  {
+    "name": "Speed Limit",
+    "image": "assets/signs/speed-limit.jpg",
+    "category": "regulatory",
+    "description": "Shows the maximum legal speed permitted in ideal weather, road, and traffic conditions."
+  },
+  {
+    "name": "Yield",
+    "image": "assets/signs/yield.jpg",
+    "category": "regulatory",
+    "description": "Instructs you to slow down, check for traffic, and give the right-of-way to any vehicles or pedestrians in the intersection before proceeding."
+  },
+  {
+    "name": "Yield to Oncoming Traffic",
+    "image": "assets/signs/yield-to-oncoming-traffic.jpg",
+    "category": "warning",
+    "description": "Instructs drivers on a narrow road or bridge to yield to oncoming traffic before proceeding."
+  },
+  {
+    "name": "Divided Highway",
+    "image": "assets/signs/divided-highway.jpg",
+    "category": "warning",
+    "description": "Warns that you are on or approaching a highway divided by a physical barrier or median."
+  },
+  {
+    "name": "Do Not Enter",
+    "image": "assets/signs/do-not-enter.jpg",
+    "category": "regulatory",
+    "description": "Posted at exit ramps, one-way streets, or crossovers to warn you that entering this roadway is strictly prohibited."
+  }
+];

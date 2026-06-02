@@ -659,3 +659,19 @@ function calculateScore() {
     signs: { correct: 0, total: 0 },
     laws: { correct: 0, total: 0 }
   };
+  
+  state.quizQuestions.forEach((question, index) => {
+    const selected = state.selectedAnswers[index];
+    const cat = question.category; // signs, laws
+    
+    breakdown[cat].total++;
+    
+    if (selected === null) {
+      unansweredCount++;
+    } else if (selected === question.correctAnswer) {
+      correctCount++;
+      breakdown[cat].correct++;
+    } else {
+      incorrectCount++;
+    }
+  });
