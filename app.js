@@ -820,3 +820,20 @@ function renderDetailedReviewList() {
       media.className = 'review-media';
       media.innerHTML = `<img src="${question.image}" class="sign-img-thumb" alt="PA Traffic Sign">`;
       body.appendChild(media);
+    } else if (question.svg) {
+      const media = document.createElement('div');
+      media.className = 'review-media';
+      media.innerHTML = question.svg;
+      body.appendChild(media);
+    }
+    
+    const info = document.createElement('div');
+    info.className = 'review-info';
+    
+    const qText = document.createElement('div');
+    qText.className = 'review-question-text';
+    qText.innerText = renderedQuestion.question;
+    info.appendChild(qText);
+    
+    // Answers comparison
+    const userAnsLine = document.createElement('div');

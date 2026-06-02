@@ -2213,6 +2213,48 @@ const questions = [
     "correctAnswer": 2,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Drive 5 to 10 miles below the speed limit.",
     "id": 155
+  },
+  {
+    "id_in_chapter": 100,
+    "category": "laws",
+    "question": "WHEN DRIVING ON WET ROADS, YOU SHOULD:",
+    "options": [
+      "Increase following distance to 5 or 6 seconds",
+      "Decrease following distance to 2 seconds",
+      "Not be concerned about following distance",
+      "Maintain the 4-second following distance rule"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Increase following distance to 5 or 6 seconds.",
+    "id": 156
+  },
+  {
+    "id_in_chapter": 101,
+    "category": "laws",
+    "question": "ROADS FREEZE MORE QUICKLY WHEN THEY ARE:",
+    "options": [
+      "Flat",
+      "Curvy",
+      "In the sun",
+      "Shaded"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Shaded.",
+    "id": 157
+  },
+  {
+    "id_in_chapter": 102,
+    "category": "laws",
+    "question": "ROADS BECOME VERY SLIPPERY:",
+    "options": [
+      "When it has been raining for an hour or more",
+      "The day after it rains",
+      "For the first 10 to 15 minutes of a rain storm",
+      "Right after the rain has stopped"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: For the first 10 to 15 minutes of a rain storm.",
+    "id": 158
   }
 ];
 
@@ -2372,5 +2414,17 @@ const studySignsData = [
     "image": "assets/signs/opposing-traffic-extended-green.jpg",
     "category": "warning",
     "description": "This warning sign alerts drivers to changing road conditions or hazards ahead. Slow down and proceed with caution."
+  },
+  {
+    "name": "Railroad Crossbuck",
+    "image": "assets/signs/railroad-crossbuck.jpg",
+    "category": "warning",
+    "description": "This warning sign alerts drivers to changing road conditions or hazards ahead. Slow down and proceed with caution."
+  },
+  {
+    "name": "Railroad Crossing Gate",
+    "image": "assets/signs/railroad-crossing-gate.jpg",
+    "category": "warning",
+    "description": "Warns of an active railroad crossing equipped with flashing lights and a gate. Stop immediately when active."
   }
 ];

@@ -995,3 +995,23 @@ main {
   cursor: pointer;
   transition: var(--transition-smooth);
 }
+
+.btn-submit-exam:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(244, 63, 94, 0.4);
+  background: var(--accent-rose-hover);
+}
+
+/* ==========================================================================
+   RESULTS / GRADEOOK VIEW
+   ========================================================================== */
+.results-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  padding: 3rem;
+  box-shadow: var(--shadow-lg);
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
