@@ -1639,6 +1639,48 @@ const questions = [
     "correctAnswer": 2,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Avoid driving closer than 500 feet behind the emergency vehicle.",
     "id": 114
+  },
+  {
+    "id_in_chapter": 59,
+    "category": "laws",
+    "question": "CRASHES IN WORK ZONES ARE MOST COMMONLY THE RESULT OF:",
+    "options": [
+      "Tire blow-outs",
+      "Hydroplaning because of water sprayed on the roadway",
+      "Loss of steering control after driving over wet paint",
+      "Carelessness and speeding"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Carelessness and speeding.",
+    "id": 115
+  },
+  {
+    "id_in_chapter": 60,
+    "category": "laws",
+    "question": "WHEN DRIVING THROUGH A WORK ZONE, IT IS A GOOD SAFETY PRACTICE TO:",
+    "options": [
+      "Drive close to the vehicle in front of you to keep traffic flowing freely",
+      "Shorten your usual following distance \u2014 by about half",
+      "Turn on your cruise control",
+      "Lengthen your usual following distance \u2014 by double --- Page 8 ---"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Lengthen your usual following distance \u2014 by double --- Page 8 ---.",
+    "id": 116
+  },
+  {
+    "id_in_chapter": 61,
+    "category": "laws",
+    "question": "ON TWO-LANE, TWO-WAY STREETS OR HIGHWAYS, YOU SHOULD START LEFT TURNS:",
+    "options": [
+      "Close to the center line",
+      "Close to the outside line",
+      "In the center of the lane",
+      "Anywhere in the lane"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Close to the center line.",
+    "id": 117
   }
 ];
 

@@ -597,3 +597,16 @@ function updateTimerUI() {
   } else if (state.examTimeRemaining <= 7 * 60) {
     timerBox.classList.add('warning'); // Under 7 mins
   }
+}
+
+function timeUp() {
+  cleanupTimer();
+  alert("Time is up! Your mock exam will be submitted automatically.");
+  submitExam();
+}
+
+function cleanupTimer() {
+  if (state.timerInterval) {
+    clearInterval(state.timerInterval);
+    state.timerInterval = null;
+  }
