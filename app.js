@@ -788,3 +788,19 @@ function renderDetailedReviewList() {
       refLabel = "संदर्भ / स्पष्टीकरण:";
       tagText = question.category === 'signs' ? 'सड़क संकेत' : 'यातायात नियम';
       skippedText = "छोड़ा गया / अनुत्तरित";
+    }
+    
+    const card = document.createElement('div');
+    card.className = `review-item-card ${isCorrect ? 'correct' : 'incorrect'}`;
+    
+    // Header
+    const header = document.createElement('div');
+    header.className = 'review-header';
+    
+    const qNum = document.createElement('div');
+    qNum.className = `review-question-num ${isCorrect ? 'correct' : 'incorrect'}`;
+    qNum.innerHTML = isCorrect 
+      ? `<i class="fas fa-check-circle"></i> ${qLabel}` 
+      : `<i class="fas fa-times-circle"></i> ${qLabel}`;
+    
+    const tag = document.createElement('span');

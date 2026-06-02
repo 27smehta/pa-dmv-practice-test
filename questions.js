@@ -2129,6 +2129,48 @@ const questions = [
     "correctAnswer": 2,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Steer right, blow your horn, and brake.",
     "id": 149
+  },
+  {
+    "id_in_chapter": 94,
+    "category": "laws",
+    "question": "IF THE REAR OF YOUR VEHICLE STARTS TO SKID LEFT, YOU SHOULD:",
+    "options": [
+      "Steer left",
+      "Hit your brakes",
+      "Accelerate",
+      "Steer right --- Page 12 ---"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Steer left.",
+    "id": 150
+  },
+  {
+    "id_in_chapter": 95,
+    "category": "laws",
+    "question": "THE MOST EFFECTIVE THING YOU CAN DO TO REDUCE YOUR RISK OF GETTING INJURED OR KILLED IN A TRAFFIC CRASH IS:",
+    "options": [
+      "Wear your seat belt",
+      "Limit your driving to week days",
+      "Stay in the right lane on multi-lane highways",
+      "Limit your driving to times between 3:00 p.m. and 6:00 p.m."
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Wear your seat belt.",
+    "id": 151
+  },
+  {
+    "id_in_chapter": 96,
+    "category": "laws",
+    "question": "WHEN DRIVING ON SLICK ROADS, YOU SHOULD:",
+    "options": [
+      "Take turns more slowly",
+      "Change lanes quickly",
+      "Accelerate quickly",
+      "Brake hard"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Take turns more slowly.",
+    "id": 152
   }
 ];
 
@@ -2264,5 +2306,17 @@ const studySignsData = [
     "image": "assets/signs/no-turn-on-red.jpg",
     "category": "regulatory",
     "description": "Instructs drivers that they are not allowed to make any turn (right or left) at this intersection when facing a red light."
+  },
+  {
+    "name": "No Right Turn on Red",
+    "image": "assets/signs/no-right-turn-on-red.jpg",
+    "category": "regulatory",
+    "description": "Regulatory sign indicating that you are not allowed to turn right when the traffic signal is red."
+  },
+  {
+    "name": "No U-turn",
+    "image": "assets/signs/no-u-turn.jpg",
+    "category": "regulatory",
+    "description": "Regulatory sign indicating that making a U-turn (turning around to go in the opposite direction) is prohibited."
   }
 ];
