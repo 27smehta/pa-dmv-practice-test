@@ -675,3 +675,19 @@ function calculateScore() {
       incorrectCount++;
     }
   });
+  
+  return {
+    correct: correctCount,
+    incorrect: incorrectCount,
+    unanswered: unansweredCount,
+    total: state.quizQuestions.length,
+    breakdown
+  };
+}
+
+function showResultsView() {
+  const results = calculateScore();
+  const percentage = Math.round((results.correct / results.total) * 100);
+  
+  // Determine Pass/Fail (In PA, 15/18 is the standard = 83.33%)
+  let passed = false;

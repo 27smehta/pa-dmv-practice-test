@@ -1849,6 +1849,48 @@ const questions = [
     "correctAnswer": 0,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Go to the next exit, and get off of the freeway there.",
     "id": 129
+  },
+  {
+    "id_in_chapter": 74,
+    "category": "laws",
+    "question": "YOU ARE WAITING TO TURN LEFT AT A MULTILANE INTERSECTION, AND OPPOSING TRAFFIC IS BLOCKING YOUR VIEW, YOU SHOULD:",
+    "options": [
+      "Accelerate rapidly when the first lane you need to cross is clear",
+      "Wait until you can see all the lanes you need to cross before going ahead with your turn",
+      "Wait for the opposing driver to wave you across the intersection",
+      "Edge your car into each lane of opposing traffic as soon as it clears"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Wait until you can see all the lanes you need to cross before going ahead with your turn.",
+    "id": 130
+  },
+  {
+    "id_in_chapter": 75,
+    "category": "laws",
+    "question": "WHEN NO SIGNS, SIGNALS, OR POLICE TELL YOU WHAT TO DO AT AN INTERSECTION, THE LAW STATES THAT:",
+    "options": [
+      "Drivers on the right must yield to drivers on the left",
+      "There are no laws stating who must yield",
+      "Drivers going straight must yield to drivers turning left at the intersection",
+      "Drivers turning left must yield to drivers going straight through the intersection"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Drivers turning left must yield to drivers going straight through the intersection.",
+    "id": 131
+  },
+  {
+    "id_in_chapter": 76,
+    "category": "laws",
+    "question": "\u201cHIGHWAY HYPNOSIS\u201d IS A DRIVER CONDITION THAT CAN RESULT FROM:",
+    "options": [
+      "Staring at the roadway for long periods of time",
+      "Frequent rest stops",
+      "Too much sleep the night before your trip",
+      "Short trips on expressways"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Staring at the roadway for long periods of time.",
+    "id": 132
   }
 ];
 
@@ -1912,5 +1954,11 @@ const studySignsData = [
     "image": "assets/signs/do-not-enter.jpg",
     "category": "regulatory",
     "description": "Posted at exit ramps, one-way streets, or crossovers to warn you that entering this roadway is strictly prohibited."
+  },
+  {
+    "name": "Do Not Pass",
+    "image": "assets/signs/do-not-pass.jpg",
+    "category": "regulatory",
+    "description": "Regulatory sign marking the beginning of a zone where passing or overtaking other vehicles is prohibited."
   }
 ];
