@@ -564,3 +564,18 @@ function updateExamSidebarGridHighlight() {
   dots.forEach((dot, index) => {
     if (index === state.currentQuestionIndex) {
       dot.classList.add('current');
+    } else {
+      dot.classList.remove('current');
+    }
+  });
+}
+
+// ==========================================================================
+// Countdown Timer logic
+// ==========================================================================
+function countdownTimer() {
+  if (state.examTimeRemaining > 0) {
+    state.examTimeRemaining--;
+    updateTimerUI();
+  } else {
+    timeUp();

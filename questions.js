@@ -1569,6 +1569,48 @@ const questions = [
     "correctAnswer": 2,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Pull over to the side of the road and stop.",
     "id": 109
+  },
+  {
+    "id_in_chapter": 54,
+    "category": "laws",
+    "question": "IF YOU HAVE A TIRE BLOWOUT, YOU SHOULD:",
+    "options": [
+      "Allow the steering wheel to move freely",
+      "Let the car slow to a stop",
+      "Continue driving until you reach a garage",
+      "Brake hard to stop the car immediately"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Let the car slow to a stop.",
+    "id": 110
+  },
+  {
+    "id_in_chapter": 55,
+    "category": "laws",
+    "question": "IF YOUR CAR BREAKS DOWN ON A HIGHWAY, YOU SHOULD:",
+    "options": [
+      "Sit in your car and wait for help",
+      "Use your four-way flashers to warn other drivers",
+      "Sound your horn at passing motorists",
+      "Flash your headlights at oncoming traffic"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Use your four-way flashers to warn other drivers.",
+    "id": 111
+  },
+  {
+    "id_in_chapter": 56,
+    "category": "laws",
+    "question": "WHEN YOU SEE AN EMERGENCY VEHICLE WITH FLASHING LIGHTS, YOU MUST:",
+    "options": [
+      "Slow down and keep moving in your lane",
+      "Keep driving in your lane",
+      "Pull to the curb and stop",
+      "Stop exactly where you are"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Pull to the curb and stop.",
+    "id": 112
   }
 ];
 
