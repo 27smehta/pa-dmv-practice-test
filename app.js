@@ -724,3 +724,18 @@ function showResultsView() {
   if (state.activeQuizMode === 'exam') {
     if (passed) {
       comment.innerText = "Congratulations! You passed the PA DMV Mock Exam. You are well prepared for the real learner's permit test!";
+      createConfetti();
+    } else {
+      comment.innerText = "You did not achieve the required 15 correct answers to pass. Study the weak areas below and try again!";
+    }
+  } else {
+    if (passed) {
+      comment.innerText = "Great job! You passed this practice session. Keep exercising to maintain your score.";
+      createConfetti();
+    } else {
+      comment.innerText = "Keep practicing! Review your incorrect answers below to master the material.";
+    }
+  }
+  
+  // Category Progress rows
+  renderCategoryProgressRow('signs', results.breakdown.signs);

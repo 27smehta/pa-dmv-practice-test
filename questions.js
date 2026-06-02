@@ -1975,6 +1975,48 @@ const questions = [
     "correctAnswer": 3,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Reduce.",
     "id": 138
+  },
+  {
+    "id_in_chapter": 83,
+    "category": "laws",
+    "question": "WHEN DRIVING IN TRAFFIC, IT IS SAFEST TO:",
+    "options": [
+      "Fluctuate your speed to keep alert",
+      "Drive faster than the flow of traffic",
+      "Drive slower than the flow of traffic",
+      "Drive with the flow of traffic"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Drive with the flow of traffic.",
+    "id": 139
+  },
+  {
+    "id_in_chapter": 84,
+    "category": "laws",
+    "question": "THE MAXIMUM SPEED LIMIT IN THIS STATE IS ____ MILES PER HOUR .",
+    "options": [
+      "55",
+      "50",
+      "60",
+      "65"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: 65.",
+    "id": 140
+  },
+  {
+    "id_in_chapter": 85,
+    "category": "laws",
+    "question": "DRIVE BELOW THE POSTED SPEED LIMIT WHEN:",
+    "options": [
+      "Anything makes conditions less than perfect",
+      "Others drive below the speed limit",
+      "Entering a highway where there are other cars",
+      "You are on a four lane road"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Anything makes conditions less than perfect.",
+    "id": 141
   }
 ];
 
@@ -2068,5 +2110,17 @@ const studySignsData = [
     "image": "assets/signs/no-bicycles.jpg",
     "category": "regulatory",
     "description": "Indicates that bicycles are prohibited from entering or riding on this roadway."
+  },
+  {
+    "name": "No Left Turn",
+    "image": "assets/signs/no-left-turn.jpg",
+    "category": "regulatory",
+    "description": "Regulatory sign indicating that left turns are prohibited at this intersection."
+  },
+  {
+    "name": "No Left Turn on Red",
+    "image": "assets/signs/no-left-turn-on-red.jpg",
+    "category": "regulatory",
+    "description": "Regulatory sign indicating that you are not allowed to turn left when the traffic signal is red."
   }
 ];

@@ -880,3 +880,27 @@ main {
   gap: 0.5rem;
   transition: var(--transition-smooth);
 }
+
+.btn-flag-toggle:hover {
+  background: rgba(245, 158, 11, 0.1);
+  border-color: var(--accent-amber);
+  color: var(--accent-amber);
+}
+
+.btn-flag-toggle.flagged {
+  background: rgba(245, 158, 11, 0.15);
+  border-color: var(--accent-amber);
+  color: var(--accent-amber);
+}
+
+/* Exam Mode Sidebar */
+.exam-navigation-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-self: start;
+}
