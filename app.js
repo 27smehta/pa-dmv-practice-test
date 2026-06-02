@@ -804,3 +804,19 @@ function renderDetailedReviewList() {
       : `<i class="fas fa-times-circle"></i> ${qLabel}`;
     
     const tag = document.createElement('span');
+    tag.className = 'review-tag';
+    tag.innerText = tagText;
+    
+    header.appendChild(qNum);
+    header.appendChild(tag);
+    card.appendChild(header);
+    
+    // Body
+    const body = document.createElement('div');
+    body.className = 'review-body';
+    
+    if (question.image) {
+      const media = document.createElement('div');
+      media.className = 'review-media';
+      media.innerHTML = `<img src="${question.image}" class="sign-img-thumb" alt="PA Traffic Sign">`;
+      body.appendChild(media);

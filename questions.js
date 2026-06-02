@@ -2171,6 +2171,48 @@ const questions = [
     "correctAnswer": 0,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Take turns more slowly.",
     "id": 152
+  },
+  {
+    "id_in_chapter": 97,
+    "category": "laws",
+    "question": "WHICH OF THE FOLLOWING IS TRUE ABOUT DRIVING ON A WET ROADWAY?",
+    "options": [
+      "As you drive faster, your tires become less effective",
+      "Water does not affect cars with good tires",
+      "Deeper water is less dangerous",
+      "As you decrease your speed, the roadway becomes more slippery"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: As you drive faster, your tires become less effective.",
+    "id": 153
+  },
+  {
+    "id_in_chapter": 98,
+    "category": "laws",
+    "question": "WHEN DRIVING ON SLIPPERY ROADS, YOU SHOULD:",
+    "options": [
+      "Use alternate routes",
+      "Drive as you would on dry roads",
+      "Increase your following distance",
+      "Avoid crossing bridges or intersections"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Increase your following distance.",
+    "id": 154
+  },
+  {
+    "id_in_chapter": 99,
+    "category": "laws",
+    "question": "WHEN DRIVING ON WET ROADS, YOU SHOULD:",
+    "options": [
+      "Drive the speed limit",
+      "Drive slightly faster than the speed limit",
+      "Drive 5 to 10 miles below the speed limit",
+      "Stay close to the vehicle ahead"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Drive 5 to 10 miles below the speed limit.",
+    "id": 155
   }
 ];
 
@@ -2318,5 +2360,17 @@ const studySignsData = [
     "image": "assets/signs/no-u-turn.jpg",
     "category": "regulatory",
     "description": "Regulatory sign indicating that making a U-turn (turning around to go in the opposite direction) is prohibited."
+  },
+  {
+    "name": "One Way",
+    "image": "assets/signs/one-way.jpg",
+    "category": "regulatory",
+    "description": "Traffic on this street flows only in the direction of the arrow. Do not drive against it."
+  },
+  {
+    "name": "Opposing Traffic Extended Green",
+    "image": "assets/signs/opposing-traffic-extended-green.jpg",
+    "category": "warning",
+    "description": "This warning sign alerts drivers to changing road conditions or hazards ahead. Slow down and proceed with caution."
   }
 ];
