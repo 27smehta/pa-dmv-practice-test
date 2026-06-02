@@ -1681,6 +1681,48 @@ const questions = [
     "correctAnswer": 0,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Close to the center line.",
     "id": 117
+  },
+  {
+    "id_in_chapter": 62,
+    "category": "laws",
+    "question": "TO TURN LEFT ON MULTI-LANE STREETS AND HIGHWAYS, YOU SHOULD START FROM:",
+    "options": [
+      "The middle of the intersection",
+      "The right lane",
+      "The left lane",
+      "Any lane"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: The left lane.",
+    "id": 118
+  },
+  {
+    "id_in_chapter": 63,
+    "category": "laws",
+    "question": "ON A TWO-LANE ROAD, YOU MAY PASS ANOTHER VEHICLE ON THE RIGHT WHEN:",
+    "options": [
+      "Driving on a single lane entrance ramp",
+      "The driver you are passing is travelling slower than the posted speed limit",
+      "Never",
+      "The driver you are passing is making a left turn"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: The driver you are passing is making a left turn.",
+    "id": 119
+  },
+  {
+    "id_in_chapter": 64,
+    "category": "laws",
+    "question": "TO PASS A SLOWER-MOVING VEHICLE ON A TWO-LANE ROAD YOU MUST:",
+    "options": [
+      "Not cross the center line",
+      "Flash your lights to oncoming traffic",
+      "Use the shoulder",
+      "Use that lane that belongs to oncoming traffic"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Use that lane that belongs to oncoming traffic.",
+    "id": 120
   }
 ];
 

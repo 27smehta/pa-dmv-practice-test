@@ -610,3 +610,24 @@ function cleanupTimer() {
     clearInterval(state.timerInterval);
     state.timerInterval = null;
   }
+}
+
+// Quit Test Confirmations
+document.getElementById('btn-quit-quiz').addEventListener('click', () => {
+  const confirmMsg = state.activeQuizMode === 'exam' 
+    ? "Are you sure you want to quit the mock exam? Your progress will be lost." 
+    : "Exit this practice session? Your progress will not be saved.";
+  
+  if (confirm(confirmMsg)) {
+    cleanupTimer();
+    showView('dashboard');
+  }
+});
+
+// ==========================================================================
+// Submitting & Grading
+// ==========================================================================
+function submitPracticeResult() {
+  // Practice results are just reviewed directly or saved
+  // Let's grade the practice results and show results screen
+  showResultsView();

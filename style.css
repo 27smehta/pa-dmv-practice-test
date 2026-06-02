@@ -759,3 +759,13 @@ main {
   flex-shrink: 0;
   transition: var(--transition-smooth);
 }
+
+.option-btn:hover:not(.disabled) .option-badge {
+  border-color: var(--accent-cyan);
+  background: var(--accent-cyan);
+  color: var(--bg-dark);
+}
+
+.option-text {
+  flex-grow: 1;
+}
