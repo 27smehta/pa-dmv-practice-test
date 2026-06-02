@@ -691,3 +691,20 @@ function showResultsView() {
   
   // Determine Pass/Fail (In PA, 15/18 is the standard = 83.33%)
   let passed = false;
+  if (state.activeQuizMode === 'exam') {
+    passed = results.correct >= 15;
+  } else {
+    // For practice, let's use 80% passing standard
+    passed = percentage >= 80;
+  }
+  
+  // Record result in stats
+  recordResult(state.activeQuizMode, results.correct, results.total, passed);
+  
+  // Update gauge circle
+  const fill = document.getElementById('results-gauge-fill');
+  fill.classList.remove('passed', 'failed');
+  fill.classList.add(passed ? 'passed' : 'failed');
+  
+  // Set stroke dash offset based on score (radius=70, circumference=440)
+  const offset = 440 - (440 * percentage) / 100;

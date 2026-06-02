@@ -1891,6 +1891,48 @@ const questions = [
     "correctAnswer": 0,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Staring at the roadway for long periods of time.",
     "id": 132
+  },
+  {
+    "id_in_chapter": 77,
+    "category": "laws",
+    "question": "WHEN PASSING ON A MULTI-LANE HIGHWAY:",
+    "options": [
+      "Be sure the passing lane is clear",
+      "Pass only on the right",
+      "Watch for oncoming traffic",
+      "There is no need to signal --- Page 10 ---"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Be sure the passing lane is clear.",
+    "id": 133
+  },
+  {
+    "id_in_chapter": 78,
+    "category": "laws",
+    "question": "THE \u201cFOUR-SECOND RULE\u201d REFERS TO HOW ONE SHOULD:",
+    "options": [
+      "Yield to other cars",
+      "Turn at stop signs",
+      "Follow another car",
+      "Cross an intersection"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The four-second following distance rule is recommended to maintain a safe space cushion behind the vehicle in front of you under normal driving conditions.",
+    "id": 134
+  },
+  {
+    "id_in_chapter": 79,
+    "category": "laws",
+    "question": "IT IS BEST TO KEEP A SPACE CUSHION:",
+    "options": [
+      "Only in back of your vehicle",
+      "Only on the left and right side of your vehicle",
+      "Only in front of the vehicle",
+      "On all sides of the vehicle"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: On all sides of the vehicle.",
+    "id": 135
   }
 ];
 
@@ -1960,5 +2002,17 @@ const studySignsData = [
     "image": "assets/signs/do-not-pass.jpg",
     "category": "regulatory",
     "description": "Regulatory sign marking the beginning of a zone where passing or overtaking other vehicles is prohibited."
+  },
+  {
+    "name": "Pass With Care",
+    "image": "assets/signs/pass-with-care.jpg",
+    "category": "regulatory",
+    "description": "Regulatory sign indicating that the no-passing zone has ended, and you may pass other vehicles if it is safe to do so."
+  },
+  {
+    "name": "Keep Right",
+    "image": "assets/signs/keep-right.jpg",
+    "category": "regulatory",
+    "description": "Directs you to drive to the right-hand side of an upcoming obstacle, such as a traffic island, median, or barrier."
   }
 ];
