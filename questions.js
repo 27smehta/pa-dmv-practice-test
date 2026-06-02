@@ -1933,6 +1933,48 @@ const questions = [
     "correctAnswer": 3,
     "explanation": "According to the PA Driver's Manual, the correct answer is: On all sides of the vehicle.",
     "id": 135
+  },
+  {
+    "id_in_chapter": 80,
+    "category": "laws",
+    "question": "ALLOWING A SPACE CUSHION IS IMPORTANT BECAUSE IT:",
+    "options": [
+      "Prevents distractions from other vehicles",
+      "Allows you time to react to situations",
+      "Keeps traffic flowing at a safe pace",
+      "Keeps other drivers alert"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Allows you time to react to situations.",
+    "id": 136
+  },
+  {
+    "id_in_chapter": 81,
+    "category": "laws",
+    "question": "ALLOW A LARGER SPACE CUSHION WHEN STOPPING:",
+    "options": [
+      "On an up-hill",
+      "At an intersection",
+      "At a stop sign",
+      "At a toll plaza"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: On an up-hill.",
+    "id": 137
+  },
+  {
+    "id_in_chapter": 82,
+    "category": "laws",
+    "question": "WHEN MAKING A TURN, YOU MUST _____ YOUR SPEED.",
+    "options": [
+      "Increase",
+      "Maintain",
+      "Vary",
+      "Reduce"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Reduce.",
+    "id": 138
   }
 ];
 
@@ -2014,5 +2056,17 @@ const studySignsData = [
     "image": "assets/signs/keep-right.jpg",
     "category": "regulatory",
     "description": "Directs you to drive to the right-hand side of an upcoming obstacle, such as a traffic island, median, or barrier."
+  },
+  {
+    "name": "Left Turn Yield on Green",
+    "image": "assets/signs/left-turn-yield-on-green.jpg",
+    "category": "warning",
+    "description": "This warning sign alerts drivers to changing road conditions or hazards ahead. Slow down and proceed with caution."
+  },
+  {
+    "name": "No Bicycles",
+    "image": "assets/signs/no-bicycles.jpg",
+    "category": "regulatory",
+    "description": "Indicates that bicycles are prohibited from entering or riding on this roadway."
   }
 ];

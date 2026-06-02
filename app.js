@@ -708,3 +708,19 @@ function showResultsView() {
   
   // Set stroke dash offset based on score (radius=70, circumference=440)
   const offset = 440 - (440 * percentage) / 100;
+  fill.style.strokeDashoffset = offset;
+  
+  // Set text
+  document.getElementById('results-percentage').innerText = `${percentage}%`;
+  document.getElementById('results-ratio').innerText = `${results.correct} of ${results.total} Correct`;
+  
+  // Status Badge
+  const badge = document.getElementById('results-status');
+  badge.className = `results-status-badge ${passed ? 'passed' : 'failed'}`;
+  badge.innerText = passed ? 'Passed' : 'Failed';
+  
+  // Comment
+  const comment = document.getElementById('results-comment-text');
+  if (state.activeQuizMode === 'exam') {
+    if (passed) {
+      comment.innerText = "Congratulations! You passed the PA DMV Mock Exam. You are well prepared for the real learner's permit test!";
