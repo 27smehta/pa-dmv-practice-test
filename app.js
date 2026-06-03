@@ -900,3 +900,22 @@ function recordResult(mode, score, total, passed) {
   
   saveStats();
 }
+
+// Confetti Effect
+function createConfetti() {
+  const colors = ['#06b6d4', '#3b82f6', '#10b981', '#f59e0b', '#f43f5e'];
+  const particleCount = 70;
+  
+  for (let i = 0; i < particleCount; i++) {
+    const particle = document.createElement('div');
+    particle.className = 'confetti-particle';
+    
+    // Randomize specs
+    particle.style.left = `${Math.random() * 100}vw`;
+    particle.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+    particle.style.width = `${Math.random() * 8 + 6}px`;
+    particle.style.height = particle.style.width;
+    
+    // Speed & delay
+    const duration = Math.random() * 3 + 2; // 2s - 5s
+    const delay = Math.random() * 0.5;

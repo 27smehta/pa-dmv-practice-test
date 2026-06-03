@@ -2423,6 +2423,48 @@ const questions = [
     "correctAnswer": 0,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Not required.",
     "id": 170
+  },
+  {
+    "id_in_chapter": 5,
+    "category": "laws",
+    "question": "IT IS AGAINST THE LAW FOR ANYONE UNDER THE AGE OF 21 TO ______ ALCOHOL.",
+    "options": [
+      "Wear clothing advertising",
+      "Be in the presence of",
+      "Consume",
+      "Serve"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Consume.",
+    "id": 171
+  },
+  {
+    "id_in_chapter": 6,
+    "category": "laws",
+    "question": "IT IS AGAINST THE LAW FOR ANYONE UNDER THE AGE OF 21 TO ______ ALCOHOL.",
+    "options": [
+      "Wear clothing advertising",
+      "Possess",
+      "Serve",
+      "Be in the presence of"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Possess.",
+    "id": 172
+  },
+  {
+    "id_in_chapter": 7,
+    "category": "laws",
+    "question": "IT IS AGAINST THE LAW FOR ANYONE UNDER THE AGE OF 21 TO ______ ALCOHOL.",
+    "options": [
+      "Serve",
+      "Wear clothing advertising",
+      "Be in the presence of",
+      "Transport"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Transport.",
+    "id": 173
   }
 ];
 
@@ -2636,5 +2678,17 @@ const studySignsData = [
     "image": "assets/signs/turn-left-or-right.jpg",
     "category": "regulatory",
     "description": "Indicates that from this lane, you must turn either left or right."
+  },
+  {
+    "name": "Turn Right Only",
+    "image": "assets/signs/turn-right-only.jpg",
+    "category": "regulatory",
+    "description": "Indicates that from this lane, you must turn right."
+  },
+  {
+    "name": "Restricted Lane Ahead",
+    "image": "assets/signs/restricted-lane-ahead.jpg",
+    "category": "warning",
+    "description": "Indicates that a lane is reserved for specific vehicles (HOV, buses, carpools) ahead."
   }
 ];
