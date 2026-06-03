@@ -837,3 +837,18 @@ function renderDetailedReviewList() {
     
     // Answers comparison
     const userAnsLine = document.createElement('div');
+    userAnsLine.className = `review-answer-line user-answer ${isCorrect ? 'correct' : 'incorrect'}`;
+    const userSelectedText = selected !== null ? renderedQuestion.options[selected] : skippedText;
+    userAnsLine.innerHTML = `<strong>${yourAnsLabel}</strong> ${userSelectedText}`;
+    info.appendChild(userAnsLine);
+    
+    if (!isCorrect) {
+      const correctAnsLine = document.createElement('div');
+      correctAnsLine.className = 'review-answer-line correct-answer';
+      correctAnsLine.innerHTML = `<strong>${correctAnsLabel}</strong> ${renderedQuestion.options[question.correctAnswer]}`;
+      info.appendChild(correctAnsLine);
+    }
+    
+    // Explanation
+    const expl = document.createElement('div');
+    expl.className = 'review-explanation';

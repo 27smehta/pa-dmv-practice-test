@@ -2255,6 +2255,48 @@ const questions = [
     "correctAnswer": 2,
     "explanation": "According to the PA Driver's Manual, the correct answer is: For the first 10 to 15 minutes of a rain storm.",
     "id": 158
+  },
+  {
+    "id_in_chapter": 103,
+    "category": "laws",
+    "question": "HYDROPLANING IS USUALLY CAUSED BY:",
+    "options": [
+      "Excessive stops",
+      "Sudden stops",
+      "Sudden turns",
+      "Excessive speed --- Page 13 ---"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Hydroplaning occurs when tires lose contact with a wet road and slide on a film of water. It is caused by excessive speed on wet roads. Slow down to prevent it.",
+    "id": 159
+  },
+  {
+    "id_in_chapter": 104,
+    "category": "laws",
+    "question": "HYDROPLANING CAN BE HELPED BY DRIVING:",
+    "options": [
+      "Through shallow water",
+      "Faster",
+      "Slower",
+      "Through deep water"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Hydroplaning occurs when tires lose contact with a wet road and slide on a film of water. It is caused by excessive speed on wet roads. Slow down to prevent it.",
+    "id": 160
+  },
+  {
+    "id_in_chapter": 105,
+    "category": "laws",
+    "question": "WHEN DRIVING IN FOG, YOU SHOULD USE YOUR _________.",
+    "options": [
+      "Low beam headlights",
+      "High beam headlights",
+      "Parking lights",
+      "Hazard flashers"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Low beam headlights.",
+    "id": 161
   }
 ];
 
@@ -2426,5 +2468,17 @@ const studySignsData = [
     "image": "assets/signs/railroad-crossing-gate.jpg",
     "category": "warning",
     "description": "Warns of an active railroad crossing equipped with flashing lights and a gate. Stop immediately when active."
+  },
+  {
+    "name": "Reserved Parking",
+    "image": "assets/signs/reserved-parking.jpg",
+    "category": "warning",
+    "description": "Indicates parking spaces reserved for authorized vehicles or persons with disabilities."
+  },
+  {
+    "name": "Right Turn Signal",
+    "image": "assets/signs/right-turn-signal.jpg",
+    "category": "warning",
+    "description": "Directs traffic in the right-turn lane; obey the arrow signals."
   }
 ];
