@@ -1217,3 +1217,14 @@ main {
   color: var(--text-muted);
   text-transform: uppercase;
 }
+
+.review-body {
+  display: flex;
+  gap: 1.5rem;
+  flex-direction: column;
+}
+
+@media (min-width: 576px) {
+  .review-body {
+    flex-direction: row;
+  }

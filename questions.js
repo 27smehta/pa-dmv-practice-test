@@ -2882,5 +2882,17 @@ const studySignsData = [
     "image": "assets/signs/chevron-signs.jpg",
     "category": "warning",
     "description": "Warning signs indicating a sharp curve ahead in the direction of the chevrons. Slow down and steer carefully."
+  },
+  {
+    "name": "Advisory Speed",
+    "image": "assets/signs/advisory-speed.jpg",
+    "category": "warning",
+    "description": "Recommended maximum safe speed for an upcoming curve, exit ramp, or hazardous area."
+  },
+  {
+    "name": "Merging Traffic",
+    "image": "assets/signs/merging-traffic.jpg",
+    "category": "warning",
+    "description": "Warning sign alerting you that traffic is entering from the right. Be prepared to adjust speed or change lanes."
   }
 ];

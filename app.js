@@ -1015,3 +1015,18 @@ function renderStudyGuide() {
   // Load all 107 signs from studySignsData
   studySignsData.forEach(sign => {
     const card = document.createElement('div');
+    card.className = 'sign-ref-card';
+    
+    const media = document.createElement('div');
+    media.className = 'sign-ref-media';
+    media.innerHTML = `<img src="${sign.image}" class="sign-img-study" alt="${sign.name}">`;
+    
+    const title = document.createElement('h3');
+    title.className = 'sign-ref-title';
+    title.innerText = sign.name;
+    
+    const desc = document.createElement('p');
+    desc.className = 'sign-ref-desc';
+    desc.innerText = sign.description;
+    
+    card.appendChild(media);
