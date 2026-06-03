@@ -2507,6 +2507,48 @@ const questions = [
     "correctAnswer": 3,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Must take the test, or your license will be suspended.",
     "id": 176
+  },
+  {
+    "id_in_chapter": 11,
+    "category": "laws",
+    "question": "FOR A FIRST CONVICTION FOR DRIVING UNDER THE INFLUENCE AT ANY BLOOD ALCOHOL CONCENTRATION LEVEL, YOU COULD:",
+    "options": [
+      "Lose your license for up to 5 years",
+      "Be required to conduct a public education class on the dangers of drunk driving",
+      "Be required to drive with a restricted occupational license",
+      "Pay a fine of at least $300"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Pay a fine of at least $300.",
+    "id": 177
+  },
+  {
+    "id_in_chapter": 12,
+    "category": "laws",
+    "question": "IF UNDER 21 YEARS OF AGE YOU ARE CONSIDERED TO BE DRIVING WHILE UNDER THE INFLUENCE IF YOUR BLOOD ALCOH OL LEVEL IS:",
+    "options": [
+      ".08% or higher",
+      ".10% or higher",
+      ".05% or higher",
+      ".02% or higher"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: .02% or higher.",
+    "id": 178
+  },
+  {
+    "id_in_chapter": 13,
+    "category": "laws",
+    "question": "IF YOU ARE UNDER AGE 21 AND ARE CONVICTED OF DRIVING UNDER THE INFLUENCE OF ALCOHOL, YOU WILL RECEIVE A ____ LICENSE SUSPENSION FOR A FIRST OFFENSE.",
+    "options": [
+      "60-Day",
+      "30-Day",
+      "6-Month",
+      "1-Year"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: 1-Year.",
+    "id": 179
   }
 ];
 
@@ -2744,5 +2786,17 @@ const studySignsData = [
     "image": "assets/signs/no-turns.jpg",
     "category": "regulatory",
     "description": "Regulatory sign indicating that both left and right turns are prohibited at this intersection."
+  },
+  {
+    "name": "Minimum Speed Limit",
+    "image": "assets/signs/minimum-speed-limit.jpg",
+    "category": "regulatory",
+    "description": "Regulatory sign showing the slowest speed you can legally drive under normal road conditions."
+  },
+  {
+    "name": "Speed Limit - Maximum &amp; Minimum",
+    "image": "assets/signs/speed-limit-maximum-and-minimum.jpg",
+    "category": "regulatory",
+    "description": "This warning sign alerts drivers to changing road conditions or hazards ahead. Slow down and proceed with caution."
   }
 ];

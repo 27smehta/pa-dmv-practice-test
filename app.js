@@ -933,3 +933,22 @@ function createConfetti() {
     }, (duration + delay) * 1000);
   }
 }
+
+// ==========================================================================
+// Stats Modal handlers
+// ==========================================================================
+function openStatsModal() {
+  const modalHistory = document.getElementById('modal-history-list');
+  modalHistory.innerHTML = '';
+  
+  // Render stats counters in modal
+  document.getElementById('modal-stat-tests').innerText = state.stats.testsTaken;
+  document.getElementById('modal-stat-passed').innerText = state.stats.passedCount;
+  document.getElementById('modal-stat-failed').innerText = state.stats.failedCount;
+  
+  const passRate = state.stats.testsTaken > 0 ? Math.round((state.stats.passedCount / state.stats.testsTaken) * 100) : 0;
+  document.getElementById('modal-stat-rate').innerText = `${passRate}%`;
+  
+  // Render history rows
+  if (state.stats.history.length === 0) {
+    modalHistory.innerHTML = '<div class="no-history-text">No test history recorded yet. Complete a quiz to see your progress!</div>';

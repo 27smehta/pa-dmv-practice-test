@@ -1118,3 +1118,21 @@ main {
   padding-top: 2rem;
   text-align: left;
 }
+
+.breakdown-title {
+  font-size: 1.25rem;
+  margin-bottom: 1.25rem;
+  color: var(--text-light);
+}
+
+.category-stat-row {
+  margin-bottom: 1.25rem;
+}
+
+.category-stat-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
