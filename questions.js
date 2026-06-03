@@ -2549,6 +2549,48 @@ const questions = [
     "correctAnswer": 3,
     "explanation": "According to the PA Driver's Manual, the correct answer is: 1-Year.",
     "id": 179
+  },
+  {
+    "id_in_chapter": 14,
+    "category": "laws",
+    "question": "IF YOU ARE UNDER AGE 21, AND ARE CONVICTED OF CARRYING A FALSE ID CARD, YOU WILL BE REQUIRED TO PAY A $500 FINE AND YOUR LICENSE WILL BE SUSPENDED FOR 90 DAYS.",
+    "options": [
+      "Only if your blood alcohol content (BAC) is .02% or higher",
+      "Even if you were not driving",
+      "Only if you were driving at the time of arrest",
+      "Only if your blood alcohol content (BAC) is .02% or higher and you were driving at the time of arrest"
+    ],
+    "correctAnswer": 1,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Even if you were not driving.",
+    "id": 180
+  },
+  {
+    "id_in_chapter": 15,
+    "category": "laws",
+    "question": "THE ZERO TOLERANCE LAW REDUCED THE BLOOD ALCOHOL CONTENT (BAC) FROM .08% TO ____ FOR DRIVERS UND ER 21 TO BE CHARGED WITH DRIVING UNDER THE INFLUENCE.",
+    "options": [
+      ".02%",
+      ".05%",
+      ".07%",
+      ".00%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: .02%.",
+    "id": 181
+  },
+  {
+    "id_in_chapter": 16,
+    "category": "laws",
+    "question": "IF YOU ARE STOPPED BY A POLICE OFFICER, YOU SHOULD:",
+    "options": [
+      "Unbuckle your seat belt and lower your window",
+      "Get your paperwork ready before the officer reaches your car",
+      "Stay in your vehicle with your hands on the steering wheel, and wait for the officer to approach you",
+      "Get out of your car and walk toward the patrol car --- Page 3 ---"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Stay in your vehicle with your hands on the steering wheel, and wait for the officer to approach you.",
+    "id": 182
   }
 ];
 
@@ -2798,5 +2840,11 @@ const studySignsData = [
     "image": "assets/signs/speed-limit-maximum-and-minimum.jpg",
     "category": "regulatory",
     "description": "This warning sign alerts drivers to changing road conditions or hazards ahead. Slow down and proceed with caution."
+  },
+  {
+    "name": "Speed Limit - Children",
+    "image": "assets/signs/speed-limit-children.jpg",
+    "category": "regulatory",
+    "description": "School zone speed limit sign active when school children are present."
   }
 ];

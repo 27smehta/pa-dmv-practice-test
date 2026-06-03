@@ -952,3 +952,17 @@ function openStatsModal() {
   // Render history rows
   if (state.stats.history.length === 0) {
     modalHistory.innerHTML = '<div class="no-history-text">No test history recorded yet. Complete a quiz to see your progress!</div>';
+  } else {
+    state.stats.history.forEach(item => {
+      const row = document.createElement('div');
+      row.className = `history-item ${item.passed ? 'passed' : 'failed'}`;
+      
+      const labelDiv = document.createElement('div');
+      labelDiv.className = 'history-mode';
+      let modeName = item.mode === 'signs' ? 'Signs Practice' : item.mode === 'laws' ? 'Laws Practice' : 'Mock Exam';
+      
+      const icon = item.passed 
+        ? '<i class="fas fa-check-circle" style="color: var(--accent-emerald)"></i>' 
+        : '<i class="fas fa-times-circle" style="color: var(--accent-rose)"></i>';
+      
+      labelDiv.innerHTML = `${icon} ${modeName}`;
