@@ -2846,5 +2846,17 @@ const studySignsData = [
     "image": "assets/signs/speed-limit-children.jpg",
     "category": "regulatory",
     "description": "School zone speed limit sign active when school children are present."
+  },
+  {
+    "name": "Speed Limit Lights Flashing",
+    "image": "assets/signs/speed-limit-lights-flashing.jpg",
+    "category": "regulatory",
+    "description": "School zone speed limit sign active when the warning lights are flashing."
+  },
+  {
+    "name": "Road Closed",
+    "image": "assets/signs/road-closed.jpg",
+    "category": "regulatory",
+    "description": "Regulatory sign warning that the road ahead is closed to all traffic."
   }
 ];

@@ -966,3 +966,18 @@ function openStatsModal() {
         : '<i class="fas fa-times-circle" style="color: var(--accent-rose)"></i>';
       
       labelDiv.innerHTML = `${icon} ${modeName}`;
+      
+      const scoreDiv = document.createElement('div');
+      scoreDiv.className = `history-score ${item.passed ? 'passed' : 'failed'}`;
+      scoreDiv.innerText = `${item.score}/${item.total}`;
+      
+      const dateDiv = document.createElement('div');
+      dateDiv.className = 'history-date';
+      dateDiv.innerText = item.date;
+      
+      row.appendChild(labelDiv);
+      row.appendChild(scoreDiv);
+      row.appendChild(dateDiv);
+      
+      modalHistory.appendChild(row);
+    });
