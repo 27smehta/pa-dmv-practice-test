@@ -852,3 +852,19 @@ function renderDetailedReviewList() {
     // Explanation
     const expl = document.createElement('div');
     expl.className = 'review-explanation';
+    expl.innerHTML = `<strong>${refLabel}</strong> ${renderedQuestion.explanation}`;
+    info.appendChild(expl);
+    
+    body.appendChild(info);
+    card.appendChild(body);
+    
+    list.appendChild(card);
+  });
+}
+
+// Result Recording & History Tracking
+function recordResult(mode, score, total, passed) {
+  // Update stats summary count
+  state.stats.testsTaken++;
+  if (passed) {
+    state.stats.passedCount++;

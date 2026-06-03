@@ -2297,6 +2297,48 @@ const questions = [
     "correctAnswer": 0,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Low beam headlights.",
     "id": 161
+  },
+  {
+    "id_in_chapter": 106,
+    "category": "laws",
+    "question": "COMPARED TO DRIVING DURING THE DAY, DRIVING AT NIGHT IS:",
+    "options": [
+      "Less dangerous",
+      "No more of less dangerous",
+      "More dangerous",
+      "Easier on your eyes"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: More dangerous.",
+    "id": 162
+  },
+  {
+    "id_in_chapter": 107,
+    "category": "laws",
+    "question": "ANYTHING THAT REQUIRES YOU TO _______ COULD CAUSE YOU TO CRASH.",
+    "options": [
+      "Take your eyes off the road",
+      "Take your hands off the wheel",
+      "Take your attention away from the driving task",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: All of the above.",
+    "id": 163
+  },
+  {
+    "id_in_chapter": 108,
+    "category": "laws",
+    "question": "DISTRACTED DRIVERS ARE AT A GREATER RISK OF A CRASH WHEN THEY ARE USING WHICH OF THE FOLLOWING:",
+    "options": [
+      "CD player",
+      "Radio",
+      "Cell phone",
+      "All of the above"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: All of the above.",
+    "id": 164
   }
 ];
 
@@ -2480,5 +2522,11 @@ const studySignsData = [
     "image": "assets/signs/right-turn-signal.jpg",
     "category": "warning",
     "description": "Directs traffic in the right-turn lane; obey the arrow signals."
+  },
+  {
+    "name": "Center Turn Lane",
+    "image": "assets/signs/center-turn-lane.jpg",
+    "category": "regulatory",
+    "description": "Marks a shared center lane used by vehicles from both directions for making left turns only."
   }
 ];
