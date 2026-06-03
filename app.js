@@ -919,3 +919,17 @@ function createConfetti() {
     // Speed & delay
     const duration = Math.random() * 3 + 2; // 2s - 5s
     const delay = Math.random() * 0.5;
+    particle.style.animationDuration = `${duration}s`;
+    particle.style.animationDelay = `${delay}s`;
+    
+    // Opacity
+    particle.style.opacity = Math.random() * 0.7 + 0.3;
+    
+    document.body.appendChild(particle);
+    
+    // Cleanup particle
+    setTimeout(() => {
+      particle.remove();
+    }, (duration + delay) * 1000);
+  }
+}

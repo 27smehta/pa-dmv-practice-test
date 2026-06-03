@@ -2465,6 +2465,48 @@ const questions = [
     "correctAnswer": 3,
     "explanation": "According to the PA Driver's Manual, the correct answer is: Transport.",
     "id": 173
+  },
+  {
+    "id_in_chapter": 8,
+    "category": "laws",
+    "question": "ONE OF THE PENALTIES FOR DRIVING UNDER THE INFLUENCE OF ALCOHOL IS A(N):",
+    "options": [
+      "5 \u2013 year driver\u2019s license suspension",
+      "$100.00 fine",
+      "Attendance to Alcohol Highway Safety School",
+      "12 \u2013 hour sentence in jail --- Page 2 ---"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Attendance to Alcohol Highway Safety School.",
+    "id": 174
+  },
+  {
+    "id_in_chapter": 9,
+    "category": "laws",
+    "question": "IF YOU ARE ARRESTED FOR DRIVING UNDER THE INFLUENCE OF ALCOHOL AND YOU REFUSE TO TAKE THE BLOOD TEST, YOU WILL RECIEVE\u2008A:",
+    "options": [
+      "Drug counseling treatment",
+      "Sentence of one day in jail",
+      "Driver\u2019s License Suspension",
+      "$300.00 fine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Driver\u2019s License Suspension.",
+    "id": 175
+  },
+  {
+    "id_in_chapter": 10,
+    "category": "laws",
+    "question": "IF A POLICE OFFICER REQUIRES YOU TO TAKE A BLOOD, BREATH, OR URINE TEST, YOU:",
+    "options": [
+      "May choose the test you prefer",
+      "Must sign a consent form",
+      "May refuse if underage",
+      "Must take the test, or your license will be suspended"
+    ],
+    "correctAnswer": 3,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Must take the test, or your license will be suspended.",
+    "id": 176
   }
 ];
 
@@ -2690,5 +2732,17 @@ const studySignsData = [
     "image": "assets/signs/restricted-lane-ahead.jpg",
     "category": "warning",
     "description": "Indicates that a lane is reserved for specific vehicles (HOV, buses, carpools) ahead."
+  },
+  {
+    "name": "Emergency Stopping Only",
+    "image": "assets/signs/emergency-stopping-only.jpg",
+    "category": "regulatory",
+    "description": "Indicates that stopping or parking on the shoulder is allowed only in case of an emergency."
+  },
+  {
+    "name": "No Turns",
+    "image": "assets/signs/no-turns.jpg",
+    "category": "regulatory",
+    "description": "Regulatory sign indicating that both left and right turns are prohibited at this intersection."
   }
 ];
