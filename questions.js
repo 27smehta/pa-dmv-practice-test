@@ -2894,5 +2894,17 @@ const studySignsData = [
     "image": "assets/signs/merging-traffic.jpg",
     "category": "warning",
     "description": "Warning sign alerting you that traffic is entering from the right. Be prepared to adjust speed or change lanes."
+  },
+  {
+    "name": "Added Lane",
+    "image": "assets/signs/added-lane.jpg",
+    "category": "warning",
+    "description": "Warning sign indicating two roadways are joining and a new lane is added. No immediate merging is required."
+  },
+  {
+    "name": "Weave Area",
+    "image": "assets/signs/weave-area.jpg",
+    "category": "warning",
+    "description": "Warns of an upcoming highway segment where entering and exiting traffic must cross paths (weave)."
   }
 ];

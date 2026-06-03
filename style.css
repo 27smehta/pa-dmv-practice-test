@@ -1228,3 +1228,20 @@ main {
   .review-body {
     flex-direction: row;
   }
+}
+
+.review-media {
+  flex-shrink: 0;
+  max-width: 100px;
+  display: flex;
+  align-items: center;
+}
+
+.review-media .sign-svg {
+  width: 70px;
+  height: 70px;
+}
+
+.review-info {
+  flex-grow: 1;
+}

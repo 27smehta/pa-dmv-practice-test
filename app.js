@@ -1030,3 +1030,20 @@ function renderStudyGuide() {
     desc.innerText = sign.description;
     
     card.appendChild(media);
+    card.appendChild(title);
+    card.appendChild(desc);
+    
+    signsGrid.appendChild(card);
+  });
+
+  // 2. Render Key Laws
+  const lawsGrid = document.getElementById('study-laws-grid');
+  lawsGrid.innerHTML = '';
+  
+  const lawsPool = questions.filter(q => q.category === 'laws');
+  
+  lawsPool.forEach(question => {
+    const card = document.createElement('div');
+    card.className = 'law-ref-card';
+    
+    const icon = document.createElement('div');
