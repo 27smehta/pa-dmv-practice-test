@@ -884,3 +884,19 @@ function recordResult(mode, score, total, passed) {
     hour: '2-digit',
     minute: '2-digit'
   });
+  
+  state.stats.history.unshift({
+    mode,
+    score,
+    total,
+    passed,
+    date: dateStr
+  });
+  
+  // Keep history limited to last 15 attempts
+  if (state.stats.history.length > 15) {
+    state.stats.history.pop();
+  }
+  
+  saveStats();
+}

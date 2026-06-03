@@ -2381,6 +2381,48 @@ const questions = [
     "correctAnswer": 2,
     "explanation": "According to the PA Driver's Manual, the correct answer is: 21.",
     "id": 167
+  },
+  {
+    "id_in_chapter": 2,
+    "category": "laws",
+    "question": "PEOPLE UNDER 16 YEARS OF AGE WHO USE A FALSE IDENTIFICATION CARD TO BUY ALCOHOL WILL:",
+    "options": [
+      "Receive a driving suspension that starts on their 16th birthday",
+      "Not be able to take the driver\u2019s exam until their 21st birthday",
+      "Receive a driving suspension that starts on their 21st birthday",
+      "Be sent to an alcohol safety education class"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Receive a driving suspension that starts on their 16th birthday.",
+    "id": 168
+  },
+  {
+    "id_in_chapter": 3,
+    "category": "laws",
+    "question": "IF A PERSON UNDER 21 YEARS OLD CONSUMES ALCOHOL, BUT IS NOT DRIVING A MOTOR VEHICLE, THE PENALTY FOR A FIRST OFFENSE IS:",
+    "options": [
+      "A 90-day driver license suspension and up to a $500 fine",
+      "A 6-month probation",
+      "Sentence to a corrections institution",
+      "Points on the driving record"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: A 90-day driver license suspension and up to a $500 fine.",
+    "id": 169
+  },
+  {
+    "id_in_chapter": 4,
+    "category": "laws",
+    "question": "PARENTAL CONSENT TO CONDUCT BREATH, BLOOD, AND URINE TESTS IS:",
+    "options": [
+      "Not required",
+      "Required from only one parent",
+      "Required for people under 16 years old",
+      "Required from both parents"
+    ],
+    "correctAnswer": 0,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: Not required.",
+    "id": 170
   }
 ];
 
@@ -2582,5 +2624,17 @@ const studySignsData = [
     "image": "assets/signs/straight-or-turn-right.jpg",
     "category": "regulatory",
     "description": "Indicates that from this lane, you may only proceed straight or turn right."
+  },
+  {
+    "name": "Turn Left Only",
+    "image": "assets/signs/turn-left-only.jpg",
+    "category": "regulatory",
+    "description": "Indicates that from this lane, you must turn left."
+  },
+  {
+    "name": "Turn Left or Right",
+    "image": "assets/signs/turn-left-or-right.jpg",
+    "category": "regulatory",
+    "description": "Indicates that from this lane, you must turn either left or right."
   }
 ];
