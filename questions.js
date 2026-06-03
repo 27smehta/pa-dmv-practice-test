@@ -2870,5 +2870,17 @@ const studySignsData = [
     "image": "assets/signs/bump.jpg",
     "category": "warning",
     "description": "Warning sign alerting you to a sudden rise or bump in the road surface. Slow down to maintain control."
+  },
+  {
+    "name": "No Passing Zone",
+    "image": "assets/signs/no-passing-zone.jpg",
+    "category": "regulatory",
+    "description": "A pennant-shaped warning sign on the left side of the road alerting you that passing other vehicles is prohibited."
+  },
+  {
+    "name": "Chevron Signs",
+    "image": "assets/signs/chevron-signs.jpg",
+    "category": "warning",
+    "description": "Warning signs indicating a sharp curve ahead in the direction of the chevrons. Slow down and steer carefully."
   }
 ];

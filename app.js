@@ -998,3 +998,20 @@ function resetStats() {
     highScores: { signs: 0, laws: 0, exam: 0 },
     history: []
   };
+  saveStats();
+  updateDashboardStatsUI();
+  closeStatsModal();
+  alert("Statistics have been successfully reset.");
+}
+
+// ==========================================================================
+// Study Center Reference Guide rendering
+// ==========================================================================
+function renderStudyGuide() {
+  // 1. Render Road Signs Grid
+  const signsGrid = document.getElementById('study-signs-grid');
+  signsGrid.innerHTML = '';
+  
+  // Load all 107 signs from studySignsData
+  studySignsData.forEach(sign => {
+    const card = document.createElement('div');

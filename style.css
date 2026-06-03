@@ -1195,3 +1195,25 @@ main {
   margin-bottom: 1rem;
   gap: 1rem;
 }
+
+.review-question-num {
+  font-weight: 800;
+  font-size: 1rem;
+  font-family: 'Outfit', sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.review-question-num.correct { color: var(--accent-emerald); }
+.review-question-num.incorrect { color: var(--accent-rose); }
+
+.review-tag {
+  background: rgba(30, 41, 59, 0.8);
+  border: 1px solid var(--border-color);
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
