@@ -2858,5 +2858,17 @@ const studySignsData = [
     "image": "assets/signs/road-closed.jpg",
     "category": "regulatory",
     "description": "Regulatory sign warning that the road ahead is closed to all traffic."
+  },
+  {
+    "name": "Slower Traffic Keep Right",
+    "image": "assets/signs/slower-traffic-keep-right.jpg",
+    "category": "regulatory",
+    "description": "Regulatory sign directing slower-moving vehicles to stay in the right lane except to pass."
+  },
+  {
+    "name": "Bump",
+    "image": "assets/signs/bump.jpg",
+    "category": "warning",
+    "description": "Warning sign alerting you to a sudden rise or bump in the road surface. Slow down to maintain control."
   }
 ];

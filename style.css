@@ -1176,3 +1176,22 @@ main {
   gap: 1rem;
   text-align: left;
 }
+
+.review-item-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  padding: 1.5rem;
+  transition: var(--transition-smooth);
+}
+
+.review-item-card.correct { border-left: 4px solid var(--accent-emerald); }
+.review-item-card.incorrect { border-left: 4px solid var(--accent-rose); }
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  gap: 1rem;
+}

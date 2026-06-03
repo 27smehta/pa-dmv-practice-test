@@ -981,3 +981,20 @@ function openStatsModal() {
       
       modalHistory.appendChild(row);
     });
+  }
+  
+  modalOverlay.classList.add('active');
+}
+
+function closeStatsModal() {
+  modalOverlay.classList.remove('active');
+}
+
+function resetStats() {
+  state.stats = {
+    testsTaken: 0,
+    passedCount: 0,
+    failedCount: 0,
+    highScores: { signs: 0, laws: 0, exam: 0 },
+    history: []
+  };
