@@ -2339,6 +2339,48 @@ const questions = [
     "correctAnswer": 3,
     "explanation": "According to the PA Driver's Manual, the correct answer is: All of the above.",
     "id": 164
+  },
+  {
+    "id_in_chapter": 109,
+    "category": "laws",
+    "question": "WHEN YOU ARE IN A LINE OF TRAFFIC THAT IS CROSSING A RAILROAD TRACK THAT HAS NO SIGNALS OR GATES:",
+    "options": [
+      "You have the right of way and do not need to check for trains",
+      "You may pass slower drivers crossing the track",
+      "You need to make sure there is space to get all the way across the tracks without stopping, before you start to cross",
+      "All of the above"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: You need to make sure there is space to get all the way across the tracks without stopping, before you start to cross.",
+    "id": 165
+  },
+  {
+    "id_in_chapter": 110,
+    "category": "laws",
+    "question": "WHEN APPROACHING A STOPPED SCHOOL BUS WITH ITS RED LIGHTS FLASHING AND ITS STOP ARM EXTENDED, YOU MUST:",
+    "options": [
+      "Stop 5 feet away from the bus",
+      "Stop only if you see children are present",
+      "Stop and remain stopped until it appears safe to proceed",
+      "Stop and remain stopped until the red lights stop flashing and the stop arm has been withdrawn --- Page 14 ---"
+    ],
+    "correctAnswer": 3,
+    "explanation": "In PA, you must stop at least 10 feet away from a stopped school bus with red lights flashing and stop arm extended. The only exception is if you are driving on the opposite side of a divided highway split by a physical barrier.",
+    "id": 166
+  },
+  {
+    "id_in_chapter": 1,
+    "category": "laws",
+    "question": "THE MINIMUM DRINKING AGE IN THIS STATE IS ____ YEARS.",
+    "options": [
+      "9",
+      "20",
+      "21",
+      "18"
+    ],
+    "correctAnswer": 2,
+    "explanation": "According to the PA Driver's Manual, the correct answer is: 21.",
+    "id": 167
   }
 ];
 
@@ -2528,5 +2570,17 @@ const studySignsData = [
     "image": "assets/signs/center-turn-lane.jpg",
     "category": "regulatory",
     "description": "Marks a shared center lane used by vehicles from both directions for making left turns only."
+  },
+  {
+    "name": "Lane Use Control Sign",
+    "image": "assets/signs/lane-use-control-sign.jpg",
+    "category": "regulatory",
+    "description": "Regulatory sign directing which lanes can be used for specific movements (e.g. straight only, turn left only)."
+  },
+  {
+    "name": "Straight or Turn Right",
+    "image": "assets/signs/straight-or-turn-right.jpg",
+    "category": "regulatory",
+    "description": "Indicates that from this lane, you may only proceed straight or turn right."
   }
 ];

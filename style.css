@@ -1045,3 +1045,20 @@ main {
   stroke-dashoffset: 440;
   transition: stroke-dashoffset 1.5s cubic-bezier(0.1, 0.8, 0.2, 1);
 }
+
+.gauge-fill.passed { stroke: var(--accent-emerald); filter: drop-shadow(0 0 6px var(--accent-emerald)); }
+.gauge-fill.failed { stroke: var(--accent-rose); filter: drop-shadow(0 0 6px var(--accent-rose)); }
+
+.score-center-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.score-percentage {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2.75rem;
+  font-weight: 800;
+  line-height: 1;
+}

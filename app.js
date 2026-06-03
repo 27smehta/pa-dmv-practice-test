@@ -868,3 +868,19 @@ function recordResult(mode, score, total, passed) {
   state.stats.testsTaken++;
   if (passed) {
     state.stats.passedCount++;
+  } else {
+    state.stats.failedCount++;
+  }
+  
+  // High scores tracking
+  if (score > (state.stats.highScores[mode] || 0)) {
+    state.stats.highScores[mode] = score;
+  }
+  
+  // Push history item
+  const dateStr = new Date().toLocaleDateString('en-US', {
+    month: 'short',
+    day: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit'
+  });
