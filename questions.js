@@ -2912,5 +2912,17 @@ const studySignsData = [
     "image": "assets/signs/divided-highway-begins.jpg",
     "category": "warning",
     "description": "Warning sign alerting you that a divided highway begins ahead. Keep to the right of the median barrier."
+  },
+  {
+    "name": "Divided Highway Ends",
+    "image": "assets/signs/divided-highway-ends.jpg",
+    "category": "warning",
+    "description": "Warning sign alerting you that the divided highway ends ahead. Be prepared for two-way traffic."
+  },
+  {
+    "name": "Two Way Traffic Ahead",
+    "image": "assets/signs/two-way-traffic-ahead.jpg",
+    "category": "warning",
+    "description": "Warning sign alerting you that the one-way roadway is ending, and you will enter a two-way street."
   }
 ];

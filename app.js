@@ -1062,3 +1062,19 @@ function renderStudyGuide() {
     desc.innerHTML = `<strong>Rule:</strong> ${answerText}<br><br>${question.explanation}`;
     
     card.appendChild(icon);
+    card.appendChild(title);
+    card.appendChild(desc);
+    
+    lawsGrid.appendChild(card);
+  });
+}
+
+// Helper to extract a short sign name from full sentence option
+function getTruncatedSignName(optionText) {
+  if (optionText.toLowerCase().includes("stop")) return "Stop Sign";
+  if (optionText.toLowerCase().includes("yield")) return "Yield Sign";
+  if (optionText.toLowerCase().includes("speed limit")) return "Speed Limit Regulatory";
+  if (optionText.toLowerCase().includes("left turns are prohibited")) return "No Left Turn";
+  if (optionText.toLowerCase().includes("slippery when wet")) return "Slippery When Wet";
+  if (optionText.toLowerCase().includes("divided highway begins")) return "Divided Highway Begins";
+  if (optionText.toLowerCase().includes("merging traffic")) return "Merging Traffic";
