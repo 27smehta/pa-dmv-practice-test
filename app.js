@@ -1191,3 +1191,19 @@ async function translateQuestionOnline(questionObj, lang) {
     data[0].forEach(chunk => {
       if (chunk[0]) {
         translatedText += chunk[0];
+      }
+    });
+  }
+  
+  if (!translatedText) return null;
+  
+  const splitParts = translatedText.split(/\s*\|\|\|\s*/);
+  const expectedLength = partsToTranslate.length;
+  
+  let translatedQuestionText = questionObj.question;
+  let translatedOptions = [...questionObj.options];
+  let translatedExplanation = questionObj.explanation;
+  
+  if (splitParts.length >= expectedLength) {
+    translatedQuestionText = splitParts[0].trim();
+    translatedOptions = [];

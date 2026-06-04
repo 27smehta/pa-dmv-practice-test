@@ -3002,5 +3002,17 @@ const studySignsData = [
     "image": "assets/signs/sharp-turns-left-right.jpg",
     "category": "warning",
     "description": "This warning sign alerts drivers to changing road conditions or hazards ahead. Slow down and proceed with caution."
+  },
+  {
+    "name": "Sharp Turns (Right-Left)",
+    "image": "assets/signs/sharp-turns-right-left.jpg",
+    "category": "warning",
+    "description": "This warning sign alerts drivers to changing road conditions or hazards ahead. Slow down and proceed with caution."
+  },
+  {
+    "name": "Winding Road",
+    "image": "assets/signs/winding-road.jpg",
+    "category": "warning",
+    "description": "Warning sign alerting you to a series of three or more curves ahead. Drive with caution."
   }
 ];
