@@ -3026,5 +3026,17 @@ const studySignsData = [
     "image": "assets/signs/road-entering-curve.jpg",
     "category": "warning",
     "description": "Warning sign indicating a side road joins the main road on a curve ahead."
+  },
+  {
+    "name": "Truck Rollover",
+    "image": "assets/signs/truck-rollover.jpg",
+    "category": "warning",
+    "description": "Warning sign alerting truck drivers of a high risk of vehicle rollover on the upcoming curve."
+  },
+  {
+    "name": "Road Narrows",
+    "image": "assets/signs/road-narrows.jpg",
+    "category": "warning",
+    "description": "Warning sign alerting you that the roadway ahead decreases in width."
   }
 ];

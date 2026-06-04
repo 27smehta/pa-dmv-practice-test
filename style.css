@@ -1449,3 +1449,22 @@ main {
   opacity: 1;
   pointer-events: auto;
 }
+
+.stats-modal {
+  background: var(--bg-slate);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  width: 90%;
+  max-width: 650px;
+  padding: 2.5rem;
+  box-shadow: var(--shadow-lg);
+  transform: scale(0.9);
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal-overlay.active .stats-modal {
+  transform: scale(1);
+}

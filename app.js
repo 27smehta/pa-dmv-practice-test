@@ -1224,3 +1224,20 @@ async function translateQuestionOnline(questionObj, lang) {
     }
     if (splitParts.length > questionObj.options.length + 1) {
       translatedExplanation = splitParts[questionObj.options.length + 1].trim();
+    }
+  }
+  
+  return {
+    id: questionObj.id,
+    category: questionObj.category,
+    question: translatedQuestionText,
+    image: questionObj.image || null,
+    svg: questionObj.svg || null,
+    options: translatedOptions,
+    correctAnswer: questionObj.correctAnswer,
+    explanation: translatedExplanation
+  };
+
+// ==========================================================================
+
+}
