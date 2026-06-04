@@ -2978,5 +2978,17 @@ const studySignsData = [
     "image": "assets/signs/sharp-left-turn.jpg",
     "category": "warning",
     "description": "Warning sign indicating the road ahead turns sharply to the left. Reduce speed significantly."
+  },
+  {
+    "name": "Sharp Right Turn",
+    "image": "assets/signs/sharp-right-turn.jpg",
+    "category": "warning",
+    "description": "Warning sign indicating the road ahead turns sharply to the right. Reduce speed significantly."
+  },
+  {
+    "name": "Set of Curves (Left-Right)",
+    "image": "assets/signs/set-of-curves-left-right.jpg",
+    "category": "warning",
+    "description": "This warning sign alerts drivers to changing road conditions or hazards ahead. Slow down and proceed with caution."
   }
 ];

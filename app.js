@@ -1159,3 +1159,20 @@ async function ensureTranslation(questionObj, lang, callback) {
     }
     
     callback(translated || questionObj);
+  } catch (error) {
+    console.error("Translation failed:", error);
+    if (loader && wrapper) {
+      loader.classList.remove('active');
+      wrapper.style.display = 'block';
+    }
+    callback(questionObj);
+  }
+}
+
+async function translateQuestionOnline(questionObj, lang) {
+  const delimiter = " ||| ";
+  const partsToTranslate = [
+    questionObj.question,
+    ...questionObj.options,
+    questionObj.explanation || ""
+  ];
