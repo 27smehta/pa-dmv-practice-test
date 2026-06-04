@@ -1503,3 +1503,20 @@ main {
   .stats-grid-modal {
     grid-template-columns: 1fr;
   }
+}
+
+.stat-modal-card {
+  background: rgba(15, 23, 42, 0.4);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  padding: 1.25rem;
+  text-align: center;
+}
+
+.stat-modal-val {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-light);
+  font-family: 'Outfit', sans-serif;
+  margin-bottom: 0.25rem;
+}

@@ -1296,3 +1296,19 @@ function loadVoices() {
     ttsVoiceEn = preferred || indianEnglish[0];
   } else {
     let english = voices.filter(v => v.lang.toLowerCase().startsWith('en-') || v.lang.toLowerCase().startsWith('en_'));
+    if (english.length > 0) {
+      const usOrGb = english.find(v => v.lang.toLowerCase().includes('us') || v.lang.toLowerCase().includes('gb') || v.lang.toLowerCase().includes('uk'));
+      ttsVoiceEn = usOrGb || english[0];
+    } else {
+      ttsVoiceEn = voices.find(v => v.default) || voices[0];
+    }
+  }
+
+  // 2. Find Hindi Voice
+  let hindiVoices = voices.filter(v => v.lang.toLowerCase().replace('_', '-') === 'hi-in');
+  if (hindiVoices.length === 0) {
+    hindiVoices = voices.filter(v => v.lang.toLowerCase().startsWith('hi') || v.name.toLowerCase().includes('hindi'));
+  }
+  if (hindiVoices.length > 0) {
+    const preferred = hindiVoices.find(v => v.name.toLowerCase().includes('natural') || v.name.toLowerCase().includes('online') || v.name.toLowerCase().includes('google') || v.name.toLowerCase().includes('kalpana') || v.name.toLowerCase().includes('hemant'));
+    ttsVoiceHi = preferred || hindiVoices[0];
