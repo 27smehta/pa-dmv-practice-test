@@ -2960,5 +2960,17 @@ const studySignsData = [
     "image": "assets/signs/traffic-signal-ahead.jpg",
     "category": "warning",
     "description": "Warning sign alerting you that a traffic control signal is shortly ahead. Prepare to slow down."
+  },
+  {
+    "name": "Left Curve",
+    "image": "assets/signs/left-curve.jpg",
+    "category": "warning",
+    "description": "Warning sign indicating the road ahead curves to the left. Adjust your speed."
+  },
+  {
+    "name": "Right Curve",
+    "image": "assets/signs/right-curve.jpg",
+    "category": "warning",
+    "description": "Warning sign indicating the road ahead curves to the right. Adjust your speed."
   }
 ];

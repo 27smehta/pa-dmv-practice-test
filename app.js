@@ -1126,3 +1126,19 @@ async function ensureTranslation(questionObj, lang, callback) {
     callback(questionObj);
     return;
   }
+  
+  if (state.translationCache[lang] && state.translationCache[lang][questionObj.id]) {
+    callback(state.translationCache[lang][questionObj.id]);
+    return;
+  }
+  
+  // Show loader overlay
+  const loader = document.getElementById('quiz-translation-loader');
+  const wrapper = document.getElementById('quiz-question-content-wrapper');
+  const loaderText = document.getElementById('translation-loader-text');
+  
+  if (loader && wrapper) {
+    loader.classList.add('active');
+    wrapper.style.display = 'none';
+    if (loaderText) {
+      loaderText.innerText = "अनुवाद किया जा रहा है...";
