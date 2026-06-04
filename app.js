@@ -1176,3 +1176,18 @@ async function translateQuestionOnline(questionObj, lang) {
     ...questionObj.options,
     questionObj.explanation || ""
   ];
+  
+  const joinedText = partsToTranslate.join(delimiter);
+  const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=${lang}&dt=t&q=${encodeURIComponent(joinedText)}`;
+  
+  const response = await fetch(url);
+  if (!response.ok) {
+    throw new Error(`Google Translate HTTP error: ${response.status}`);
+  }
+  const data = await response.json();
+  
+  let translatedText = "";
+  if (data && data[0]) {
+    data[0].forEach(chunk => {
+      if (chunk[0]) {
+        translatedText += chunk[0];

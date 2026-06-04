@@ -1401,3 +1401,15 @@ main {
   height: 100%;
   background: var(--accent-amber);
 }
+
+.law-ref-card:hover {
+  background: var(--bg-card-hover);
+  border-color: rgba(245, 158, 11, 0.25);
+  transform: translateY(-2px);
+}
+
+.law-ref-icon {
+  font-size: 1.5rem;
+  color: var(--accent-amber);
+  margin-bottom: 1rem;
+}

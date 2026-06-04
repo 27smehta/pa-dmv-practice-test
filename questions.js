@@ -2990,5 +2990,17 @@ const studySignsData = [
     "image": "assets/signs/set-of-curves-left-right.jpg",
     "category": "warning",
     "description": "This warning sign alerts drivers to changing road conditions or hazards ahead. Slow down and proceed with caution."
+  },
+  {
+    "name": "Set of Curves (Right-Left)",
+    "image": "assets/signs/set-of-curves-right-left.jpg",
+    "category": "warning",
+    "description": "This warning sign alerts drivers to changing road conditions or hazards ahead. Slow down and proceed with caution."
+  },
+  {
+    "name": "Sharp Turns (Left-Right)",
+    "image": "assets/signs/sharp-turns-left-right.jpg",
+    "category": "warning",
+    "description": "This warning sign alerts drivers to changing road conditions or hazards ahead. Slow down and proceed with caution."
   }
 ];
