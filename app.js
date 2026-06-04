@@ -1241,3 +1241,17 @@ async function translateQuestionOnline(questionObj, lang) {
 // ==========================================================================
 
 }
+
+// Text-To-Speech (TTS) Engine & Voice Synthesizer
+// ==========================================================================
+let ttsVoiceEn = null;
+let ttsVoiceHi = null;
+let ttsRate = 1.0;
+const synth = window.speechSynthesis;
+
+function initTTS() {
+  if (!synth) {
+    console.warn("Speech Synthesis is not supported in this browser.");
+    const ttsSettings = document.getElementById('quiz-tts-settings');
+    if (ttsSettings) ttsSettings.style.display = 'none';
+    const speakBtn = document.getElementById('btn-speak-question');
