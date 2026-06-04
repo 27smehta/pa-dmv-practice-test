@@ -12,8 +12,8 @@ let state = {
   flaggedQuestions: new Set(), // Set of flagged question indices
   examTimeRemaining: 0,      // Seconds left for mock exam
   timerInterval: null,       // Interval reference for exam countdown
-  currentLanguage: 'en',     // en, hi
-  translationCache: { hi: {} }, // Cache of translated questions
+  currentLanguage: 'en',     // en, hi, gu
+  translationCache: { hi: {}, gu: {} }, // Cache of translated questions
   stats: {
     testsTaken: 0,
     passedCount: 0,
@@ -72,7 +72,7 @@ function initLocalStorage() {
   // Clear old cache once to resolve any bad translations cached previously
   if (!localStorage.getItem('pa_dmv_cache_cleared_v3')) {
     localStorage.removeItem('pa_dmv_translation_cache');
-    state.translationCache = { hi: {} };
+    state.translationCache = { hi: {}, gu: {} };
     localStorage.setItem('pa_dmv_cache_cleared_v3', 'true');
   } else {
     // Load saved translation cache
@@ -81,6 +81,7 @@ function initLocalStorage() {
       try {
         state.translationCache = JSON.parse(savedCache);
         if (!state.translationCache.hi) state.translationCache.hi = {};
+        if (!state.translationCache.gu) state.translationCache.gu = {};
       } catch (e) {
         console.error("Failed to parse translation cache.", e);
       }
@@ -788,6 +789,13 @@ function renderDetailedReviewList() {
       refLabel = "संदर्भ / स्पष्टीकरण:";
       tagText = question.category === 'signs' ? 'सड़क संकेत' : 'यातायात नियम';
       skippedText = "छोड़ा गया / अनुत्तरित";
+    } else if (lang === 'gu') {
+      qLabel = `પ્રશ્ન ${index + 1}`;
+      yourAnsLabel = "તમારો જવાબ:";
+      correctAnsLabel = "સાચો જવાબ:";
+      refLabel = "સંદર્ભ / સ્પષ્ટીકરણ:";
+      tagText = question.category === 'signs' ? 'રોડ સાઇન' : 'ટ્રાફિક કાયદો';
+      skippedText = "છોડી દીધેલું / અનુત્તરિત";
     }
     
     const card = document.createElement('div');
@@ -1141,7 +1149,9 @@ async function ensureTranslation(questionObj, lang, callback) {
     loader.classList.add('active');
     wrapper.style.display = 'none';
     if (loaderText) {
-      loaderText.innerText = "अनुवाद किया जा रहा है...";
+      loaderText.innerText = lang === 'hi' 
+        ? "अनुवाद किया जा रहा है..." 
+        : "અનુવાદ થઈ રહ્યો છે...";
     }
   }
   
@@ -1246,6 +1256,7 @@ async function translateQuestionOnline(questionObj, lang) {
 // ==========================================================================
 let ttsVoiceEn = null;
 let ttsVoiceHi = null;
+let ttsVoiceGu = null;
 let ttsRate = 1.0;
 const synth = window.speechSynthesis;
 
@@ -1255,3 +1266,33 @@ function initTTS() {
     const ttsSettings = document.getElementById('quiz-tts-settings');
     if (ttsSettings) ttsSettings.style.display = 'none';
     const speakBtn = document.getElementById('btn-speak-question');
+    if (speakBtn) speakBtn.style.display = 'none';
+    return;
+  }
+  
+  if (synth.onvoiceschanged !== undefined) {
+    synth.onvoiceschanged = loadVoices;
+  }
+  loadVoices();
+  setupTTSListeners();
+}
+
+function loadVoices() {
+  if (!synth) return;
+  const voices = synth.getVoices();
+  if (voices.length === 0) return;
+
+  // 1. Find English Voice (prefer en-IN)
+  let indianEnglish = voices.filter(v => v.lang.toLowerCase().replace('_', '-') === 'en-in');
+  if (indianEnglish.length === 0) {
+    indianEnglish = voices.filter(v => {
+      const name = v.name.toLowerCase();
+      const lang = v.lang.toLowerCase();
+      return name.includes('india') || lang.includes('en-in') || name.includes('ravi') || name.includes('heera') || name.includes('neerja');
+    });
+  }
+  if (indianEnglish.length > 0) {
+    const preferred = indianEnglish.find(v => v.name.toLowerCase().includes('natural') || v.name.toLowerCase().includes('online') || v.name.toLowerCase().includes('google'));
+    ttsVoiceEn = preferred || indianEnglish[0];
+  } else {
+    let english = voices.filter(v => v.lang.toLowerCase().startsWith('en-') || v.lang.toLowerCase().startsWith('en_'));
