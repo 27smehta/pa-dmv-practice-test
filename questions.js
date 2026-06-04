@@ -2948,5 +2948,17 @@ const studySignsData = [
     "image": "assets/signs/school-zone.jpg",
     "category": "warning",
     "description": "Pentagonal warning sign indicating a school zone is ahead. Slow down and watch for children."
+  },
+  {
+    "name": "School Crossing Ahead",
+    "image": "assets/signs/school-crossing-ahead.jpg",
+    "category": "warning",
+    "description": "Pentagonal warning sign indicating a school crosswalk ahead. Yield to children and crossing guards."
+  },
+  {
+    "name": "Traffic Signal Ahead",
+    "image": "assets/signs/traffic-signal-ahead.jpg",
+    "category": "warning",
+    "description": "Warning sign alerting you that a traffic control signal is shortly ahead. Prepare to slow down."
   }
 ];

@@ -1110,3 +1110,19 @@ function getSummaryLawTitle(questionText) {
   if (questionText.toLowerCase().includes("work zone")) return "Speeding in Active Work Zones";
   if (questionText.toLowerCase().includes("seat belt") || questionText.toLowerCase().includes("seatbelt")) return "PA Seat Belt Regulations";
   return "Pennsylvania Driving Laws";
+}
+
+// Export functions for dashboard buttons or handlers
+window.startPractice = startPractice;
+window.startMockExam = startMockExam;
+window.showView = showView;
+window.toggleSpeech = toggleSpeech;
+
+// ==========================================================================
+// Translation Engine (Google Translate client API & cache logic)
+// ==========================================================================
+async function ensureTranslation(questionObj, lang, callback) {
+  if (lang === 'en') {
+    callback(questionObj);
+    return;
+  }

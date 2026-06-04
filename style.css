@@ -1321,3 +1321,30 @@ main {
   border-radius: 3px;
   box-shadow: var(--shadow-neon-cyan);
 }
+
+.study-tab-content {
+  display: none;
+}
+
+.study-tab-content.active {
+  display: block;
+}
+
+/* Signs Reference Grid */
+.signs-reference-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.sign-ref-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: var(--transition-bounce);
+}
