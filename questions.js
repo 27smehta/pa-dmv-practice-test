@@ -2936,5 +2936,17 @@ const studySignsData = [
     "image": "assets/signs/slippery-when-wet.jpg",
     "category": "warning",
     "description": "Warning sign alerting you that the road surface becomes extremely slippery when wet. Reduce speed."
+  },
+  {
+    "name": "Railroad Crossing Ahead",
+    "image": "assets/signs/railroad-crossing-ahead.jpg",
+    "category": "warning",
+    "description": "Circular yellow warning sign alerting you that a railroad crossing is shortly ahead. Look, listen, and prepare to stop."
+  },
+  {
+    "name": "School Zone",
+    "image": "assets/signs/school-zone.jpg",
+    "category": "warning",
+    "description": "Pentagonal warning sign indicating a school zone is ahead. Slow down and watch for children."
   }
 ];

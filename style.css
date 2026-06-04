@@ -1301,3 +1301,23 @@ main {
   position: relative;
   transition: var(--transition-smooth);
 }
+
+.study-tab-btn:hover {
+  color: var(--text-light);
+}
+
+.study-tab-btn.active {
+  color: var(--accent-cyan);
+}
+
+.study-tab-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: -17px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--accent-cyan);
+  border-radius: 3px;
+  box-shadow: var(--shadow-neon-cyan);
+}

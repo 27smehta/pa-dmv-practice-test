@@ -1094,3 +1094,19 @@ function getSummaryLawTitle(questionText) {
     if (questionText.toLowerCase().includes("under 21")) return "Under 21 DUI limit";
     return "Adult BAC Limit";
   }
+  if (questionText.toLowerCase().includes("junior")) {
+    if (questionText.toLowerCase().includes("hours")) return "Junior License Curfew";
+    return "Junior License Passenger Limits";
+  }
+  if (questionText.toLowerCase().includes("school bus")) return "Stopped School Bus Law";
+  if (questionText.toLowerCase().includes("signal")) return "Turn Signaling Rules";
+  if (questionText.toLowerCase().includes("headlights")) return "Windshield Wipers & Headlights";
+  if (questionText.toLowerCase().includes("right turn on red") || questionText.toLowerCase().includes("right on red")) return "Right Turn on Red";
+  if (questionText.toLowerCase().includes("four-way")) return "Four-Way Stop Right of Way";
+  if (questionText.toLowerCase().includes("emergency vehicle")) return "Yielding to Emergency Vehicles";
+  if (questionText.toLowerCase().includes("hand placement") || questionText.toLowerCase().includes("steering")) return "Steering Wheel Hand Placement";
+  if (questionText.toLowerCase().includes("following distance")) return "Recommended Following Distance";
+  if (questionText.toLowerCase().includes("hydroplane")) return "Handling Hydroplaning";
+  if (questionText.toLowerCase().includes("work zone")) return "Speeding in Active Work Zones";
+  if (questionText.toLowerCase().includes("seat belt") || questionText.toLowerCase().includes("seatbelt")) return "PA Seat Belt Regulations";
+  return "Pennsylvania Driving Laws";
