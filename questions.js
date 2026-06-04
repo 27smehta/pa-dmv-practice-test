@@ -3014,5 +3014,17 @@ const studySignsData = [
     "image": "assets/signs/winding-road.jpg",
     "category": "warning",
     "description": "Warning sign alerting you to a series of three or more curves ahead. Drive with caution."
+  },
+  {
+    "name": "One Direction Arrow",
+    "image": "assets/signs/one-direction-arrow.jpg",
+    "category": "warning",
+    "description": "Large arrow warning sign indicating a sharp change in direction or a T-intersection curve."
+  },
+  {
+    "name": "Road Entering Curve",
+    "image": "assets/signs/road-entering-curve.jpg",
+    "category": "warning",
+    "description": "Warning sign indicating a side road joins the main road on a curve ahead."
   }
 ];

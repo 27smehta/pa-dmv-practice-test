@@ -1444,3 +1444,8 @@ main {
   pointer-events: none;
   transition: opacity 0.3s ease;
 }
+
+.modal-overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}

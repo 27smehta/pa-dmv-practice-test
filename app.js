@@ -1207,3 +1207,20 @@ async function translateQuestionOnline(questionObj, lang) {
   if (splitParts.length >= expectedLength) {
     translatedQuestionText = splitParts[0].trim();
     translatedOptions = [];
+    for (let i = 1; i <= questionObj.options.length; i++) {
+      translatedOptions.push(splitParts[i].trim());
+    }
+    translatedExplanation = splitParts[questionObj.options.length + 1].trim();
+  } else {
+    console.warn("Delimited translation split mismatch. Length got:", splitParts.length, "expected:", expectedLength);
+    if (splitParts.length > 0) {
+      translatedQuestionText = splitParts[0].trim();
+    }
+    if (splitParts.length > 1) {
+      translatedOptions = splitParts.slice(1, 1 + questionObj.options.length).map(o => o.trim());
+      while (translatedOptions.length < questionObj.options.length) {
+        translatedOptions.push(questionObj.options[translatedOptions.length]);
+      }
+    }
+    if (splitParts.length > questionObj.options.length + 1) {
+      translatedExplanation = splitParts[questionObj.options.length + 1].trim();
