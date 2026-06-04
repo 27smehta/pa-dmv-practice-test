@@ -2972,5 +2972,11 @@ const studySignsData = [
     "image": "assets/signs/right-curve.jpg",
     "category": "warning",
     "description": "Warning sign indicating the road ahead curves to the right. Adjust your speed."
+  },
+  {
+    "name": "Sharp Left Turn",
+    "image": "assets/signs/sharp-left-turn.jpg",
+    "category": "warning",
+    "description": "Warning sign indicating the road ahead turns sharply to the left. Reduce speed significantly."
   }
 ];

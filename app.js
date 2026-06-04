@@ -1142,3 +1142,20 @@ async function ensureTranslation(questionObj, lang, callback) {
     wrapper.style.display = 'none';
     if (loaderText) {
       loaderText.innerText = "अनुवाद किया जा रहा है...";
+    }
+  }
+  
+  try {
+    const translated = await translateQuestionOnline(questionObj, lang);
+    // Only cache if the translation actually succeeded and is in the target language (different from original)
+    if (translated && translated.question !== questionObj.question) {
+      state.translationCache[lang][questionObj.id] = translated;
+      saveTranslationCache();
+    }
+    
+    if (loader && wrapper) {
+      loader.classList.remove('active');
+      wrapper.style.display = 'block';
+    }
+    
+    callback(translated || questionObj);

@@ -1362,3 +1362,15 @@ main {
   justify-content: center;
   margin-bottom: 1.25rem;
 }
+
+.sign-ref-title {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-light);
+}
+
+.sign-ref-desc {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
