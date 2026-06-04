@@ -1520,3 +1520,22 @@ main {
   font-family: 'Outfit', sans-serif;
   margin-bottom: 0.25rem;
 }
+
+.stat-modal-val.cyan { color: var(--accent-cyan); }
+.stat-modal-val.emerald { color: var(--accent-emerald); }
+.stat-modal-val.rose { color: var(--accent-rose); }
+.stat-modal-val.amber { color: var(--accent-amber); }
+
+.stat-modal-lbl {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.stats-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}

@@ -1312,3 +1312,20 @@ function loadVoices() {
   if (hindiVoices.length > 0) {
     const preferred = hindiVoices.find(v => v.name.toLowerCase().includes('natural') || v.name.toLowerCase().includes('online') || v.name.toLowerCase().includes('google') || v.name.toLowerCase().includes('kalpana') || v.name.toLowerCase().includes('hemant'));
     ttsVoiceHi = preferred || hindiVoices[0];
+  }
+
+  // 3. Find Gujarati Voice
+  let gujaratiVoices = voices.filter(v => v.lang.toLowerCase().replace('_', '-') === 'gu-in');
+  if (gujaratiVoices.length === 0) {
+    gujaratiVoices = voices.filter(v => v.lang.toLowerCase().startsWith('gu') || v.name.toLowerCase().includes('gujarati'));
+  }
+  if (gujaratiVoices.length > 0) {
+    const preferred = gujaratiVoices.find(v => v.name.toLowerCase().includes('natural') || v.name.toLowerCase().includes('online') || v.name.toLowerCase().includes('google') || v.name.toLowerCase().includes('dhvani') || v.name.toLowerCase().includes('niranjan'));
+    ttsVoiceGu = preferred || gujaratiVoices[0];
+  }
+
+  console.log("TTS Voices loaded: EN =", ttsVoiceEn?.name, "| HI =", ttsVoiceHi?.name, "| GU =", ttsVoiceGu?.name);
+}
+
+function setupTTSListeners() {
+  const slider = document.getElementById('speech-rate-slider');
