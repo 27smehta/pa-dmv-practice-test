@@ -2906,5 +2906,11 @@ const studySignsData = [
     "image": "assets/signs/weave-area.jpg",
     "category": "warning",
     "description": "Warns of an upcoming highway segment where entering and exiting traffic must cross paths (weave)."
+  },
+  {
+    "name": "Divided Highway Begins",
+    "image": "assets/signs/divided-highway-begins.jpg",
+    "category": "warning",
+    "description": "Warning sign alerting you that a divided highway begins ahead. Keep to the right of the median barrier."
   }
 ];

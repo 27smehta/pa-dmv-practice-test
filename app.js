@@ -1047,3 +1047,18 @@ function renderStudyGuide() {
     card.className = 'law-ref-card';
     
     const icon = document.createElement('div');
+    icon.className = 'law-ref-icon';
+    icon.innerHTML = '<i class="fas fa-balance-scale"></i>';
+    
+    const title = document.createElement('h3');
+    title.className = 'law-ref-title';
+    title.innerText = getSummaryLawTitle(question.question);
+    
+    const desc = document.createElement('p');
+    desc.className = 'law-ref-desc';
+    
+    // Construct description containing explanation + correct answer
+    const answerText = question.options[question.correctAnswer];
+    desc.innerHTML = `<strong>Rule:</strong> ${answerText}<br><br>${question.explanation}`;
+    
+    card.appendChild(icon);
