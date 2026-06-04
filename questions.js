@@ -2924,5 +2924,17 @@ const studySignsData = [
     "image": "assets/signs/two-way-traffic-ahead.jpg",
     "category": "warning",
     "description": "Warning sign alerting you that the one-way roadway is ending, and you will enter a two-way street."
+  },
+  {
+    "name": "Lane Ends Ahead",
+    "image": "assets/signs/lane-ends-ahead.jpg",
+    "category": "warning",
+    "description": "Warning sign indicating that one of the lanes is ending. Prepare to merge safely."
+  },
+  {
+    "name": "Slippery When Wet",
+    "image": "assets/signs/slippery-when-wet.jpg",
+    "category": "warning",
+    "description": "Warning sign alerting you that the road surface becomes extremely slippery when wet. Reduce speed."
   }
 ];

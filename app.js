@@ -1078,3 +1078,19 @@ function getTruncatedSignName(optionText) {
   if (optionText.toLowerCase().includes("slippery when wet")) return "Slippery When Wet";
   if (optionText.toLowerCase().includes("divided highway begins")) return "Divided Highway Begins";
   if (optionText.toLowerCase().includes("merging traffic")) return "Merging Traffic";
+  if (optionText.toLowerCase().includes("school zone")) return "School Zone / Crossing";
+  if (optionText.toLowerCase().includes("keep right")) return "Keep Right";
+  if (optionText.toLowerCase().includes("do not enter")) return "Do Not Enter";
+  if (optionText.toLowerCase().includes("u-turn")) return "No U-Turn";
+  if (optionText.toLowerCase().includes("railroad crossing")) return "Railroad Crossing Warning";
+  if (optionText.toLowerCase().includes("slow-moving vehicle")) return "Slow-Moving Vehicle Emblem";
+  if (optionText.toLowerCase().includes("warning sign")) return "Warning Sign Shape";
+  return "Traffic Control Sign";
+}
+
+// Helper to extract a short law title from the long question
+function getSummaryLawTitle(questionText) {
+  if (questionText.toLowerCase().includes("bac")) {
+    if (questionText.toLowerCase().includes("under 21")) return "Under 21 DUI limit";
+    return "Adult BAC Limit";
+  }
