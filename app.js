@@ -1443,3 +1443,20 @@ function speakCurrentQuestion() {
   
   synth.speak(utterance);
 }
+
+function stopSpeech() {
+  if (synth) {
+    synth.cancel();
+  }
+  resetSpeakButtonState();
+}
+
+function resetSpeakButtonState() {
+  const btn = document.getElementById('btn-speak-question');
+  if (btn) {
+    btn.classList.remove('speaking');
+    btn.innerHTML = '<i class="fas fa-volume-up"></i>';
+    btn.title = "Read Question Aloud";
+    btn.setAttribute('aria-label', "Read Question Aloud");
+  }
+}
