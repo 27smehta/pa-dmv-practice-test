@@ -788,13 +788,6 @@ function renderDetailedReviewList() {
       refLabel = "संदर्भ / स्पष्टीकरण:";
       tagText = question.category === 'signs' ? 'सड़क संकेत' : 'यातायात नियम';
       skippedText = "छोड़ा गया / अनुत्तरित";
-    } else if (lang === 'gu') {
-      qLabel = `પ્રશ્ન ${index + 1}`;
-      yourAnsLabel = "તમારો જવાબ:";
-      correctAnsLabel = "સાચો જવાબ:";
-      refLabel = "સંદર્ભ / સ્પષ્ટીકરણ:";
-      tagText = question.category === 'signs' ? 'રોડ સાઇન' : 'ટ્રાફિક કાયદો';
-      skippedText = "છોડી દીધેલું / અનુત્તરિત";
     }
     
     const card = document.createElement('div');
