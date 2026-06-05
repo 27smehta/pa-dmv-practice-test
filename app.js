@@ -1410,3 +1410,21 @@ function speakCurrentQuestion() {
   } else if (lang === 'gu') {
     voiceToUse = ttsVoiceGu || ttsVoiceEn;
     speakLang = ttsVoiceGu ? 'gu-IN' : 'en-IN';
+  }
+  
+  // If the voice selected is English, we must read the English text.
+  // Otherwise, the English voice will skip Hindi/Gujarati characters and speak only "A B C D".
+  const useEnglishText = voiceToUse && voiceToUse.lang.toLowerCase().startsWith('en');
+  const speakText = compileSpeechText(currentQuestion, useEnglishText ? 'en' : lang);
+  
+  const utterance = new SpeechSynthesisUtterance(speakText);
+  utterance.lang = speakLang;
+  
+  if (voiceToUse) {
+    utterance.voice = voiceToUse;
+  }
+  utterance.rate = ttsRate;
+  
+  const btn = document.getElementById('btn-speak-question');
+  if (btn) {
+    btn.classList.add('speaking');
