@@ -12,8 +12,8 @@ let state = {
   flaggedQuestions: new Set(), // Set of flagged question indices
   examTimeRemaining: 0,      // Seconds left for mock exam
   timerInterval: null,       // Interval reference for exam countdown
-  currentLanguage: 'en',     // en, hi, gu
-  translationCache: { hi: {}, gu: {} }, // Cache of translated questions
+  currentLanguage: 'en',     // en, hi
+  translationCache: { hi: {} }, // Cache of translated questions
   stats: {
     testsTaken: 0,
     passedCount: 0,
@@ -72,7 +72,7 @@ function initLocalStorage() {
   // Clear old cache once to resolve any bad translations cached previously
   if (!localStorage.getItem('pa_dmv_cache_cleared_v3')) {
     localStorage.removeItem('pa_dmv_translation_cache');
-    state.translationCache = { hi: {}, gu: {} };
+    state.translationCache = { hi: {} };
     localStorage.setItem('pa_dmv_cache_cleared_v3', 'true');
   } else {
     // Load saved translation cache
@@ -81,7 +81,6 @@ function initLocalStorage() {
       try {
         state.translationCache = JSON.parse(savedCache);
         if (!state.translationCache.hi) state.translationCache.hi = {};
-        if (!state.translationCache.gu) state.translationCache.gu = {};
       } catch (e) {
         console.error("Failed to parse translation cache.", e);
       }
