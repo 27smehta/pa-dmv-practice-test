@@ -1539,3 +1539,25 @@ main {
   gap: 0.75rem;
   margin-top: 1.5rem;
 }
+
+.history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(15, 23, 42, 0.3);
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--border-radius-sm);
+  font-size: 0.9rem;
+  border-left: 3px solid var(--primary);
+}
+
+.history-item.passed { border-left-color: var(--accent-emerald); }
+.history-item.failed { border-left-color: var(--accent-rose); }
+
+.history-mode {
+  font-weight: 600;
+  text-transform: capitalize;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}

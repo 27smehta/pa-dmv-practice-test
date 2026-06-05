@@ -1329,3 +1329,20 @@ function loadVoices() {
 
 function setupTTSListeners() {
   const slider = document.getElementById('speech-rate-slider');
+  const valDisplay = document.getElementById('speech-rate-val');
+  if (slider && valDisplay) {
+    slider.addEventListener('input', (e) => {
+      ttsRate = parseFloat(e.target.value);
+      valDisplay.innerText = `${ttsRate.toFixed(1)}x`;
+      
+      if (synth && synth.speaking) {
+        speakCurrentQuestion();
+      }
+    });
+  }
+  
+  const langSelect = document.getElementById('quiz-language-select');
+  if (langSelect) {
+    langSelect.value = state.currentLanguage;
+    langSelect.addEventListener('change', (e) => {
+      state.currentLanguage = e.target.value;
