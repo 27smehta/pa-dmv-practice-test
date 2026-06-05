@@ -1348,9 +1348,6 @@ function compileSpeechText(questionObj, speakLang) {
   if (lang === 'hi') {
     prefix = "प्रश्न. ";
     optPrefix = "विकल्प ";
-  } else if (lang === 'gu') {
-    prefix = "પ્રશ્ન. ";
-    optPrefix = "વિકલ્પ ";
   }
   
   let text = `${prefix}${qText}. `;
@@ -1386,13 +1383,10 @@ function speakCurrentQuestion() {
   if (lang === 'hi') {
     voiceToUse = ttsVoiceHi || ttsVoiceEn;
     speakLang = ttsVoiceHi ? 'hi-IN' : 'en-IN';
-  } else if (lang === 'gu') {
-    voiceToUse = ttsVoiceGu || ttsVoiceEn;
-    speakLang = ttsVoiceGu ? 'gu-IN' : 'en-IN';
   }
   
   // If the voice selected is English, we must read the English text.
-  // Otherwise, the English voice will skip Hindi/Gujarati characters and speak only "A B C D".
+  // Otherwise, the English voice will skip Hindi characters and speak only "A B C D".
   const useEnglishText = voiceToUse && voiceToUse.lang.toLowerCase().startsWith('en');
   const speakText = compileSpeechText(currentQuestion, useEnglishText ? 'en' : lang);
   
