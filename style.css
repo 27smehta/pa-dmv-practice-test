@@ -1613,3 +1613,22 @@ footer {
   color: var(--text-muted);
   margin-top: auto;
 }
+
+footer p {
+  margin-bottom: 0.5rem;
+}
+
+footer a {
+  color: var(--accent-cyan);
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   KEYFRAME ANIMATIONS
+   ========================================================================== */
+@keyframes float-slow {
+  0% { transform: translateY(0) scale(1); }

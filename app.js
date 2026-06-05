@@ -1394,3 +1394,19 @@ function toggleSpeech() {
 
 function speakCurrentQuestion() {
   if (!synth) return;
+  
+  synth.cancel();
+  
+  const currentQuestion = state.quizQuestions[state.currentQuestionIndex];
+  if (!currentQuestion) return;
+  
+  const lang = state.currentLanguage || 'en';
+  let voiceToUse = ttsVoiceEn;
+  let speakLang = 'en-IN';
+  
+  if (lang === 'hi') {
+    voiceToUse = ttsVoiceHi || ttsVoiceEn;
+    speakLang = ttsVoiceHi ? 'hi-IN' : 'en-IN';
+  } else if (lang === 'gu') {
+    voiceToUse = ttsVoiceGu || ttsVoiceEn;
+    speakLang = ttsVoiceGu ? 'gu-IN' : 'en-IN';
