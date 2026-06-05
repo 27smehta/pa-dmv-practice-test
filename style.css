@@ -1649,3 +1649,30 @@ footer a:hover {
 
 @keyframes correct-bounce {
   0% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+
+@keyframes shake-element {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+
+@keyframes pulse-element {
+  0% { opacity: 0.95; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.03); }
+  100% { opacity: 0.95; transform: scale(1); }
+}
+
+/* CSS Confetti Styles (created dynamically via Javascript) */
+.confetti-particle {
+  position: fixed;
+  width: 10px;
+  height: 10px;
+  background-color: var(--accent-cyan);
+  z-index: 999;
+  border-radius: 50%;
+  pointer-events: none;
+  animation: fall-down linear forwards;
+}

@@ -1428,3 +1428,18 @@ function speakCurrentQuestion() {
   const btn = document.getElementById('btn-speak-question');
   if (btn) {
     btn.classList.add('speaking');
+    btn.innerHTML = '<i class="fas fa-stop"></i>';
+    btn.title = "Stop Reading";
+    btn.setAttribute('aria-label', "Stop Reading");
+  }
+  
+  utterance.onend = () => {
+    resetSpeakButtonState();
+  };
+  
+  utterance.onerror = (e) => {
+    resetSpeakButtonState();
+  };
+  
+  synth.speak(utterance);
+}
