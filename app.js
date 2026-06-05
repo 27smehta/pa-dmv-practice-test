@@ -1346,3 +1346,18 @@ function setupTTSListeners() {
     langSelect.value = state.currentLanguage;
     langSelect.addEventListener('change', (e) => {
       state.currentLanguage = e.target.value;
+      localStorage.setItem('pa_dmv_current_language', state.currentLanguage);
+      stopSpeech();
+      renderQuestion();
+    });
+  }
+}
+
+function compileSpeechText(questionObj, speakLang) {
+  let qText = questionObj.question;
+  let oTexts = questionObj.options;
+  
+  const lang = speakLang || 'en';
+  if (lang !== 'en' && state.translationCache[lang] && state.translationCache[lang][questionObj.id]) {
+    const cached = state.translationCache[lang][questionObj.id];
+    qText = cached.question;

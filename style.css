@@ -1561,3 +1561,23 @@ main {
   align-items: center;
   gap: 0.5rem;
 }
+
+.history-score {
+  font-weight: 700;
+  font-family: 'Outfit', sans-serif;
+}
+
+.history-score.passed { color: var(--accent-emerald); }
+.history-score.failed { color: var(--accent-rose); }
+
+.history-date {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.no-history-text {
+  color: var(--text-muted);
+  text-align: center;
+  font-style: italic;
+  padding: 2rem 0;
+}
