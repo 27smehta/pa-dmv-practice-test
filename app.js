@@ -1361,3 +1361,19 @@ function compileSpeechText(questionObj, speakLang) {
   if (lang !== 'en' && state.translationCache[lang] && state.translationCache[lang][questionObj.id]) {
     const cached = state.translationCache[lang][questionObj.id];
     qText = cached.question;
+    oTexts = cached.options;
+  }
+  
+  let prefix = "Question. ";
+  let optPrefix = "Option ";
+  if (lang === 'hi') {
+    prefix = "प्रश्न. ";
+    optPrefix = "विकल्प ";
+  } else if (lang === 'gu') {
+    prefix = "પ્રશ્ન. ";
+    optPrefix = "વિકલ્પ ";
+  }
+  
+  let text = `${prefix}${qText}. `;
+  oTexts.forEach((opt, idx) => {
+    const letter = String.fromCharCode(65 + idx);

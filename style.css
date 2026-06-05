@@ -1581,3 +1581,16 @@ main {
   font-style: italic;
   padding: 2rem 0;
 }
+
+.btn-reset-stats {
+  background: transparent;
+  color: var(--accent-rose);
+  border: 1px dashed var(--accent-rose);
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: var(--border-radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 1.5rem;
+  transition: var(--transition-smooth);
+}
