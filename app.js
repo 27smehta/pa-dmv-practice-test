@@ -1141,9 +1141,7 @@ async function ensureTranslation(questionObj, lang, callback) {
     loader.classList.add('active');
     wrapper.style.display = 'none';
     if (loaderText) {
-      loaderText.innerText = lang === 'hi' 
-        ? "अनुवाद किया जा रहा है..." 
-        : "અનુવાદ થઈ રહ્યો છે...";
+      loaderText.innerText = "अनुवाद किया जा रहा है...";
     }
   }
   
