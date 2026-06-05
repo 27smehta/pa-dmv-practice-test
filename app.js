@@ -1377,3 +1377,20 @@ function compileSpeechText(questionObj, speakLang) {
   let text = `${prefix}${qText}. `;
   oTexts.forEach((opt, idx) => {
     const letter = String.fromCharCode(65 + idx);
+    text += `${optPrefix}${letter}. ${opt}. `;
+  });
+  
+  return text;
+}
+
+function toggleSpeech() {
+  if (!synth) return;
+  if (synth.speaking) {
+    stopSpeech();
+  } else {
+    speakCurrentQuestion();
+  }
+}
+
+function speakCurrentQuestion() {
+  if (!synth) return;
