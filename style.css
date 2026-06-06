@@ -1686,3 +1686,183 @@ footer a:hover {
     transform: translateY(105vh) rotate(360deg);
     opacity: 0;
   }
+}
+
+/* ==========================================================================
+   MOBILE & RESPONSIVE LAYOUT OPTIMIZATIONS
+   ========================================================================== */
+@media (max-width: 768px) {
+  /* Header adjustments */
+  header {
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1rem;
+    text-align: center;
+  }
+  .nav-actions {
+    width: 100%;
+    justify-content: center;
+    gap: 0.5rem;
+  }
+  .logo-container {
+    justify-content: center;
+  }
+  
+  /* Hero Banner */
+  .hero-banner {
+    padding: 2.5rem 1.25rem;
+    text-align: center;
+  }
+  .hero-title {
+    font-size: 1.8rem;
+    line-height: 1.25;
+  }
+  .hero-desc {
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+  .hero-actions {
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: stretch;
+  }
+  .hero-actions button {
+    width: 100%;
+  }
+
+  /* Main Container spacing */
+  main {
+    padding: 1rem 0.5rem;
+  }
+
+  /* Quiz header optimizations */
+  .quiz-header-bar {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1rem;
+    gap: 0.85rem;
+  }
+  .quiz-info-title,
+  .quiz-language-settings,
+  .quiz-tts-settings,
+  .quiz-timer-box,
+  #btn-quit-quiz {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+  }
+  
+  /* Quiz progress bar */
+  .quiz-progress-wrapper {
+    margin-bottom: 1rem;
+  }
+
+  /* Question Card & Content */
+  .quiz-main-card {
+    padding: 1.25rem !important;
+  }
+  .question-header {
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 0.75rem;
+  }
+  .question-text {
+    font-size: 1.15rem;
+    line-height: 1.4;
+  }
+  .btn-speak {
+    align-self: flex-end;
+  }
+
+  /* MCQ option buttons */
+  .option-btn {
+    padding: 0.85rem 1rem;
+    font-size: 0.9rem;
+    gap: 0.75rem;
+  }
+  .option-badge {
+    width: 28px;
+    height: 28px;
+    font-size: 0.85rem;
+  }
+
+  /* Results Card */
+  .results-card {
+    padding: 1.5rem 1.25rem;
+  }
+  .score-circle-wrapper {
+    width: 120px;
+    height: 120px;
+  }
+  .score-percentage {
+    font-size: 1.75rem;
+  }
+  .score-ratio {
+    font-size: 0.75rem;
+  }
+  .results-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+  }
+  .results-actions button {
+    width: 100%;
+  }
+
+  /* Review cards list */
+  .review-item-card {
+    padding: 1rem;
+  }
+  .review-body {
+    flex-direction: column !important;
+    gap: 1rem;
+  }
+  .review-media {
+    max-width: 100%;
+    justify-content: center;
+  }
+  .review-media img {
+    max-width: 120px;
+  }
+  
+  /* Study tabs navigation */
+  .study-tab-btn {
+    padding: 0.75rem 1rem;
+    font-size: 0.9rem;
+  }
+  .study-tabs-nav {
+    gap: 0.5rem;
+  }
+  
+  /* Modals overlay */
+  .stats-modal {
+    padding: 1.5rem;
+    width: 95%;
+  }
+  .modal-title {
+    font-size: 1.35rem;
+  }
+}
+
+/* Extra small devices optimization */
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 1.6rem;
+  }
+  .stats-summary-grid {
+    gap: 1rem;
+  }
+  .modes-grid {
+    gap: 1rem;
+  }
+  .stat-summary-card {
+    padding: 1rem;
+  }
+  .study-tab-btn {
+    flex: 1;
+    text-align: center;
+    font-size: 0.85rem;
+  }
+}
